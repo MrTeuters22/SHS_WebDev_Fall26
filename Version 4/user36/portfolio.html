@@ -36,6 +36,7 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+        @import url(rainbow.css);
         footer {
             font-size: 12px;
             text-align: center;
@@ -44,6 +45,57 @@
         #rainbow {
             width: 100%;
         }
+        #knowledge > * {
+    border: 3px red solid;
+}
+p + * {
+    background-color: #FFFF00;
+}
+#knowledge > li::marker {
+    color: red;
+    content: "😜 ";
+}
+.background-red {
+    background-color: red;
+}
+
+.background-orange {
+    background-color: orange;
+}
+
+.background-yellow {
+    background-color: yellow;
+}
+
+.background-green {
+    background-color: green;
+}
+
+.background-blue {
+    background-color: blue;
+}
+
+.background-indigo {
+    background-color: indigo;
+}
+
+.background-violet {
+    background-color: violet;
+}
+#rainbow td:hover {
+    background-color: black;
+}
+a:hover {
+    color: red;
+}
+
+a:focus {
+    background-color: yellow;
+}
+
+a:active {
+    color: blue;
+}
     </style>
 </head>
 
@@ -138,7 +190,7 @@
 
     <!---------------------------------- Begin the footer ------------->
     <footer>
-        <span class="title d-block">Example of a Footer Title</span>
+        <span class="title d-block">Footers</span>
         <div class="container py-1" id="footerTable">
             <ul class="list-unstyled d-flex justify-content-center">
                 <li class="mx-3">
