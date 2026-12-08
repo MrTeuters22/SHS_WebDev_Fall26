@@ -1,0 +1,150 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background-color: #ffffff;
+  color: #333;
+  line-height: 1.5;
+  /* margin-top: 30px; */
+  /* margin-left: 100px; */
+  /* margin-right: 100px; */
+}
+
+.statement {
+  font-family: Arial, sans-serif;
+  color: #333;
+  font-size: 24px;
+  margin-left: 50px;
+  padding-bottom: 1px;
+}
+
+.boolean {
+  font-family: Courier New, monospace;
+  font-weight: bold;
+  color: rgb(170, 22, 22);
+  font-size: 24px;
+  margin-left: 7px;
+}
+
+.caption {
+  display: flex;
+  align-items: flex-end;
+}
+
+#example-info {
+  display: flex;
+}
+
+pre {
+  background-color: #f4f4f4;
+  padding: 20px;
+  margin-left: 10px;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  color: #333;
+}
+
+a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header styles */
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 24px;
+}
+
+
+nav {
+  background-color: #0077cc;
+  color: #fff;
+  padding: 10px;
+}
+
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+nav a {
+  color: #fff;
+  font-size: 18px;
+}
+
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+.canvas {
+    margin: 0 auto;
+    margin-top: 14px;
+    display: block;
+    border: 1px solid;
+}
+
+video {
+  display: block;
+  margin: 0 auto;
+  border: 1px solid;
+}
+
+iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+.source {
+    text-align: center;
+    font-style: italic;
+    font-size: 12px;
+}
+
+/* Main content styles */
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+section p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* Footer styles */
+footer {
+  background-color: #ddd;
+  padding: 20px;
+  text-align: center;
+}
+
+footer p {
+  margin: 0;
+  font-size: 14px;
+}

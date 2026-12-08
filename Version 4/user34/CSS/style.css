@@ -1,3 +1,5 @@
+@import url(rainbow.css);
+
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -35,3 +37,56 @@ table{
 h1, h2, h3, h4, h5, h6{
 	text-align:center;
 }
+
+.class{
+  property: value;
+}
+
+<a href="#" class="myButton">Hello </a>
+
+.myButton {
+	background-color:#d500ff;
+	border:1px solid #000000;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Trebuchet MS;
+	font-size:20px;
+	padding:9px 34px;
+	text-decoration:none;
+	text-shadow:0px 0px 14px #2f6627;
+}
+.myButton:hover {
+	background-color:#5cbf2a;
+}
+.myButton:active {
+	position:relative;
+	top:1px;
+}
+
+.title{
+  color: red;
+  font-family: 'Trebuchet MS', sans-serif; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: .5rem;
+}
+
+#morecontent {
+  background-color: yellow;
+}
+
+<table id="hireButtons">
+
+<table id="footerTable">
+
+*{
+    text-align:left;
+    border: 10px gold;
+}
+

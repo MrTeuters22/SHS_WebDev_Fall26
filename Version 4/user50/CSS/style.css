@@ -1,5 +1,18 @@
+@import url(rainbow.css);
+.title{
+  color: rgb(125, 150, 207);
+  font-family: 'Brush Script MT', cursive; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: 1rem;
+}
 .button {
-	background-color: #4CAF50;
+	background-color: #a4e7e5;
 	border: none;
 	color: white;
 	padding: 20px;
@@ -10,17 +23,15 @@
 	margin: 4px 2px;
 	cursor: pointer;
 }
-
-.button1 {
-	border-radius: 8px;
+.button-largeRadius {
+    border-radius: 50%;
 }
 
-.button2 {
-	border-radius: 30%;
+.button-smallRadius {
+    border-radius: 0px;
 }
-
 .red {
-	background-color: #ff0000;
+	background-color: #85dba2;
 }
 
 td{
@@ -35,3 +46,94 @@ table{
 h1, h2, h3, h4, h5, h6{
 	text-align:center;
 }
+
+.button3 {
+    background-color: rgb(62, 124, 126);
+    color: rgb(171, 164, 227);
+    border: 3px solid rgb(100, 58, 152);
+    padding: 20px;
+    font-size: 16px;
+}
+
+.button3 span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.7s;
+}
+
+.button3 span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.7s;
+}
+
+.button3:hover span {
+    padding-right: 25px;
+}
+
+.button3:hover span:after {
+    opacity: 1;
+    right: 0;
+}
+
+.button4{
+	background-color: rgb(32, 32, 179);
+	box-shadow: 0 9px 17px 0 rgba(13, 165, 188, 0.3), 0 7px 21px 0 rgba(0,0,0,0.20);
+	padding: 20px;
+	font-size: 16px;
+}
+.button4{
+	transition-duration: 0.5s;
+	-webkit-transition-duration: 0.5s;
+}
+.button4:hover {
+	background-color: rgb(128, 80, 154);
+	color:rgb(25, 20, 123);
+}
+.button5 {
+    background-color: rgb(50, 166, 96);
+    box-shadow: 0 9px 17px 0 rgba(31, 176, 179, 0.3), 0 7px 21px 0 rgba(0,0,0,0.20);
+    padding: 20px;
+    font-size: 16px;
+    position: relative;
+    overflow: hidden;
+}
+
+.button5:after {
+    content: "";
+    background: rgb(39, 99, 113);
+    display: block;
+    position: absolute;
+    padding-top: 290%;
+    padding-left: 340%;
+    margin-left: -25px;
+    margin-top: -130%;
+    opacity: 0;
+    transition: all 0.9s;
+}
+
+.button5:active:after {
+    padding: 0;
+    margin: 0;
+    opacity: 1;
+    transition: 0s;
+}
+#morecontent {
+    background-color: rgb(127, 235, 226);
+}
+#hireButtons {
+    background-color: rgb(124, 105, 141);
+}
+
+#footerTable {
+    background-color: rgb(87, 94, 148);
+}
+*{
+    box-sizing: border-box;
+	font-family: 'Brush Script MT', cursive; 
+} 
+

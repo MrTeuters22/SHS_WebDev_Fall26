@@ -8,6 +8,7 @@
 <head>
 
     <title>Music for Web Dev User ## </title>
+    <link rel="icon" type="image/x-icon" href="snicky.ico">
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -23,7 +24,7 @@
     <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
     <!-- Custom -->
-    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="CSS/style.css">
 
     <!-- JavaScript -->
     <!-- These are needed to get the responsive menu to work -->
@@ -36,6 +37,20 @@
         footer {
             font-size: 12px;
             text-align: center;
+        }
+        td img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+        }
+        td {
+            color: white; background-color:rgb(124, 189, 176);
+        }
+        body {
+            background-image: url("background.webp");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
         }
     </style>
 </head>
@@ -83,7 +98,7 @@
         <!-- Edit this line for the title of your page -->
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-        <h2>My Top 5 Favorite Songs</h2>
+        <h2>Janessa's Top 5 Favorite Songs</h2>
         <table id="songs">
             <thead>
                 <tr>
@@ -95,33 +110,33 @@
             </thead>
             <tr>
                 <td>1</td>
-                <td>Rush</td>
-                <td>Fly By Night</td>
-                <td></td>
+                <td>Declan McKenna </td>
+                <td>Brazil</td>
+                <td><img src="https://f4.bcbits.com/img/a2532018766_10.jpg" alt="Picture of Brazil Album"></td>
             </tr>
             <tr>
                 <td>2</td>
-                <td>BNL</td>
-                <td>One Week</td>
-                <td></td>
+                <td>Somber</td>
+                <td>Homewrecker</td>
+                <td><img src="images/somber.jpg"></td>
             </tr>
             <tr>
                 <td>3</td>
-                <td>Dave Matthews Band</td>
-                <td>Grey Street</td>
-                <td></td>
+                <td>Laufey</td>
+                <td>From The Start</td>
+                <td><img src="images/FTS.jpg"></td>
             </tr>
             <tr>
                 <td>4</td>
-                <td>Modest Mouse</td>
-                <td>One Chance</td>
-                <td></td>
+                <td>Kingfishr</td>
+                <td>The Sun Will Never Settle</td>
+                <td><img src="images/Kingfishr.png"></td>
             </tr>
-            <tr>
-                <td>5</td>
-                <td>New Radicals</td>
-                <td>Someday We'll Know</td>
-                <td></td>
+            <tr style="background-color: teal;">
+                <td style="background-color: teal;">5</td>
+                <td style="background-color: teal;">The Jackson 5</td>
+                <td style="background-color: teal;">Who's Lovin You</td>
+                <td><img src="images/J5.jpg"></td>
             </tr>
         </table>
     </main>

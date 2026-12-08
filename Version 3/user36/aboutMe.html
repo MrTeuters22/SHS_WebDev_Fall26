@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 3.0
-        Name:
+        Name: Alexander Krueger
         Date Completed:
     -->
 
@@ -41,7 +41,77 @@
             font-size: 12px;
             text-align: center;
         }
+
+/* CSS Box Model Assignment */
+.box-demo h3 {
+    padding: 50px;
+    background-color: lavender;
+    display: inline-block;
+    border: 1px solid #5D6063;
+}
+
+.box-demo p {
+    padding: 5px 50px 30px 5px;
+    background-color: lavender;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.box-demo strong {
+    padding: 50px;
+    background-color: lightblue;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf2ff;
+    margin: 30px;
+}
+
+h3 {
+    color: navy;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 3px 3px 8px gray;
+}
+
+em {
+    color: darkred;
+    font-weight: bold;
+}
+
+div {
+    margin: 20px 0;
+}
+.box-model-note {
+    background-color: lightcyan;
+    padding: 25px;
+    border: 3px solid navy;
+    margin: 30px;
+    border-radius: 12px;
+    text-align: center;
+}
     </style>
+    <section>
+    <h2>My Interests</h2>
+    <p>Here are some things I enjoy doing in my free time.</p>
+
+    <ul>
+        <li>Playing basketball</li>
+        <li>Playing video games</li>
+        <li>Spending time with friends</li>
+        <li>Learning about technology</li>
+    </ul>
+
+    <h2>My Goals</h2>
+    <p>Some goals I want to accomplish in the future:</p>
+
+    <ol>
+        <li>Improve my coding skills</li>
+        <li>Become a better basketball player</li>
+        <li>Build my own website</li>
+        <li>Learn new programming languages</li>
+    </ol>
+</section>
 </head>
 
 <body>
@@ -76,6 +146,24 @@
         <h1 class="text-left my-3">About Me</h1><!-- Edit this line for the title of your page -->
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
+<div class="box-demo">
+
+    <h3>CSS Box Model Demonstration</h3>
+
+    <p>
+        Paragraphs are blocks too. <em>However</em> things like
+        <strong>strong</strong> elements are inline elements.
+    </p>
+
+    <div style="padding-top: 1px"></div>
+
+    <p>
+        Block elements define the flow of the HTML document,
+        while inline elements do not.
+    </p>
+
+</div>
 
         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
     </main>

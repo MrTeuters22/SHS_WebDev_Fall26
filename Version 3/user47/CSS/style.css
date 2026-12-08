@@ -19,3 +19,17 @@ th {
 	color: #ffffff;
 	background-color: #003366;
 }
+
+body {
+	background-image: url("../images/BreadBG.jpeg");
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+ol {
+	background-color: azure;
+}
+
+ul {
+	background-color: cadetblue;
+}

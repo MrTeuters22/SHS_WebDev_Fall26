@@ -1,6 +1,6 @@
 table {
 	font-family: "Marker Felt", "Comic Sans MS", fantasy;
-	color: #003366;
+	color: #c9cdd2;
 	margin-left: auto;
 	margin-right: auto;
 	text-align: left;
@@ -9,9 +9,9 @@ table {
 }
 
 tr {
-	border: 1px solid #ffffff;
+	border: 1px solid #1c251c;
 	text-align: center;
-	background-color:#9FB6CD; 
+	background-color:#062e55; 
 }
 
 th {
@@ -19,3 +19,9 @@ th {
 	color: #ffffff;
 	background-color: #003366;
 }
+ol {text-align: center;
+	color: #1d767e;
+	background-color: #061e36; }
+ul {text-align: center;
+	color: #671d7e;
+	background-color: #47729e; }

@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Alexander Krueger
+    Date Completed: 11/17/26
 -->
 
 <head>
-    <title>Bootstrap Examples</title>
+
+    <h1>Welcome to My Website</h1>
+
+
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
@@ -14,8 +17,151 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
 
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="HTML, CSS, Bootstrap, Web Development, SHS">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph SEO Tags -->
+    <meta property="og:title" content="SHS WebDev Version 5.0">
+    <meta property="og:description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+    <meta property="og:type" content="website">
+<title>Website title</title>
+
     <!-- CSS -->
     <!-- Bootstrap -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Assignment</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #e9f0f7;
+            padding: 25px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+            --bs-table-bg-type: rgba(0, 120, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1 class="text-center text-primary mb-4">Welcome to My Bootstrap Website</h1>
+
+    <h2>About Bootstrap</h2>
+    <p>Bootstrap makes it easier to create responsive websites using prebuilt classes and components.</p>
+
+    <!-- Bootstrap Grid -->
+    <h2>Bootstrap Grid System</h2>
+
+    <div class="row text-center mb-3">
+        <div class="col-md-6 bg-primary text-white p-3">Column 1</div>
+        <div class="col-md-6 bg-secondary text-white p-3">Column 2</div>
+    </div>
+
+    <div class="row text-center mb-4">
+        <div class="col-md-4 bg-success text-white p-3">Column 1</div>
+        <div class="col-md-8 bg-warning p-3">Column 2</div>
+    </div>
+
+    <!-- Bootstrap Table -->
+    <h2>My Favorite Activities</h2>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Activity</th>
+                <th>Category</th>
+                <th>Rating</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Basketball</td>
+                <td>Sports</td>
+                <td>10/10</td>
+            </tr>
+            <tr>
+                <td>Video Games</td>
+                <td>Entertainment</td>
+                <td>9/10</td>
+            </tr>
+            <tr>
+                <td>Music</td>
+                <td>Entertainment</td>
+                <td>10/10</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Bootstrap List Group -->
+    <h2>My Favorite Websites</h2>
+
+    <div class="list-group mb-4">
+        <a href="https://www.youtube.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-youtube text-danger"></i> YouTube
+        </a>
+
+        <a href="https://www.google.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-google text-primary"></i> Google
+        </a>
+
+        <a href="https://www.spotify.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-spotify text-success"></i> Spotify
+        </a>
+
+        <a href="https://www.github.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-github"></i> GitHub
+        </a>
+    </div>
+
+    <!-- Second List Group -->
+    <h2>My Hobbies</h2>
+
+    <div class="list-group mb-4">
+        <div class="list-group-item">
+            <i class="fa-solid fa-basketball text-warning"></i> Basketball
+        </div>
+        <div class="list-group-item">
+            <i class="fa-solid fa-gamepad text-primary"></i> Gaming
+        </div>
+        <div class="list-group-item">
+            <i class="fa-solid fa-music text-success"></i> Music
+        </div>
+    </div>
+
+    <!-- Bootstrap Button -->
+    <h2>Buttons and Forms</h2>
+
+    <a href="form.html" class="btn btn-success btn-lg mb-4">
+        Go to Form Page
+    </a>
+
+</div>
+
+</body>
+</html>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -46,11 +192,52 @@
         
         .demo-content.bg-alt {
             background: #abb1b8;
+             .hidden {
+        display: none;
+    }
+
+    a.skip-main {
+        left: -999px;
+        position: absolute;
+        top: auto;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        z-index: -999;
+    }
+
+    a.skip-main:focus,a.skip-main:active {
+        color: #fff;
+        background-color: #000;
+        left: auto;
+        top: auto;
+        width: 30%;
+        height: auto;
+        overflow: auto;
+        margin: 10px 35%;
+        padding: 5px;
+        border-radius: 15px;
+        border: 4px solid red;
+        text-align: center;
+        font-size: 1.2em;
+        z-index: 999;
+    }
         }
     </style>
 
+    
     <body>
-        <!---------------------------------- Begin the nav-bar ----------------------------------->
+
+    <a class="skip-main" tabindex="0" href="#main">
+        Skip to main content
+    </a>
+
+    <header>
+        <h1 class="text-center">Bootstrap Examples</h1>
+    </header>
+
+
+       
         <nav class="navbar navbar-expand-md navbar-dark bg-dark">
             <div class="container-fluid">
                 <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
@@ -97,6 +284,9 @@
         </header>
 
         <main>
+    <div id="main" class="hidden" tabindex="-1"></div>
+
+    
             <!---------Three Column Layouts------------------------------------>
             <div class="container mt-3">
                 <!--Row with two equal columns-->

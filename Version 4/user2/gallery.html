@@ -1,19 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 4.0
-        Name:
-        Date Completed:
+        Name: Abdi Ahmed
+        Date Completed: 12/07/2026
     -->
 
 <head>
 
-    <title>Gallery</title>
+    <title>My Computer Parts Gallery</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 4.0 - Gallery">
+    <meta name="description" content="My Computer Parts Gallery">
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -27,19 +28,16 @@
     <link rel="stylesheet" href="CSS/gallery.css">
 
     <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
-
-    <!-- Custom styles for this template -->
     <style type="text/css">
         footer {
             font-size: 12px;
             text-align: center;
         }
-        
+
         #rainbow {
             width: 100%;
         }
@@ -47,17 +45,18 @@
 </head>
 
 <body>
-    <!---------------------------------- Begin the nav-bar ------------->
+
+    <!-- Begin the nav-bar -->
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
             <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
+
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
                 <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
                         <a href="#" class="nav-link">Home</a>
                     </li>
@@ -73,77 +72,126 @@
                     <li class="nav-item">
                         <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
                     </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
+
                 <form class="d-flex">
                     <button class="btn btn-primary" type="button">Login</button>
                 </form>
             </div>
         </div>
     </nav>
-    <!---------------------------------- End the nav-bar ------------------------------------->
+    <!-- End the nav-bar -->
 
     <main class="container-fluid mt-3">
 
-        <h1 class="text-left my-3 title" tabindex="0">Check out my favorite images</h1>
-        <!-- Edit this line for the title of your page -->
+        <h1 class="text-center my-3 title" tabindex="0">
+            My Favorite Computer Parts
+        </h1>
 
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+        <!-- Gallery content -->
 
         <div id="gallery">
-            <p>Hover over the images to get the answer</p>
+
+            <p>Hover over the cards to learn about computer parts!</p>
+
+            <!-- Card 1 -->
             <div class="container">
                 <div class="flipper">
+
                     <div class="front">
-                        <img src="https://www.axiomtek.com/Download/Ptype3/en-US/ATX_Motherboard.jpg" alt="ATX_Motherboard">
-                        <p class="caption">Computer Part</p>
+                        <img src="https://www.axiomtek.com/Download/Ptype3/en-US/ATX_Motherboard.jpg" alt="Motherboard">
+                        <p class="caption">Motherboard</p>
                     </div>
+
                     <div class="back">
                         <a href="https://en.wikipedia.org/wiki/Motherboard" target="_blank">
-                            <h2 class="mh-100">Motherboard</h2>
+                            <h2>Motherboard</h2>
                         </a>
-                        <p class="description">A motherboard (also called mainboard, main circuit board, or mobo) is the main printed circuit board (PCB) in general-purpose computers and other expandable systems.</p>
+
+                        <p class="description">
+                            A motherboard is the main circuit board of a computer. It connects important components such as the CPU, RAM, and storage so they can communicate with each other.
+                        </p>
                     </div>
+
                 </div>
             </div>
 
+            <!-- Card 2 -->
             <div class="container">
                 <div class="flipper">
+
                     <div class="front">
-                        <img src="https://sc04.alicdn.com/kf/H2d9c1b6b8d5748efb5cc2fca2c0ae8e2U.jpg" alt="RAM Stick">
-                        <p class="caption">Computer Part</p>
+                        <img src="https://sc04.alicdn.com/kf/H2d9c1b6b8d5748efb5cc2fca2c0ae8e2U.jpg" alt="RAM">
+                        <p class="caption">RAM</p>
                     </div>
+
                     <div class="back">
                         <a href="https://en.wikipedia.org/wiki/Random-access_memory" target="_blank">
                             <h2>RAM</h2>
                         </a>
-                        <p class="description">Random-access memory is a form of computer memory that can be read and changed in any order, typically used to store working data and machine code</p>
+
+                        <p class="description">
+                            RAM stands for Random Access Memory. It temporarily stores information that a computer is currently using, helping programs run quickly and smoothly.
+                        </p>
                     </div>
+
                 </div>
             </div>
 
+            <!-- Card 3 -->
             <div class="container">
                 <div class="flipper">
+
                     <div class="front">
-                        <img src="https://www.notebookcheck.net/fileadmin/Notebooks/NVIDIA/Turing/nvidia_TU117_chip.jpg" alt="NVIDIA GPU">
-                        <p class="caption">Computer Part</p>
+                        <img src="https://www.notebookcheck.net/fileadmin/Notebooks/NVIDIA/Turing/nvidia_TU117_chip.jpg" alt="Graphics Card">
+                        <p class="caption">Graphics Card</p>
                     </div>
+
                     <div class="back">
                         <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit" target="_blank">
-                            <h2 class="">GPU</h2>
+                            <h2>GPU</h2>
                         </a>
-                        <p class="description">A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.</p>
+
+                        <p class="description">
+                            A GPU stands for Graphics Processing Unit. It processes images, videos, and graphics. It is especially important for gaming, video editing, and other demanding tasks.
+                        </p>
                     </div>
+
                 </div>
             </div>
+
+            <!-- Card 4 -->
+            <div class="container">
+                <div class="flipper">
+
+                    <div class="front">
+                        <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600" alt="Computer processor">
+                        <p class="caption">CPU</p>
+                    </div>
+
+                    <div class="back">
+                        <a href="https://en.wikipedia.org/wiki/Central_processing_unit" target="_blank">
+                            <h2>CPU</h2>
+                        </a>
+
+                        <p class="description">
+                            The CPU stands for Central Processing Unit. It is often called the brain of the computer because it processes instructions and performs calculations that allow programs to work.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
         </div>
 
-        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
+        <!-- End gallery content -->
+
     </main>
 
-    <!---------------------------------- Begin the footer ------------->
+    <!-- Begin footer -->
     <footer>
-        <span class="title d-block">Example of a Footer Title</span>
+        <span class="title d-block">My Computer Parts Gallery</span>
+
         <div class="container py-1" id="footerTable">
             <ul class="list-unstyled d-flex justify-content-center">
                 <li class="mx-3">
@@ -164,7 +212,7 @@
             </ul>
         </div>
     </footer>
-    <!---------------------------------- End the footer ------------->
-</body>
+    <!-- End footer -->
 
+</body>
 </html>

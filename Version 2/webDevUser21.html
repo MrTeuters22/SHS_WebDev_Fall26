@@ -7,7 +7,7 @@
 
 <head>
 
-    <title>User ## Version 2.0 </title>
+    <title>Stars</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -17,40 +17,112 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
+    
     <style>
+        .star {
+            width: 0;
+            height: 0;
+            border-left: 50px solid transparent;
+            border-right: 50px solid transparent;
+            border-bottom: 35px solid gold;
+            position: relative;
+            margin-top: 50px;
+    }
 
+        .star::after {
+            content: "";
+            position: absolute;
+            top: 12px;
+            left: -50px;
+            width: 0;
+            height: 0;
+            border-left: 50px solid transparent;
+            border-right: 50px solid transparent;
+            border-top: 35px solid gold;
+     }
+     </style>
+     <style>
+        .star {
+            width: 150px;
+            height: 150px;
+            background: gold;
+            clip-path: polygon(
+                50% 0%,
+                61% 35%,
+                98% 35%,
+                68% 57%,
+                79% 91%,
+                50% 70%,
+                21% 91%,
+                32% 57%,
+                2% 35%,
+                39% 35%
+        );
+     }
     </style>
-</head>
 
-<body>
-    <main class="wideMargin">
+     
+     </head>
+     <body>
 
-        <!-- Your 1st Heading-->
-        <h1>About Me</h1>
-        <div id="tags">
+    <div class ="star"></div>
+
+    </body>
+    </html>
+        
             <p>
-                This is my first webpage! I was able to code all the HTML and CSS in order to make it.
-                Watch out world of web design here I come!
+                <strong>Stars</strong> are massive celestial bodies that emit light and heat due to nuclear fusion in their cores.
             </p>
 
-            <h2>Heading Examples</h2>
+            <h2>Types of Stars</h2>
 
             <!-- Put your Headings ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
-
+            <h2>Main Type</h2>
+            <p>Main sequence stars are the most common type of star in the universe.</p>
+            <h2>Other Types</h2>
+            <p>There are several other types of stars, each with unique characteristics and life cycles.</p>
             <!-- Put your Headings ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
 
-            <h2>Examples of "Other" HTML elements</h2>
-
+            <h2>Features of Stars</h2>
+            <p>Stars have several key features that define their characteristics and behavior.</p>
+            <a href="https://science.nasa.gov/universe/stars/"> About stars</a>
             <!-- Put your 8 examples of other elements ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
 
+            This Link talks more about stars <del>Stars</del> Sky
+            <abbr title="Stars" > Stars </abbr>
+            <ins>Stars</ins>
+            <sub> In here I am talking about stars and I don't know what to say </sub>
+            <small>I don't even know what I am doing in here</small>
+            <progress value="80" max="100" > </progress >
             <!-- Put your 8 examples of other elements ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
         </div>
         <div id="banner">
         </div>
         <div id="face">
-
+             <div class="left eye">
+         <div class="pupil">
+         </div>
+    </div>
+        <div class="right eye">
+         <div class="pupil">
+         </div>
         </div>
+        <div id="mouth">
+        </div>
+        </div>
+        <div>
+            <h1>Properties of Stars</h1>
+        <section>
+             <h2>Introduction</h2>
+        <p>In here I am talking about stars I don't know what I am doing</p>
+        </section>
+
+        <section>
+            <h2>No idea</h2>
+        <p>No idea what to write here</p>
+        </section>
+        </div>
+            <a href="https://srar.selfreportedtranscript.com/Login.aspx"> 2nd link for web </a>
     </main>
 
 

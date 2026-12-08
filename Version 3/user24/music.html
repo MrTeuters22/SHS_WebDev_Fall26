@@ -1,19 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 3.0
-        Name:
-        Date Completed:
+        Name: Zuhaib Abdi
+        Date Completed: 11/23/2026
     -->
 
 <head>
 
-    <title>Music for Web Dev User ## </title>
-
+    <title>Web Dev User 24 - My Favorite Anime Characters</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 3.0 - My Favorite Music">
+    <meta name="description" content="SHS WebDev Version 3.0 - User 24 - My Favorite Anime Characters">
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -23,7 +24,7 @@
     <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
     <!-- Custom -->
-    <link rel="stylesheet" href="">
+    <link rel="stylesheet" href="CSS/style.css">
 
     <!-- JavaScript -->
     <!-- These are needed to get the responsive menu to work -->
@@ -33,11 +34,15 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-    </style>
+    footer {
+        font-size: 12px;
+        text-align: center;
+    }
+
+    td {
+        color: #FF0000 !important;
+    }
+</style>
 </head>
 
 <body>
@@ -51,15 +56,14 @@
 
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
                 <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link active">Home</a>
+                        <a href="index.html" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
                         <a href="aboutMe.html" class="nav-link">About Me</a>
                     </li>
                     <li class="nav-item">
-                        <a href="music.html" class="nav-link">Music</a>
+                        <a href="music.html" class="nav-link active">Favorite Characters</a>
                     </li>
                     <li class="nav-item">
                         <a href="list.html" class="nav-link">Lists</a>
@@ -67,7 +71,6 @@
                     <li class="nav-item">
                         <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
                     </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
                 <form class="d-flex">
                     <button class="btn btn-primary" type="button">Login</button>
@@ -79,59 +82,55 @@
 
     <main class="container-fluid mt-3">
 
-        <h1 class="text-left my-3" tabindex="0">Music</h1>
-        <!-- Edit this line for the title of your page -->
+        <h1 class="text-left my-3" tabindex="0">Favorite Characters</h1>
 
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-        <h2>My Top 5 Favorite Songs</h2>
-        <table id="songs">
+        <h2>My Top 5 Favorite Anime Characters</h2>
+        <table id="songs" class="table table-bordered">
             <thead>
                 <tr>
                     <th>Rank</th>
-                    <th>Artist</th>
-                    <th>Song</th>
-                    <th>Album Art</th>
+                    <th>Character</th>
+                    <th>Series</th>
+                    <th>Image</th>
                 </tr>
             </thead>
-            <tr>
+           <tr style="--bs-table-bg: yellow;">
                 <td>1</td>
-                <td>Rush</td>
-                <td>Fly By Night</td>
-                <td></td>
-            </tr>
+            <td style="color:lime !important; background-color:blue;">Ippo Makunouchi</td>
+            <td>Hajime no Ippo</td>
+            <td><img src="images/ippo.jpg" alt="Ippo Makunouchi" width="150"></td>
+</tr>
             <tr>
                 <td>2</td>
-                <td>BNL</td>
-                <td>One Week</td>
-                <td></td>
+                <td>Monkey D. Luffy</td>
+                <td>One Piece</td>
+                <td><img src="images/luffy.jpg" alt="Monkey D. Luffy" width="150"></td>
             </tr>
             <tr>
                 <td>3</td>
-                <td>Dave Matthews Band</td>
-                <td>Grey Street</td>
-                <td></td>
+                <td>Gohan</td>
+                <td>Dragon Ball Z</td>
+                <td><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgPT6mgeytLxWPbqy9JrK2MssSEAYLuuOR8ZvXWZzuMA&s=10" alt="Gohan" width="150"></td>
             </tr>
             <tr>
                 <td>4</td>
-                <td>Modest Mouse</td>
-                <td>One Chance</td>
-                <td></td>
+                <td>Gun Park</td>
+                <td>Lookism</td>
+                <td><img src="images/gun.jpeg" alt="Gun Park" width="150"></td>
             </tr>
             <tr>
                 <td>5</td>
-                <td>New Radicals</td>
-                <td>Someday We'll Know</td>
-                <td></td>
+                <td>Himura Kenshin</td>
+                <td>Rurouni Kenshin</td>
+                <td><img src="images/kenshin.jpg" alt="Himura Kenshin" width="150"></td>
             </tr>
         </table>
     </main>
-    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-
 
     <!---------------------------------- Begin the footer ------------->
     <footer>
         <div>
-            Music can be found here <a href="https://music.amazon.com"> Amazon Music</a>
+            Webpage made by Zuhaib Abdi - User 24
         </div>
     </footer>
     <!---------------------------------- End the footer ------------->

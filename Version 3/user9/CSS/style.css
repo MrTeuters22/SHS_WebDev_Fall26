@@ -6,16 +6,55 @@ table {
 	text-align: left;
 	border-collapse: collapse;
 	border-spacing: 0px;
+	min-width: 70%;
+	background-color: rgba(255, 255, 255, 0.9);
 }
 
 tr {
 	border: 1px solid #ffffff;
 	text-align: center;
-	background-color:#9FB6CD; 
+	background-color: #9FB6CD;
 }
 
 th {
 	text-align: center;
 	color: #ffffff;
 	background-color: #003366;
+	padding: 0.75rem;
+}
+
+td {
+	padding: 0.65rem;
+}
+
+body {
+	background-color: #e8eef5;
+	background-image: linear-gradient(rgba(240, 245, 250, 0.82), rgba(240, 245, 250, 0.9)), url("../images/mountain-background.svg");
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-attachment: fixed;
+}
+
+ol {
+	list-style-type: decimal-leading-zero;
+	padding-left: 2.5rem;
+}
+
+ul {
+	list-style-type: square;
+	padding-left: 2.5rem;
+}
+
+li {
+	margin-bottom: 0.4rem;
+}
+
+.game-table img {
+	display: block;
+	width: 150px;
+	max-width: 28vw;
+	height: 90px;
+	margin: 0 auto;
+	object-fit: cover;
 }

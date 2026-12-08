@@ -19,3 +19,56 @@ th {
 	color: #ffffff;
 	background-color: #003366;
 }
+body {
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+ol {
+    color: darkblue;
+    font-size: 20px;
+}
+
+ul {
+    color: darkgreen;
+    font-size: 20px;
+    list-style-type: square;
+}
+.button.blue {
+    background-color: blue;
+}
+
+.button.dark {
+    background-color: black;
+}
+
+.button.purple {
+    background-color: purple;
+}
+
+.button.rounded {
+    border-radius: 25px;
+}
+
+.button.shadow {
+    box-shadow: 4px 4px 8px gray;
+}
+
+.button.outlined {
+    border: 3px solid black;
+}
+
+.title {
+    color: red;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+    font-size: 2rem;
+}
+
+.title-small {
+    font-size: .5rem;
+}

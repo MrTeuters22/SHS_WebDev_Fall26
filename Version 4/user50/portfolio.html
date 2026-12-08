@@ -44,6 +44,33 @@
         #rainbow {
             width: 100%;
         }
+        #knowledge > * {
+            border: 3px red solid;
+        }
+        p + * {
+            background-color: #FFFF00;
+        }
+        #knowledge ul li::marker{
+            color: rgb(121, 189, 235);
+            content:"🐯";
+        }
+        #rainbow td:hover {
+            background-color: black;
+        }
+        footer i:hover {
+            color: #64e1df;
+            transform: scale(1.4) rotate(10deg);
+            transition: 0.3s;
+        }
+        h1:focus {
+            color:darkseagreen;
+            text-shadow: 2px 2px 8px skyblue;
+            outline: none;
+        }
+        #knowledge ul li:first-child {
+            background-color:rgba(255, 0, 255, 0.254);
+            font-weight: bold;
+        }
     </style>
 </head>
 

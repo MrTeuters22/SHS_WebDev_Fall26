@@ -1,3 +1,5 @@
+@import url(rainbow.css);
+/* Basic Button Styling */
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -11,27 +13,129 @@
 	cursor: pointer;
 }
 
-.button1 {
+/* Button Subclasses */
+.button-largeRadius {
+	border-radius: 30px;
+}
+
+.button-smallRadius {
+	border-radius: 5px;
+}
+
+/* Button Colors */
+.red {
+	background-color: #ff0000;
+	color: white;
+}
+
+
+/* Three New Button Classes */
+.button-purple {
+	background-color: purple;
+	color: white;
+	border-radius: 10px;
+}
+
+.button-rounded {
+	background-color: orange;
+	color: white;
+	border-radius: 30px;
+	padding: 15px 30px;
+}
+
+.button-shadow {
+	background-color: navy;
+	color: white;
+	box-shadow: 3px 3px 8px gray;
 	border-radius: 8px;
 }
 
-.button2 {
-	border-radius: 30%;
+/* Button Hover */
+button:hover {
+	color: red;
 }
 
-.red {
-	background-color: #ff0000;
+/* Table Styling */
+td {
+	padding: 20px;
 }
 
-td{
-	padding:20px;
-}
-
-table{
+table {
 	margin-left: auto;
 	margin-right: auto;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+/* Heading Styling */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+	text-align: center;
+}
+
+/* Title Classes */
+.title {
+	color: red;
+	font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+	font-size: 2rem;
+}
+
+.title-small {
+	font-size: .5rem;
+}
+
+/* ID Selectors */
+#morecontent {
+	background-color: yellow;
+}
+
+#hireButtons {
+	background-color: lightblue;
+	padding: 15px;
+	border: 2px solid navy;
+}
+
+#footerTable {
+	background-color: lightgray;
+	padding: 10px;
+	border: 1px solid black;
+}
+
+/* Footer Styling */
+footer {
+	font-size: 12px;
+	text-align: center;
+}
+
+/* Universal Selector */
+* {
+	font-family: Arial, sans-serif;
+	box-sizing: border-box;
+}#knowledge > * {
+    border: 3px red solid;
+}
+p + * {
+    background-color: #FFFF00;
+}
+#knowledge > ul > li::marker {
+    color: red;
+}
+#rainbow td:hover {
+    background-color: black;
+}
+a:hover {
+    color: red;
+}
+
+a:focus {
+    color: blue;
+}
+
+li:first-child {
+    font-weight: bold;
 }

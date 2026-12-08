@@ -39,10 +39,72 @@
             font-size: 12px;
             text-align: center;
         }
-        
         #rainbow {
             width: 100%;
         }
+        #gallery {
+        font-family: "Montserrat", sans-serif;
+        line-height: 1.5em;
+        text-align: center;
+        }
+        .container {
+        display: inline-block;
+        margin: 3%;
+        perspective: 1000px;
+        }
+        .flipper {
+        position: relative;    
+        transition: 0.6s;
+        transform-style: preserve-3d;
+        }
+        .front, .back {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 250px;
+        height: 320px;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+        backface-visibility: hidden;
+        }
+        .front{
+        z-index:2;
+        }
+
+        .back{
+        transform:rotateY(180deg);
+        }
+        img {
+        width: 100%;
+        }
+        .container, .front, .back {
+        width: 250px;
+        height: 320px;
+        }
+        .container:hover .flipper {
+        transform: rotateY(180deg);
+        }
+        a {
+        color: purple;
+        }
+        .caption, .back h1 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 1.7em;
+        padding: 10px 10px 0 10px;
+        margin: 0;
+        text-align: center;
+        }
+        p.caption {
+        position: absolute;
+        bottom: 1vh;
+        font-size: 2.5em;
+        color:purple;
+        }
+        .description {
+        font-size: 0.9em;
+        padding: 0 20px 20px 20px;
+        text-align: left;
+        }
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
     </style>
 </head>
 
@@ -85,7 +147,7 @@
 
     <main class="container-fluid mt-3">
 
-        <h1 class="text-left my-3 title" tabindex="0">Check out my favorite images</h1>
+        <h1 class="text-left my-3 title" tabindex="0">Check out my favorite video games</h1>
         <!-- Edit this line for the title of your page -->
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
@@ -95,14 +157,14 @@
             <div class="container">
                 <div class="flipper">
                     <div class="front">
-                        <img src="https://www.axiomtek.com/Download/Ptype3/en-US/ATX_Motherboard.jpg" alt="ATX_Motherboard">
-                        <p class="caption">Computer Part</p>
+                        <img src="images/GodWar.png" style="width: 250px; height: 250px;" alt="God of War">
+                        <p class="caption">Video Game</p>
                     </div>
                     <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Motherboard" target="_blank">
-                            <h2 class="mh-100">Motherboard</h2>
+                        <a href="https://www.playstation.com/en-us/god-of-war/?srsltid=AY6E960fDaSwjekDg7HmMUCI-eVEa3Dg89W25p_gGNyyfooCLOthwVHx" target="_blank">
+                            <h2 class="mh-100">God of War</h2>
                         </a>
-                        <p class="description">A motherboard (also called mainboard, main circuit board, or mobo) is the main printed circuit board (PCB) in general-purpose computers and other expandable systems.</p>
+                        <p class="description">action-adventure video game franchise created by David Jaffe and developed by Sony's Santa Monica Studio, following a Spartan warrior named Kratos as he battles mythological gods and monsters</p>
                     </div>
                 </div>
             </div>
@@ -110,14 +172,14 @@
             <div class="container">
                 <div class="flipper">
                     <div class="front">
-                        <img src="https://sc04.alicdn.com/kf/H2d9c1b6b8d5748efb5cc2fca2c0ae8e2U.jpg" alt="RAM Stick">
-                        <p class="caption">Computer Part</p>
+                        <img src="images/Wukong.jpeg" style="width: 250px; height: 250px;" alt="wukong">
+                        <p class="caption">Video Game</p>
                     </div>
                     <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Random-access_memory" target="_blank">
-                            <h2>RAM</h2>
+                        <a href="https://gamesci.cn/wukong" target="_blank">
+                            <h2>Black Myth Wukong</h2>
                         </a>
-                        <p class="description">Random-access memory is a form of computer memory that can be read and changed in any order, typically used to store working data and machine code</p>
+                        <p class="description">a single-player action RPG developed by Game Science and inspired by the 16th-century Chinese novel Journey to the West</p>
                     </div>
                 </div>
             </div>
@@ -125,14 +187,29 @@
             <div class="container">
                 <div class="flipper">
                     <div class="front">
-                        <img src="https://www.notebookcheck.net/fileadmin/Notebooks/NVIDIA/Turing/nvidia_TU117_chip.jpg" alt="NVIDIA GPU">
-                        <p class="caption">Computer Part</p>
+                        <img src="images/Asgards.png" style="width: 250px; height: 250px;" alt="Asgards Wrath">
+                        <p class="caption">Video Game</p>
                     </div>
                     <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit" target="_blank">
-                            <h2 class="">GPU</h2>
+                        <a href="https://sanzaru.com/" target="_blank">
+                            <h2 class="">Asgards Wrath</h2>
                         </a>
-                        <p class="description">A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.</p>
+                        <p class="description">a single-player virtual reality action RPG developed by Sanzaru Games Released on December 15, 2023, follows your pursuit of the Norse trickster god Loki across vast mythological realms</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="container">
+                <div class="flipper">
+                    <div class="front">
+                        <img src="images/BladeZero.png" alt="Phantom Blade Zero" style="width: 250px; height: 250px;">
+                        <p class="caption">Video Game</p>
+                    </div>
+                    <div class="back">
+                        <a href="https://pbz.s-game.com/m/en-US/" target="_blank">
+                            <h2 class="caption">Phantom Blade Zero</h2>
+                        </a>
+                        <p class="description">Phantom Blade Zero is a 2026 "kungfupunk" wuxia action role-playing game from S-Game for PlayStation 5 and PC, where you play as an assassin named Soul who has just 66 days to live after being framed for murdering his leader</p>
                     </div>
                 </div>
             </div>

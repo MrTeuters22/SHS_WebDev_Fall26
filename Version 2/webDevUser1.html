@@ -1,13 +1,14 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 2.0
-        Name:
-        Date Completed:
-    -->
+        Name: Sofia
+        Date Completed: November 30, 2026
+-->
 
 <head>
 
-    <title>User ## Version 2.0 </title>
+    <title>User Sofia Version 2.0</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -20,15 +21,77 @@
 
     <style>
 
+        /* Banner */
+        #banner {
+            border: 5px outset red;
+            background-color: lightblue;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Smiley Face */
+        div#face {
+            width: 40vw;
+            height: 40vw;
+            max-width: 400px;
+            max-height: 400px;
+            margin: 0 auto;
+            position: relative;
+            background: pink;
+            margin-top: 2rem;
+        }
+
+        div#face, div#face * {
+            border-radius: 50%;
+        }
+
+        .eye {
+            width: 25%;
+            height: 25%;
+            background: white;
+            position: absolute;
+            top: 20%;
+        }
+
+        .left.eye {
+            left: 20%;
+        }
+
+        .right.eye {
+            right: 20%;
+        }
+
+        .pupil {
+            background: blue;
+            width: 50%;
+            height: 50%;
+            position: relative;
+            left: 25%;
+            transform-origin: bottom;
+        }
+
+        #mouth {
+            position: relative;
+            width: 60%;
+            left: 20%;
+            height: 25%;
+            border: 1vw solid transparent;
+            border-radius: 50%;
+            top: 50%;
+            border-bottom-color: black;
+        }
+
     </style>
 </head>
 
 <body>
     <main class="wideMargin">
 
-        <!-- Your 1st Heading-->
+        <!-- Your 1st Heading -->
         <h1>About Me</h1>
+
         <div id="tags">
+
             <p>
                 This is my first webpage! I was able to code all the HTML and CSS in order to make it.
                 Watch out world of web design here I come!
@@ -36,31 +99,79 @@
 
             <h2>Heading Examples</h2>
 
-            <!-- Put your Headings ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
-
-            <!-- Put your Headings ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
+            <h1>Welcome to My Website!</h1>
+            <h2>My Interests</h2>
+            <h3>My Favorite Things</h3>
 
             <h2>Examples of "Other" HTML elements</h2>
 
-            <!-- Put your 8 examples of other elements ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
+            <!-- 8 Examples of Other HTML Elements -->
 
-            <!-- Put your 8 examples of other elements ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
+            <p>Welcome to my website!</p>
+
+            <p><del>Old information</del></p>
+
+            <p><ins>New information</ins></p>
+
+            <p>Water is H<sub>2</sub>O.</p>
+
+            <p>My favorite number is 10<sup>th</sup>.</p>
+
+            <small>Thanks for visiting my website!</small>
+
+            <progress value="22" max="100"></progress>
+
+            <hr>
+
+            <p><abbr title="World Health Organization">WHO</abbr></p>
+
         </div>
+
+        <!-- Part 1: Banner -->
         <div id="banner">
+            <h2>Welcome to My Website!</h2>
+            <p>This is my awesome web development page.</p>
         </div>
+
+        <!-- Part 2: Smiley Face -->
         <div id="face">
 
+            <div class="left eye">
+                <div class="pupil">
+                </div>
+            </div>
+
+            <div class="right eye">
+                <div class="pupil">
+                </div>
+            </div>
+
+            <div id="mouth">
+            </div>
+
         </div>
+
+        <!-- Part 3: Specific Container -->
+        <section>
+            <h2>About My Website</h2>
+
+            <p>
+                Welcome to my website! I am learning how to use HTML
+                and CSS to create and design webpages. I am learning
+                how to organize information and make my website look
+                better using different elements.
+            </p>
+        </section>
+
     </main>
 
-
     <footer>
-
         <p>
-            <center> Webpage made by <a href="#" target="_blank">[your name]</a></center>
+            <center>
+                Webpage made by Sofia
+            </center>
         </p>
-
     </footer>
-</body>
 
+</body>
 </html>

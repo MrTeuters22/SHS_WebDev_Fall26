@@ -37,6 +37,66 @@
             font-size: 12px;
             text-align: center;
         }
+
+        body {
+      font-family: system-ui, sans-serif;
+      max-width: 500px;
+      margin: 40px auto;
+      line-height: 1.5;
+    }
+
+    /* 1. Interactive Pseudo-classes */
+    .btn {
+      padding: 10px 18px;
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    .btn:hover {
+      background-color: #1500ff; /* Mouse hovers over button */
+    }
+    .btn:active {
+      background-color: #ff0000; /* Button is actively clicked */
+    }
+
+    /* 2. Structural Pseudo-classes */
+    ul {
+      padding: 0;
+      list-style: none;
+      border: 1px solid #04deff;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    li {
+      padding: 8px 12px;
+    }
+    li:nth-child(even) {
+      background-color: #00ff3c; /* Styles every even item */
+    }
+    li:first-child {
+      font-weight: bold; /* Styles the first item */
+    }
+    li:last-child {
+      border-bottom: none;
+      color: #00ff3c; /* Styles the last item */
+    }
+
+    /* 3. Form State Pseudo-classes */
+    input {
+      padding: 8px;
+      border: 2px solid #5500ff;
+      border-radius: 4px;
+      outline: none;
+    }
+    input:focus {
+      border-color: #2563eb; /* Input is clicked/selected */
+    }
+    input:invalid {
+      border-color: #dc2626; /* Input fails validation (e.g., bad email) */
+    }
     </style>
 </head>
 
@@ -98,7 +158,7 @@
     <!---------------------------------- Begin the footer ------------->
     <footer>
         <div>
-            Webpage made by <a href="#" target="_blank">[your name]</a>
+            Webpage made by <a href="#" target="_blank">[Elias]</a>
         </div>
     </footer>
     <!---------------------------------- End the footer ------------->

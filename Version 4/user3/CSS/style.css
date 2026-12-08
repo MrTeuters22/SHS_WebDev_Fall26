@@ -1,37 +1,40 @@
-.button {
-	background-color: #4CAF50;
-	border: none;
-	color: white;
-	padding: 20px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	font-size: 16px;
-	margin: 4px 2px;
-	cursor: pointer;
+@import url(rainbow.css);
+
+/* Child Selector: immediate children of #knowledge */
+#knowledge > * {
+  border: 3px red solid;
 }
 
-.button1 {
-	border-radius: 8px;
+/* Adjacent Sibling Selector: element immediately following <p> */
+p + * {
+  background-color: #FFFF00;
 }
 
-.button2 {
-	border-radius: 30%;
+/* Marker Pseudo-element: outer list titles only */
+#knowledge > li::marker {
+  color: red;
+  content: "😜 ";
 }
 
-.red {
-	background-color: #ff0000;
+/* Hover Pseudo-class: ONLY rainbow table cells turn black */
+#rainbow td:hover {
+  background-color: black !important;
 }
 
-td{
-	padding:20px;
+/* Extra Pseudo-class 1: :hover on footer icons */
+footer i:hover {
+  color: #0d6efd;
+  transform: scale(1.2);
 }
 
-table{
-	margin-left: auto;
-	margin-right: auto;
+/* Extra Pseudo-class 2: :active on Login button */
+.btn-primary:active {
+  background-color: #198754 !important;
+  border-color: #198754 !important;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+/* Extra Pseudo-class 3: :focus on main heading */
+h1.title:focus {
+  outline: 3px dashed orange;
+  background-color: #f8f9fa;
 }

@@ -1,12 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 3.0
-        Name:
+        Name: Alexander Krueger
         Date Completed:
     -->
 
-<head>
+<head> 
 
+<style> 
+h3 {
+  padding: 50px;
+  background-color: rgb(15, 15, 243);
+}.  
+h3 {
+  padding: 50px;
+  background-color: rgb(79, 125, 233);
+  display: inline-block;
+}
+p {
+  padding-top: 5px;
+  padding-bottom: 50px;
+  padding-left: 30px;
+  padding-right: 5px;
+  background-color: rgb(116, 116, 238);
+}
+p {
+  padding: 5px 50px 30px 5px;  /* Top  Right  Bottom  Left */
+  background-color: rgb(57, 129, 230); 
+}
+p {   
+padding: 20px 10px;  /* Vertical  Horizontal */
+}
+p {
+  padding: 5px 50px 30px 5px;
+  margin-bottom: 50px;          /* Add this */
+}
+strong {
+  margin: 50px;
+  background-color: rgb(16, 8, 236);
+}
+strong {
+  padding: 50px;
+  background-color: rgb(116, 157, 246);
+}
+p{
+padding: 5px 50px 30px 5px;
+background-color: rgb(59, 59, 243);
+margin-top: 25px;
+margin-bottom: 50px;
+}
+h3 {
+  padding:50px;
+  background-color: rgb(4, 78, 252);
+  display: inline-block;
+  border: 1px solid #3892ed;
+  border-bottom: 1px solid #8fb6dd;
+  border-right: 3px dotted #0000ff;
+  border-top: 5px inset;
+  border-left: 3px dashed #09b3f1;
+}
+
+</style>
     <title>Web Dev User ## </title>
 
     <!-- Meta -->
@@ -41,6 +95,27 @@
             font-size: 12px;
             text-align: center;
         }
+
+/* CSS Box Model Assignment */
+.box-demo h3 {
+    padding: 50px;
+    background-color: lavender;
+    display: inline-block;
+    border: 1px solid #5D6063;
+}
+
+.box-demo p {
+    padding: 5px 50px 30px 5px;
+    background-color: lavender;
+    margin-top: 25px;
+    margin-bottom: 50px;
+}
+
+.box-demo strong {
+    padding: 50px;
+    background-color: lightblue;
+}
+
     </style>
 </head>
 
@@ -76,6 +151,28 @@
         <h1 class="text-left my-3">About Me</h1><!-- Edit this line for the title of your page -->
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+             <h3>Headings Are Block Elements</h3>
+
+<p>paragraphs are blocks, too.<em>However</em>, &lt;em&gt; and &lt;strong&gt;
+elements are not. They are <strong>inline</strong> elements.</p>
+
+<div class="box-demo">
+
+    <h3>CSS Box Model Demonstration</h3>
+
+    <p>
+        Paragraphs are blocks too. <em>However</em> things like
+        <strong>strong</strong> elements are inline elements.
+    </p>
+
+    <div style="padding-top: 1px"></div>
+
+    <p>
+        Block elements define the flow of the HTML document,
+        while inline elements do not.
+    </p>
+
+</div>
 
         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
     </main>
@@ -83,7 +180,7 @@
     <!---------------------------------- Begin the footer ------------->
     <footer class="wideMargin">
         <div>
-            Webpage made by <a href="#" target="_blank">[your name]</a>
+            Webpage made by <a href="#" target="_blank">[Lucas Zheng]</a>
         </div>
     </footer>
     <!---------------------------------- End the footer ------------->

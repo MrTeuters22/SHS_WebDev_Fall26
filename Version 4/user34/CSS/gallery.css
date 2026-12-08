@@ -1,7 +1,4 @@
-@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
-* {
-  box-sizing: border-box;
-}
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Orbitron:wght@400..900&display=swap');
 
 #gallery {
   font-family: "Orbitron", sans-serif;
@@ -17,7 +14,7 @@
 
 .flipper {
   position: relative;
-  transition: 0.6s;
+  transition: 5s;
   transform-style: preserve-3d;
 }
 
@@ -53,7 +50,86 @@ img {
 }
 
 a {
-  color: black;
+  color: rgb(19, 3, 244);
+}
+
+.caption, .back h1 {
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+  padding: 10px 10px 0 10px;
+  margin: 0;
+  text-align: center;
+}
+
+p.caption {
+  position: absolute;
+  bottom: 1vh;
+}
+
+.description {
+  font-size: 0.9em;
+  padding: 0 20px 20px 20px;
+  text-align: left;
+}
+
+#gallery {
+  font-family: "Orbitron", sans-serif;
+  line-height: 1.5em;
+  text-align: center;
+}
+
+.container {
+    display: inline-block;
+    margin: 3%;
+    perspective: 1000px;
+}
+
+.flipper {
+    position: relative;    
+    transition: 5s;
+    transform-style: preserve-3d;
+}
+
+.front, .back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 320px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    backface-visibility: hidden;
+}
+
+.front{
+    z-index:2;
+}
+
+.back{
+    transform:rotateY(180deg);
+}
+
+img {
+  width: 100%;
+}
+
+.container, .front, .back {
+    width: 250px;
+    height: 320px;
+}
+
+.container:hover .flipper {
+  transform: rotateY(2700deg);
+}
+
+a {
+  color: rgb(0, 225, 255);
 }
 
 .caption, .back h1 {

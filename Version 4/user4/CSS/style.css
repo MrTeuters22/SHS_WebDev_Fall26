@@ -35,3 +35,69 @@ table{
 h1, h2, h3, h4, h5, h6{
 	text-align:center;
 }
+.button.blue {
+    background-color: blue;
+}
+
+.button.dark {
+    background-color: black;
+}
+
+.button.purple {
+    background-color: purple;
+}
+
+.button.rounded {
+    border-radius: 25px;
+}
+
+.button.shadow {
+    box-shadow: 4px 4px 8px gray;
+}
+
+.button.outlined {
+    border: 3px solid black;
+}
+
+.title {
+    color: red;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+    font-size: 2rem;
+}
+
+.title-small {
+    font-size: .5rem;
+}
+.title {
+    color: red;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+    font-size: 2rem;
+}
+
+.title-small {
+    font-size: .5rem;
+}
+#morecontent {
+    background-color: yellow;
+}
+
+#hireButtons {
+    background-color: lightgray;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#footerTable {
+    background-color: lightblue;
+    border: 2px solid black;
+}
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}

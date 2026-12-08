@@ -1,140 +1,152 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 3.0
-        Name:
+        Name: cam
         Date Completed:
     -->
 
 <head>
 
-    <title>Music for Web Dev User ## </title>
+    <title>My Favorite Sports Teams</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 3.0 - My Favorite Music">
+    <meta name="description" content="My favorite sports teams">
 
-    <!-- CSS -->
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Animate -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
-    <!-- Custom -->
-    <link rel="stylesheet" href="">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="CSS/style.css">
 
-    <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
 
-    <!-- Custom styles for this template -->
-    <style type="text/css">
-        footer {
-            font-size: 12px;
+    <!-- Internal Styling -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1, p {
+            color: white;
+            text-shadow: 2px 2px 4px black;
+        }
+
+        nav {
+            background-color: #003366;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+        }
+
+        nav a.active {
+            background-color: #9FB6CD;
+            color: black;
+        }
+
+        #songs {
+            border-collapse: collapse;
+        }
+
+        #songs th,
+        #songs td {
+            padding: 10px 25px;
             text-align: center;
         }
+
+        #songs img {
+            width: 100px;
+            height: auto;
+        }
+
+        td {
+            color: #FF0000;
+        }
     </style>
+
 </head>
 
 <body>
-    <!---------------------------------- Begin the nav-bar ------------->
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-        <div class="container-fluid">
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                <span class="navbar-toggler-icon"></span>
-            </button>
 
-            <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                    <li class="nav-item">
-                        <a href="index.html" class="nav-link active">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="aboutMe.html" class="nav-link">About Me</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="music.html" class="nav-link">Music</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="list.html" class="nav-link">Lists</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                    </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                </ul>
-                <form class="d-flex">
-                    <button class="btn btn-primary" type="button">Login</button>
-                </form>
-            </div>
-        </div>
+    <!-- Navigation Bar -->
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="music.html" class="active">Sports Teams</a>
+        <a href="list.html">My Lists</a>
     </nav>
-    <!---------------------------------- End the nav-bar ------------------------------------->
 
-    <main class="container-fluid mt-3">
+    <h1>My Favorite Sports Teams</h1>
 
-        <h1 class="text-left my-3" tabindex="0">Music</h1>
-        <!-- Edit this line for the title of your page -->
+    <p>These are my five favorite sports teams.</p>
 
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-        <h2>My Top 5 Favorite Songs</h2>
-        <table id="songs">
-            <thead>
-                <tr>
-                    <th>Rank</th>
-                    <th>Artist</th>
-                    <th>Song</th>
-                    <th>Album Art</th>
-                </tr>
-            </thead>
-            <tr>
-                <td>1</td>
-                <td>Rush</td>
-                <td>Fly By Night</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>2</td>
-                <td>BNL</td>
-                <td>One Week</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>3</td>
-                <td>Dave Matthews Band</td>
-                <td>Grey Street</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>4</td>
-                <td>Modest Mouse</td>
-                <td>One Chance</td>
-                <td></td>
-            </tr>
-            <tr>
-                <td>5</td>
-                <td>New Radicals</td>
-                <td>Someday We'll Know</td>
-                <td></td>
-            </tr>
-        </table>
-    </main>
-    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+    <table id="songs">
 
+        <tr>
+            <th>Rank</th>
+            <th>Team</th>
+            <th>Sport</th>
+            <th>League</th>
+            <th>Team Image</th>
+        </tr>
 
-    <!---------------------------------- Begin the footer ------------->
-    <footer>
-        <div>
-            Music can be found here <a href="https://music.amazon.com"> Amazon Music</a>
-        </div>
-    </footer>
-    <!---------------------------------- End the footer ------------->
+        <tr>
+            <td>1</td>
+            <td style="color:#00FF00; background-color:sienna;">Liverpool</td>
+            <td>Soccer</td>
+            <td>Premier League</td>
+            <td>
+                <img src="Liverpool.jpeg" alt="Liverpool logo">
+            </td>
+        </tr>
+
+        <tr style="background-color: lightyellow;">
+            <td>2</td>
+            <td>Barcelona</td>
+            <td>Soccer</td>
+            <td>La Liga</td>
+            <td>
+                <img src="Barcelona.jpeg" alt="Barcelona logo">
+            </td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Minnesota Timberwolves</td>
+            <td>Basketball</td>
+            <td>NBA</td>
+            <td>
+                <img src="Timberwolves.jpeg" alt="Minnesota Timberwolves logo">
+            </td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Houston Rockets</td>
+            <td>Basketball</td>
+            <td>NBA</td>
+            <td>
+                <img src="Rockets.jpeg" alt="Houston Rockets logo">
+            </td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Minnesota Vikings</td>
+            <td>Football</td>
+            <td>NFL</td>
+            <td>
+                <img src="Vikings.jpeg" alt="Minnesota Vikings logo">
+            </td>
+        </tr>
+
+    </table>
+
 </body>
-
 </html>

@@ -1,23 +1,22 @@
-@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
 * {
   box-sizing: border-box;
 }
 
 #gallery {
-  font-family: "Orbitron", sans-serif;
+  font-family: 'Racing Sans One', sans-serif;
   line-height: 1.5em;
   text-align: center;
 }
 
 .container {
   display: inline-block;
-  margin: 3%;
-  perspective: 1000px;
+  margin: 2%;
+  perspective: 800px; /* Stronger 3D depth than the default 1000px */
 }
 
 .flipper {
   position: relative;
-  transition: 0.6s;
+  transition: transform 0.7s ease-in-out;
   transform-style: preserve-3d;
 }
 
@@ -27,7 +26,10 @@
   left: 0;
   width: 250px;
   height: 320px;
-  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-radius: 12px;
+  border: 2px solid #212529;
+  background-color: #ffffff;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
   backface-visibility: hidden;
 }
 
@@ -37,10 +39,12 @@
 
 .back {
   transform: rotateY(180deg);
+  background-color: #f8f9fa;
 }
 
 img {
   width: 100%;
+  border-radius: 10px 10px 0 0;
 }
 
 .container, .front, .back {
@@ -48,17 +52,24 @@ img {
   height: 320px;
 }
 
+/* Custom Transformation & Angle on Hover: flips 180deg, scales up, and tilts slightly */
 .container:hover .flipper {
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) scale(1.06) rotateZ(-2deg);
 }
 
 a {
-  color: black;
+  color: #dc3545;
+  text-decoration: none;
 }
 
-.caption, .back h1 {
-  font-family: "Orbitron", sans-serif;
+a:hover {
+  text-decoration: underline;
+}
+
+.caption, .back h2 {
+  font-family: 'Racing Sans One', sans-serif;
   font-size: 1.7em;
+  letter-spacing: 1px;
   padding: 10px 10px 0 10px;
   margin: 0;
   text-align: center;
@@ -67,10 +78,13 @@ a {
 p.caption {
   position: absolute;
   bottom: 1vh;
+  width: 100%;
 }
 
 .description {
-  font-size: 0.9em;
-  padding: 0 20px 20px 20px;
+  font-family: Arial, sans-serif; /* Keeps small description text easy to read */
+  font-size: 0.88em;
+  line-height: 1.35em;
+  padding: 8px 18px 18px 18px;
   text-align: left;
 }

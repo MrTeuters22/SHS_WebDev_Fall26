@@ -1,4 +1,6 @@
+
 @import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
+
 * {
   box-sizing: border-box;
 }
@@ -17,7 +19,7 @@
 
 .flipper {
   position: relative;
-  transition: 0.6s;
+  transition: 0.8s;
   transform-style: preserve-3d;
 }
 

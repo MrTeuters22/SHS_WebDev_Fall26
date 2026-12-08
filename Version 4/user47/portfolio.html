@@ -36,6 +36,7 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+        
         footer {
             font-size: 12px;
             text-align: center;
@@ -43,6 +44,24 @@
         
         #rainbow {
             width: 100%;
+        }
+
+        #knowledge > * {
+        border: 3px red solid;
+        }
+
+        p + * {
+            background-color: #FFFF00;
+        }
+
+        div#knowledge li::marker {
+            color: red;
+            content: "😜";
+        }
+
+        table#rainbow td:hover{
+            background-color: black;
+            color: white;
         }
     </style>
 </head>
@@ -156,6 +175,7 @@
                 <li class="mx-3">
                     <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
                 </li>
+
             </ul>
         </div>
     </footer>

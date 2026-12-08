@@ -7,7 +7,7 @@
 
 <head>
 
-    <title>Web Dev User ## </title>
+    <title>About Me | Lucas Tippie</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -15,67 +15,115 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="SHS WebDev Version 3.0">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="CSS/style.css">
-
-    <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-
-    <!-- Custom styles for this template -->
-    <style type="text/css">
-        menu {
+    <style>
+        * { box-sizing: border-box; }
+        body {
             margin: 0;
-            padding: 0;
+            background: #f6f5f1;
+            color: #202735;
+            font: 16px/1.55 system-ui, sans-serif;
+        }
+        .wideMargin, .nav-inner { width: min(92%, 960px); margin: auto; }
+        nav { background: #16212e; color: white; }
+        .nav-inner { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 18px; padding: 12px 0; }
+        nav a { color: #e5e9ef; text-decoration: none; padding: 4px 0; }
+        nav a:hover, nav a:focus-visible { text-decoration: underline; }
+        nav [aria-current] { color: #c3ef80; border-bottom: 2px solid; }
+        .brand { font-weight: 800; margin-right: auto; }
+        .profile {
+            margin: 28px 0;
+            padding: clamp(24px, 5vw, 56px);
+            background: linear-gradient(120deg, #172634, #284d49);
+            border-left: 8px solid #a9d66e;
+            border-radius: 8px;
+            color: white;
+        }
+        h1, h2, h3 { line-height: 1.15; }
+        .profile h1 { margin: 0 0 12px; font-size: clamp(2.6rem, 7vw, 5rem); letter-spacing: -.05em; }
+        .profile p { margin: 0; max-width: 48ch; }
+        .box-model { padding: clamp(16px, 4vw, 40px); border: 1px solid #d7dbd5; border-radius: 8px; background: white; }
+        .box-model h2 { margin: 0 0 20px; font-size: clamp(1.6rem, 4vw, 2.4rem); }
+        .layers { margin: 0 0 28px; max-width: 560px; font: 600 .85rem/1.4 monospace; }
+        .layers div { padding: 8px 14px 12px; }
+        .layer-margin { background: #ffdfad; border: 1px dashed #855c20; }
+        .layer-border { background: #32475a; color: white; }
+        .layer-padding { background: lavender; color: #27233c; }
+        .layer-content { background: lightblue; text-align: center; }
+        .box-model h3, .box-model strong { max-width: 100%; overflow-wrap: anywhere; }
+        .box-model h3 {
+            display: inline-block;
+            padding: 50px;
+            background-color: lavender;
+            border-bottom: 1px solid #5D6063;
+            border-right: 3px dotted #0000ff;
+            border-top: 5px inset;
+            border-left: 3px dashed #e9e9e9;
         }
 
-        .wideMargin {
-            margin: 15px;
+        .box-model p {
+            padding: 5px 50px 30px 5px;
+            background-color: lavender;
+            margin-top: 25px;
+            margin-bottom: 50px;
         }
 
-        footer {
-            font-size: 12px;
-            text-align: center;
+        .box-model strong {
+            display: inline-block;
+            padding: 50px;
+            background-color: lightblue;
         }
+
+        footer { padding: 24px 0; color: #46535b; font-size: .9rem; }
     </style>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 
 <body>
     <!---------------------------------- Begin the nav-bar ------------------------------------------>
-    <menu>
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-            <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="navbar-nav">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your Menu ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                    <a href="index.html" class="nav-item nav-link">Home</a>
-                    <a href="aboutMe.html" class="nav-item nav-link active">About Me</a>
-                    <a href="music.html" class="nav-item nav-link">Music</a>
-                    <a href="list.html" class="nav-item nav-link">Lists</a>
-                    <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-item nav-link disabled"
-                        tabindex="-1">Contact</a>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your Menu ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                </div>
-                <div class="navbar-nav ml-auto">
-                    <a href="#" class="nav-item nav-link disabled">Login</a>
-                </div>
-            </div>
-        </nav>
-        <!---------------------------------- End the nav-bar ------------------------------------->
-    </menu>
+    <nav aria-label="Main navigation">
+        <div class="nav-inner">
+            <a class="brand" href="http://shakonet.isd720.com">WebDev</a>
+            <a href="index.html">Home</a>
+            <a href="aboutMe.html" aria-current="page">About Me</a>
+            <a href="music.html">Music</a>
+            <a href="list.html">Lists</a>
+        </div>
+    </nav>
 
     <main class="wideMargin">
 
-        <h1 class="text-left my-3">About Me</h1><!-- Edit this line for the title of your page -->
+        <header class="profile">
+            <h1>About Me</h1>
+            <p>I'm Lucas Tippie. I go to Shakopee High School and I'm into cars and web design.</p>
+        </header>
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
+        <section class="box-model">
+            <h2>CSS Box Model Demonstration</h2>
+            <figure class="layers" aria-label="Box model layers from outside to inside">
+                <div class="layer-margin">Margin
+                    <div class="layer-border">Border
+                        <div class="layer-padding">Padding
+                            <div class="layer-content">Content</div>
+                        </div>
+                    </div>
+                </div>
+            </figure>
+            <h3>Headings Are Block Elements</h3>
+            <p>
+                Paragraphs are blocks too. <em>However</em>, &lt;em&gt; and
+                &lt;strong&gt; are <strong>inline</strong> elements.
+            </p>
+
+            <div style="padding-top: 1px"></div>
+
+            <p>
+                Block elements define the flow of the HTML document, while inline
+                elements flow within a line of text. The lavender area shows the padding around this text.
+                The white gap above this paragraph shows the margins and the 1px spacer.
+            </p>
+        </section>
 
         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
     </main>
@@ -83,7 +131,7 @@
     <!---------------------------------- Begin the footer ------------->
     <footer class="wideMargin">
         <div>
-            Webpage made by <a href="#" target="_blank">[your name]</a>
+            Webpage made by Lucas Tippie
         </div>
     </footer>
     <!---------------------------------- End the footer ------------->

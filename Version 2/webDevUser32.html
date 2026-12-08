@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 2.0
-        Name:
-        Date Completed:
+        Name:Morris
+        Date Completed:Nov 16
     -->
 
 <head>
 
-    <title>User ## Version 2.0 </title>
+    <title>User 32 Version 2.0 </title>
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -17,13 +17,100 @@
 
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
-
+    
     <style>
+#banner{
+    border: 5px outset red;
+    background-color: lightblue;
+    text-align: center;
+}div#face {
+    width: 40vw;
+    height: 40vw;
+    max-width: 500px;
+    max-height: 500px;
+    margin: 0 auto;
+    position: relative;
+    background: rgb(123, 207, 255);
+    margin-top: 2rem;
+}
 
+div#face, div#face * {
+    border-radius: 50%;
+}
+
+.eye {
+    width: 25%;
+    height: 25%;
+    background: #fff;
+    position: absolute;
+    top: 30%;
+}
+
+.left.eye {
+    left: 25%;
+}
+
+.right.eye {
+    right: 25%;
+}
+
+.pupil {
+    background: #000;
+    width: 50%;
+    height: 50%;
+    position: relative;
+    left: 25%;
+    top: 35%;
+    transform-origin: bottom;
+}
+
+#mouth {
+    position: relative;
+    width: 60%;
+    left: 18%;
+    height: 25%;
+    border: 1vw solid transparent;
+    border-radius: 50%;
+    top: 50%;
+    border-bottom-color: #000;
+    .hidden {
+    display: none;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+}
     </style>
 </head>
 
 <body>
+    <main>
+        <div id="main" class="hidden" tabindex="-1"></div>
+    <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
     <main class="wideMargin">
 
         <!-- Your 1st Heading-->
@@ -47,18 +134,54 @@
             <!-- Put your 8 examples of other elements ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
         </div>
         <div id="banner">
+            <p>welcome to my webpage!</p>
         </div>
         <div id="face">
+          <div class="left eye">
+         <div class="pupil">
+         </div>
+    </div>
+    <div class="right eye">
+         <div class="pupil">
+         </div>
+    </div>
+    <div id="mouth">
+    </div>
 
         </div>
     </main>
 
 
-    <footer>
+    <h1>heading</h1>
+        <h2>heading</h2>
+        <h3>heading</h3>
+        <h4>heading</h4>
+        <h5>heading</h5>
+        <h6>heading</h6>
+        <h7>heading</h7>
+        <p>hello.  <del>hey</del>.  there</p>
+        <p>Hello I'm <ins><strong>Morris</strong></ins></p>
+        <p>they like to play at the <sub><em>park</em></sub></p>
+        <p>they like to play at the <sup><em>park</em></sup></p>
+        <p>However, they just saty at <small><em>home</em></small> today</p>
+        <progress value="50" max="100" > </progress >
+        <hr>
+        <abbr title="Morris Huang" > MH </abbr>
+        <footer>
 
         <p>
-            <center> Webpage made by <a href="#" target="_blank">[your name]</a></center>
+            <center> Webpage made by <a href="#" target="_blank">Morris</a></center>
         </p>
+        <h1>HEY GUYS </h1>
+<section>
+    <h2>Introduction or 1st Point</h2>
+    <p>Content in here that explains your 1st point</p>
+</section>
+
+<section>
+    <h2>2nd Point</h2>
+    <p>Content in here that explains your 2nd point</p>
+</section>
 
     </footer>
 </body>
