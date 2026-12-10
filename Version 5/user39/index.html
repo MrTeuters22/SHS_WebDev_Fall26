@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark"></html>
 <!--Version 5.0
     Name:
     Date Completed:
@@ -100,7 +100,7 @@ h1, .navbar-brand {
 footer {
     font-size: 13px;
     text-align: center;
-    background-color: #f8f9fa;
+    background-color:#343a40;
     border-top: 3px solid #dc3545;
     margin-top: 30px;
     padding-top: 20px;
@@ -111,6 +111,21 @@ footer h5, footer h6 {
     font-weight: 700;
     text-transform: uppercase;
 }
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.navbar .nav-link {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: #dc3545 !important;
+}
     </style>
 </head>
 
@@ -118,48 +133,42 @@ footer h5, footer h6 {
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
 
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark" aria-label="Main Navigation">
-            <div class="container-fluid">
-                <a href="http://isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-danger border-3 sticky-top">
+    <div class="container">
+        <!-- Brand Logo / Title -->
+        <a class="navbar-brand fw-bold text-uppercase d-flex align-items-center" href="index.html">
+            <span class="text-danger me-1">PROJECT</span> <span class="text-white">D</span>
+        </a>
 
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav me-auto">
-                        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                        <li class="nav-item">
-                            <a href="#" class="nav-link active">Home</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                              Link
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a href="mailto:sample@https://gmail.com" class="nav-link disabled" tabindex="-1">Contact</a>
-                        </li>
-                        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                    </ul>
-                    <form class="d-flex">
-                        <button class="btn btn-danger" type="button">Login</button>
-                    </form>
-                </div>
-            </div>
-        </nav>
+        <!-- Mobile Hamburger Button -->
+        <button class="navbar-toggler border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#projectDNav" aria-controls="projectDNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Nav Links -->
+        <div class="collapse navbar-collapse" id="projectDNav">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                    <a class="nav-link active text-danger fw-semibold" aria-current="page" href="index.html">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#drivers">Drivers</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#courses">Courses</a>
+                </li>
+                <li class="nav-item ms-lg-2">
+                    <a class="btn btn-outline-danger btn-sm mt-1 mt-lg-0" href="form.html">Challenge Us</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
         <!---------------------------------- End the nav-bar ------------------------------------->
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-dark text-white border-bottom border-danger border-3" name="Jumbotron">
-            <h1> Bootstrap Examples</h1>
-            <p class="lead"> Let's look at the man different examples of how we can use bootstrap and what bootstrap can do!
+            <h1> PROJECT D</h1>
+            <p class="lead"> Gunma's Undefeated Touge Expedition Team
             </p>
         </header>
 
@@ -263,7 +272,7 @@ footer h5, footer h6 {
         <i class="fa fa-film"></i> Videos <span class="badge bg-secondary badge-pill badge-primary pull-right bg-danger border-danger">8</span>
     </a>
 </div>
-<a href="form.html" class="btn btn-success btn-lg" role="button" aria-pressed="true">Form Page</a>
+<a href="form.html" class="btn btn-danger btn-lg" role="button" aria-pressed="true">Challenge Project D</a>
             <!---------Table-Striped------------------------------------------->
             <div class="container mt-3" name="table-striped">
             </div>
@@ -280,55 +289,42 @@ footer h5, footer h6 {
         <!---------------------------------- Begin the footer ------------------------------------->
         <footer>
             <footer class="bg-body-tertiary text-center text-lg-start">
-  <!-- Grid container -->
+ <!-- Grid container -->
   <div class="container p-4">
     <!--Grid row-->
     <div class="row">
-      <!--Grid column-->
-      <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+      <!--Takumi-->
+      <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
         <h5 class="text-uppercase">Takumi Fujiwara - Downhill Specialist</h5>
-
         <p>
-          • 
-	• Project D's undefeated downhill ace. Behind the wheel of his panda Toyota Sprinter Trueno (AE86), Takumi relies on sharp braking, weight transfer, and uncanny course adaptability.
-
+          • Project D's undefeated downhill ace. Behind the wheel of his panda Toyota Sprinter Trueno (AE86), Takumi relies on sharp braking, weight transfer, and uncanny course adaptability.
         </p>
       </div>
-      <!--Grid column-->
 
-      <!--Grid column-->
-      <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
+      <!--Keisuke-->
+      <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
         <h5 class="text-uppercase">Keisuke Takahashi - Uphill Specialist</h5>
-
         <p>
-          • • Project D's fearless uphill specialist. Piloting his yellow Mazda Efini RX-7 (FD3S), Keisuke combines raw rotary power with relentless cornering discipline.
+          • Project D's fearless uphill specialist. Piloting his yellow Mazda Efini RX-7 (FD3S), Keisuke combines raw rotary power with relentless cornering discipline.
         </p>
       </div>
-      <!--Grid column-->
+
+      <!--Ryosuke-->
+      <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+        <h5 class="text-uppercase">Ryosuke Takahashi - Team Leader</h5>
+        <p>
+          • The mastermind and strategist behind Project D. Driving his white Mazda Savanna RX-7 (FC3S), Ryosuke analyzes rival courses and builds winning race plans for every expedition.
+        </p>
+      </div>
     </div>
     <!--Grid row-->
   </div>
   <!-- Grid container -->
-<div class="container p-4">
-    <!--Grid row-->
-    <div class="row">
-      <!--Grid column-->
-      <div class="col-lg-6 col-md-12 mb-4 mb-md-0">
-        <h5 class="text-uppercase">Ryosuke Takahashi - Team Leader</h5>
-
-        <p>
-          • 
-	• The mastermind and strategist behind Project D. Driving his white Mazda Savanna RX-7 (FC3S), Ryosuke analyzes rival courses and builds winning race plans for every expedition.
-
-        </p>
-      </div>
-      <!--Grid column-->
-        <!--Grid column-->
   <!-- Copyright -->
-  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.05);">
-    © 2026 Copyright:
-    <a class="text-body" href="https://ProjectD.com/">ProjectD.com</a>
-  </div>
+  <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.4);">
+                © 2026 Copyright:
+                <a class="text-danger text-decoration-none fw-bold" href="https://ProjectD.com/">ProjectD.com</a>
+            </div>
   <!-- Copyright -->
 </footer>
             <span class="title">Project D</span>
