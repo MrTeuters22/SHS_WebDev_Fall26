@@ -83,14 +83,33 @@
             --bs-table-color-type: var(--bs-table-striped-color);
             --bs-table-bg-type: rgba(0, 123, 255, 0.25)
         }
+        .navbar .nav-link {
+            color:lightskyblue;
+            transition: 0.3s;
+        }
+        .navbar .nav-link.active {
+            color: lightskyblue;
+        }
+        .navbar .nav-link:hover {
+            color:dodgerblue;
+        }
+        .navbar {
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+        .navbar .nav-item {
+            margin-right: 15px;
+        }
     </style>
 
     <body>
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-            <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
+        <nav class="navbar navbar-expand-md navbar-dark bg-success">
+            <div class="container">
+                <a href="http://shakonet.isd720.com" class="navbar-brand">
+                    <i class="fa-solid fa-computer text-primary"></i>
+                    Janessa's Webpage
+                    </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
                     <span class="navbar-toggler-icon"></span>
                 </button>
