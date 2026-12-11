@@ -7,13 +7,13 @@
 
 <head>
     <!-- SEO: a specific title describes this page in tabs and search results. -->
-    <title>Bootstrap Layout Examples | Lucas Tippie</title>
+    <title>Bootstrap Menu and Layout Examples | Lucas Tippie</title>
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Explore Lucas Tippie’s Bootstrap grid examples, semantic HTML, and keyboard accessibility features for SHS Web Development Version 5.">
+    <meta name="description" content="Explore Lucas Tippie’s responsive Bootstrap menu, grid layouts, and keyboard accessibility examples for SHS Web Development Version 5.">
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -60,9 +60,29 @@
         body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #17212b; background: #fff; }
         main { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
         a { color: #004c99; text-decoration: underline; text-underline-offset: .2em; }
-        nav { background: #212529; padding: 1rem; }
-        nav .container-fluid { display: flex; flex-wrap: wrap; gap: 1rem; }
-        nav a { color: #fff; padding: .5rem; }
+        .track-nav { background: #122528; border-bottom: 4px solid #d5fd72; }
+        .track-nav .navbar-brand { font-weight: 750; letter-spacing: -.04em; color: white; }
+        .track-nav .navbar-brand::before {
+            content: ""; display: inline-block; width: 36px; height: 16px; margin-right: .6rem;
+            background: repeating-linear-gradient(115deg, #d5fd72 0 6px, transparent 6px 10px);
+        }
+        .track-nav .nav-link { color: #e4eeeb; }
+        .track-nav .nav-link:hover, .track-nav .nav-link:focus-visible { color: #d5fd72; }
+        .track-nav .nav-link.active { color: #d5fd72; text-decoration: underline; }
+        .track-nav .btn { background: #d5fd72; color: #122528; font-weight: 700; }
+        .track-nav .dropdown-menu {
+            --bs-dropdown-bg: #173234;
+            --bs-dropdown-color: #fff;
+            --bs-dropdown-link-color: #fff;
+            --bs-dropdown-link-hover-bg: #d5fd72;
+            --bs-dropdown-link-hover-color: #122528;
+            --bs-dropdown-link-active-bg: #d5fd72;
+            --bs-dropdown-link-active-color: #122528;
+            --bs-dropdown-item-padding-y: .625rem;
+            border-top: 3px solid #d5fd72;
+            box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .18);
+        }
+        .track-nav .dropdown-item:focus-visible { outline: 2px solid #122528; outline-offset: -4px; }
         header { background: #cfe2ff; padding: 2rem; }
         h1 { font-size: 2rem; }
         h2 { font-size: 1.6rem; }
@@ -72,20 +92,50 @@
         @media (prefers-reduced-motion: reduce) {
             *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
         }
+        .table-striped > tbody > tr:nth-of-type(odd) > * { --bs-table-bg-type: rgba(34, 128, 155, .14); }
+        .list-group i { width: 1.6em; color: #156076; }
+     .track-footer {background:#122528;color:#f7f5ed;border-top:6px solid #d5fd72;text-align:left}
+        .track-footer .kicker {font:700 .76rem/1.4 monospace;letter-spacing:.12em;color:#d5fd72}
+        .track-footer .signature {font-size:clamp(2.7rem,5vw,4.6rem);font-weight:750;letter-spacing:-.055em;line-height:1}
+        .track-footer .note {color:#c8d5d1}
+        .track-footer nav {background:transparent;padding:0}
+        .track-footer a {color:#f7f5ed;padding:0;text-decoration:none}
+        .track-footer a:hover,.track-footer a:focus-visible {color:#d5fd72;text-decoration:underline}
+        .track-footer :focus-visible {outline-color:#d5fd72}
+        .track-footer li+li {margin-top:.45rem}
+        .track-footer .stripe {width:58px;height:14px;background:repeating-linear-gradient(115deg,#d5fd72 0 8px,transparent 8px 13px)}
     </style>
 
 </head>
-    <body>
+    <body id="top">
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav aria-label="Main navigation" class="navbar navbar-dark bg-dark">
-            <div class="container-fluid">
-                <a href="index.html" class="navbar-brand" aria-current="page">Home</a>
-                <a href="#grid-examples">Bootstrap grid examples</a>
-                <a href="#accessibility">Accessibility features</a>
-                <a href="form.html">Open the practice form</a>
+        <nav class="navbar navbar-expand-md track-nav py-3" data-bs-theme="dark" aria-label="Main navigation">
+            <div class="container-fluid px-3 px-md-5">
+                <a class="navbar-brand" href="index.html">Lucas Tippie</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#site-menu"
+                        aria-controls="site-menu" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="site-menu">
+                    <ul class="navbar-nav ms-auto align-items-md-center gap-md-3">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                        <li class="nav-item dropdown">
+                            <button id="examples-toggle" type="button" class="nav-link dropdown-toggle"
+                                    data-bs-toggle="dropdown" aria-expanded="false" aria-controls="examples-menu">
+                                Page sections
+                            </button>
+                            <ul id="examples-menu" class="dropdown-menu dropdown-menu-md-end" aria-labelledby="examples-toggle">
+                                <li><a class="dropdown-item" href="#grid-examples">Bootstrap grid examples</a></li>
+                                <li><a class="dropdown-item" href="#accessibility">Keyboard accessibility</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="btn rounded-pill px-3" href="form.html">Practice form</a></li>
+                    </ul>
+                </div>
             </div>
-        </nav>        <!---------------------------------- End the nav-bar ------------------------------------->
+        </nav>
+        <!---------------------------------- End the nav-bar ------------------------------------->
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-primary-subtle text-black">
             <h1>Bootstrap Layout Examples</h1>
@@ -97,6 +147,30 @@
         <main id="main" tabindex="-1" aria-labelledby="main-heading">
             <h2 id="main-heading" tabindex="0">Responsive web design examples</h2>
             <p>Bootstrap uses a 12-column grid to arrange content. These examples show equal, unequal, and flexible columns that adapt to different screen sizes.</p>
+            <section class="container px-0" aria-label="Bootstrap activity">
+                <div class="row g-4">
+                    <div class="col-md-4"><h3>Media library</h3>
+                        <div class="list-group">
+                            <a class="list-group-item list-group-item-action" href="index.html"><i class="fa-solid fa-house" aria-hidden="true"></i>Home</a>
+                            <a class="list-group-item list-group-item-action" href="https://commons.wikimedia.org/"><i class="fa-solid fa-camera" aria-hidden="true"></i>Pictures <span class="badge rounded-pill bg-secondary float-end">145</span></a>
+                            <a class="list-group-item list-group-item-action" href="https://www.spotify.com/"><i class="fa-solid fa-music" aria-hidden="true"></i>Music <span class="badge rounded-pill bg-secondary float-end">50</span></a>
+                            <a class="list-group-item list-group-item-action" href="https://www.youtube.com/"><i class="fa-solid fa-film" aria-hidden="true"></i>Videos <span class="badge rounded-pill bg-secondary float-end">8</span></a>
+                        </div>
+                    </div>
+                    <div class="col-md-4"><h3>Track guide</h3>
+                        <div class="list-group">
+                            <a class="list-group-item list-group-item-action" href="https://en.wikipedia.org/wiki/Racing_flags"><i class="fa-solid fa-flag-checkered" aria-hidden="true"></i>Racing flags</a>
+                            <a class="list-group-item list-group-item-action" href="https://en.wikipedia.org/wiki/List_of_Formula_One_circuits"><i class="fa-solid fa-road" aria-hidden="true"></i>Race circuits</a>
+                            <a class="list-group-item list-group-item-action" href="https://en.wikipedia.org/wiki/Pit_stop"><i class="fa-solid fa-wrench" aria-hidden="true"></i>Pit stops</a>
+                        </div>
+                    </div>
+                    <div class="col-md-4"><h3>Practice sessions</h3>
+                        <table class="table table-striped"><thead><tr><th scope="col">Session</th><th scope="col">Start</th></tr></thead>
+                        <tbody><tr><td>Warm-up</td><td>9:00 AM</td></tr><tr><td>Qualifying</td><td>10:15 AM</td></tr><tr><td>Final race</td><td>1:30 PM</td></tr></tbody></table>
+                        <a class="btn btn-success btn-lg" href="form.html">Form Page</a>
+                    </div>
+                </div>
+            </section>
             <!---------Three Column Layouts------------------------------------>
             <section class="container mt-3" id="grid-examples" aria-labelledby="grid-heading">
                 <h3 id="grid-heading" tabindex="0">Bootstrap column layouts</h3>
@@ -163,26 +237,15 @@
         </main>
 
         <!---------------------------------- Begin the footer ------------------------------------->
-        <footer>
-            <span class="title">Lucas Tippie — SHS Web Development</span>
-            <div class="container py-4" id="footerTable">
-                <ul class="list-unstyled d-flex justify-content-center">
-                    <li class="mx-3">
-                        <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
-                    </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
-                    </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
-                    </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
-                    </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
-                    </li>
-                </ul>
+        <footer class="track-footer" id="footerTable">
+            <div class="container px-4 py-4 py-md-5">
+                <div class="d-flex align-items-center gap-3 mb-4"><span class="stripe" aria-hidden="true"></span><span class="kicker">SHS WEB DEVELOPMENT</span></div>
+                <div class="row g-4 pb-4">
+                    <div class="col-12 col-md-6"><h2 class="signature mb-3">Lucas Tippie</h2><p class="note mb-0">Cars, racing, and the websites I build in class.</p></div>
+                    <nav class="col-6 col-md-3" aria-label="Explore this site"><h3 class="kicker mb-3">EXPLORE</h3><ul class="list-unstyled mb-0"><li><a href="#grid-examples">Grid examples</a></li><li><a href="form.html">Class form</a></li><li><a href="#accessibility">Accessibility</a></li></ul></nav>
+                    <nav class="col-6 col-md-3" aria-label="Project resources"><h3 class="kicker mb-3">RESOURCES</h3><ul class="list-unstyled mb-0"><li><a href="https://github.com/gassylukista/SHS_WebDev_Fall26">Project on GitHub ↗</a></li><li><a href="https://getbootstrap.com/docs/5.3/">Bootstrap docs ↗</a></li></ul></nav>
+                </div>
+                <div class="border-top border-secondary pt-3 d-flex flex-wrap justify-content-between gap-3 small"><small class="note">© 2026 Lucas Tippie</small><a href="#top">Back to top ↑</a></div>
             </div>
         </footer>
         <!---------------------------------- End the footer --------------------------------------->
