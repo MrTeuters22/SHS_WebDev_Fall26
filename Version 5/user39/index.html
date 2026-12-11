@@ -126,6 +126,47 @@ footer h5, footer h6 {
 .navbar .nav-link:hover {
     color: #dc3545 !important;
 }
+.navbar {
+  --bs-navbar-padding-x: 0;
+  --bs-navbar-padding-y: 0.5rem;
+  --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+  --bs-navbar-hover-color: rgba(var(--bs-emphasis-color-rgb), 0.8);
+  --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+  --bs-navbar-active-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-brand-padding-y: 0.3125rem;
+  --bs-navbar-brand-margin-end: 1rem;
+  --bs-navbar-brand-font-size: 1.25rem;
+  --bs-navbar-brand-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-brand-hover-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-nav-link-padding-x: 0.5rem;
+  --bs-navbar-toggler-padding-y: 0.25rem;
+  --bs-navbar-toggler-padding-x: 0.75rem;
+  --bs-navbar-toggler-font-size: 1.25rem;
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  --bs-navbar-toggler-border-color: rgba(var(--bs-emphasis-color-rgb), 0.15);
+  --bs-navbar-toggler-border-radius: var(--bs-border-radius);
+  --bs-navbar-toggler-focus-width: 0.25rem;
+  --bs-navbar-toggler-transition: box-shadow 0.15s ease-in-out;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x);
+  flex-wrap: nowrap;
+justify-content: flex-start;
+.navbar-dark .navbar-nav .show > .nav-link, 
+.navbar-dark .navbar-nav .active > .nav-link, 
+.navbar-dark .navbar-nav .nav-link.show, 
+.navbar-dark .navbar-nav .nav-link.active { 
+    color: #fff; 
+}
+}
+.dropdown-menu-dark .dropdown-item:hover,
+.dropdown-menu-dark .dropdown-item:focus {
+    background-color: #dc3545 !important;
+    color: #ffffff !important;
+}
     </style>
 </head>
 
@@ -133,37 +174,52 @@ footer h5, footer h6 {
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
 
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-black border-bottom border-danger border-3 sticky-top">
-    <div class="container">
-        <!-- Brand Logo / Title -->
-        <a class="navbar-brand fw-bold text-uppercase d-flex align-items-center" href="index.html">
-            <span class="text-danger me-1">PROJECT</span> <span class="text-white">D</span>
-        </a>
+      <nav class="navbar navbar-dark bg-black border-bottom border-danger border-3 sticky-top" aria-label="Main Navigation">
+        <div class="container flex-column align-items-stretch">
+            <!-- Top Row: Locked Left & Right -->
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <a class="navbar-brand fw-bold text-uppercase mb-0" href="index.html">
+                    <span class="text-danger">PROJECT</span> <span class="text-white">D</span>
+                </a>
 
-        <!-- Mobile Hamburger Button -->
-        <button class="navbar-toggler border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#projectDNav" aria-controls="projectDNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+                <button class="navbar-toggler border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
 
-        <!-- Nav Links -->
-        <div class="collapse navbar-collapse" id="projectDNav">
-            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                    <a class="nav-link active text-danger fw-semibold" aria-current="page" href="index.html">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#drivers">Drivers</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#courses">Courses</a>
-                </li>
-                <li class="nav-item ms-lg-2">
-                    <a class="btn btn-outline-danger btn-sm mt-1 mt-lg-0" href="form.html">Challenge Us</a>
-                </li>
-            </ul>
+            <!-- Collapsible Drawer Below -->
+            <div class="collapse navbar-collapse mt-3 pt-2 border-top border-secondary" id="navbarCollapse">
+                <ul class="navbar-nav text-end">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active text-danger fw-semibold" aria-current="page">Home</a>
+                    </li>
+
+                    <!-- Inner Drop-Down Menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="teamDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Team Roster
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark border-danger ms-auto text-end" aria-labelledby="teamDropdown" style="max-width: 240px;">
+                            <li><a class="dropdown-item" href="#takumi">Takumi Fujiwara (AE86)</a></li>
+                            <li><a class="dropdown-item" href="#ryosuke">Ryosuke Takahashi (FC3S)</a></li>
+                            <li><a class="dropdown-item" href="#keisuke">Keisuke Takahashi (FD3S)</a></li>
+                            <li><hr class="dropdown-divider border-danger"></li>
+                            <li><a class="dropdown-item text-danger fw-semibold" href="form.html">Challenge Project D</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a href="#courses" class="nav-link">Mountain Courses</a>
+                    </li>
+
+                    <li class="nav-item mt-2">
+                        <a href="form.html" class="btn btn-outline-danger btn-sm fw-bold text-uppercase">Challenge Us</a>
+                    </li>
+                </ul>
+            </div>
         </div>
-    </div>
 </nav>
+
         <!---------------------------------- End the nav-bar ------------------------------------->
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-dark text-white border-bottom border-danger border-3" name="Jumbotron">
