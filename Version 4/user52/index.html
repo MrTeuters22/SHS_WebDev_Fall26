@@ -1,167 +1,278 @@
+
 <!DOCTYPE html>
 <html lang="en">
-<!--Version 4.0
-        Name:
-        Date Completed:
-    -->
+    Name: Cam
 
 <head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SHS WebDev Version 4.0 - Index">
 
     <title>Hire Me For Your Web Development Needs</title>
 
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 4.0 - Index">
-
-    <!-- CSS -->
     <!-- Bootstrap -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
     <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <!-- Custom -->
+
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="CSS/style.css">
-
-    <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom styles for this template -->
-    <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-    </style>
 </head>
 
 <body>
-    <!---------------------------------- Begin the nav-bar ------------->
+
+    <!-- NAVIGATION BAR -->
+
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+
+            <a href="http://shakonet.isd720.com" class="navbar-brand">
+                WebDev
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#collapsibleNavbar">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
+
                 <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
                     <li class="nav-item">
                         <a href="#" class="nav-link active">Home</a>
                     </li>
+
                     <li class="nav-item">
                         <a href="display.html" class="nav-link">Display</a>
                     </li>
+
                     <li class="nav-item">
                         <a href="portfolio.html" class="nav-link">Portfolio</a>
                     </li>
+
                     <li class="nav-item">
                         <a href="gallery.html" class="nav-link">Gallery</a>
                     </li>
+
                     <li class="nav-item">
-                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                        <a href="mailto:sample@gmail.com" class="nav-link">Contact</a>
                     </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+
                 </ul>
+
                 <form class="d-flex">
                     <button class="btn btn-primary" type="button">Login</button>
                 </form>
+
             </div>
         </div>
     </nav>
-    <!---------------------------------- End the nav-bar ------------------------------------->
 
-    <main class="container-fluid mt-3">
 
-        <h1 class="text-left my-3 title" tabindex="0">Check out my work!</h1>
-        <!-- Edit this line for the title of your page -->
+    <!-- MAIN CONTENT -->
 
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-        <h3 id="topHeading">I'm a Web Developer</h3>
-        <table id="hireButtons">
-            <tr>
-                <td>
-                    <button>Hire me</button>
-                </td>
-                <td>
-                    <button class="button">Hire me</button>
-                </td>
-                <td>
-                    <button class="button button1">Hire me</button>
-                </td>
-                <td>
-                    <button class="button button2">Hire me</button>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <button class="button button2 red">Hire me</button>
-                </td>
-                <td>
-                    <!-- New button 1 here-->
-                </td>
-                <td>
-                    <!-- New button 2 here-->
-                </td>
-                <td>
-                    <!-- New button 3 here-->
-                </td>
-            </tr>
-        </table>
-        <div class="pt-3">
-            <!-- spacing div-->
+    <main class="container mt-4">
 
-            <span class="title">Example of a Heading Title</span>
+        <header class="page-header">
+            <h1 class="title title-large">Check Out My Work!</h1>
+            <p>Welcome to my Web Development portfolio.</p>
+        </header>
 
-            <div class="content">
+
+        <!-- PART I: BUTTON CLASSES -->
+
+        <section class="content-section">
+
+            <h2>Part I: CSS Button Classes</h2>
+
+            <p>
+                These buttons demonstrate how different CSS classes
+                can style the same HTML element.
+            </p>
+
+            <h3 id="topHeading">I'm a Web Developer</h3>
+
+            <table id="hireButtons">
+
+                <tr>
+                    <td>
+                        <button class="button red">Red Button</button>
+                    </td>
+
+                    <td>
+                        <button class="button blue">Blue Button</button>
+                    </td>
+
+                    <td>
+                        <button class="button purple">Purple Button</button>
+                    </td>
+
+                    <td>
+                        <button class="button green">Green Button</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <button class="button orange">Orange Button</button>
+                    </td>
+
+                    <td>
+                        <button class="button pink">Pink Button</button>
+                    </td>
+
+                    <td>
+                        <button class="button black">Black Button</button>
+                    </td>
+
+                    <td>
+                        <button class="button gold">Gold Button</button>
+                    </td>
+                </tr>
+
+            </table>
+
+        </section>
+
+
+        <!-- PART II: BUTTON SUBCLASSES -->
+
+        <section class="content-section">
+
+            <h2>Part II: Button Subclasses</h2>
+
+            <p>
+                These buttons use multiple CSS classes to create
+                different shapes and effects.
+            </p>
+
+            <button class="button blue button-largeRadius">
+                Large Rounded Button
+            </button>
+
+            <button class="button red button-smallRadius">
+                Small Rounded Button
+            </button>
+
+            <button class="button purple button-shadow">
+                Shadow Button
+            </button>
+
+            <button class="button green button-outline">
+                Outline Button
+            </button>
+
+        </section>
+
+
+        <!-- TITLE CLASSES AND SUBCLASSES -->
+
+        <section class="content-section">
+
+            <h2>Title Classes and Subclasses</h2>
+
+            <span class="title title-large">
+                Example of a Heading Title
+            </span>
+
+            <br><br>
+
+            <span class="title title-small">
+                Example of a Footer Title
+            </span>
+
+        </section>
+
+
+        <!-- PART III: ID SELECTORS -->
+
+        <section class="content-section">
+
+            <h2>Part III: ID Selectors</h2>
+
+            <div id="morecontent">
+
+                <h3>More Content</h3>
 
                 <p>
-                    Page content..
-                </p>
-
-                <p>
-                    Some more page content..
+                    This section demonstrates how an ID selector
+                    can style a specific part of a webpage.
                 </p>
 
             </div>
 
-            <p id="morecontent">
-                Even more content
+        </section>
+
+
+        <!-- PART IV: UNIVERSAL SELECTOR -->
+
+        <section class="content-section">
+
+            <h2>Part IV: Universal Selector</h2>
+
+            <p>
+                The universal selector applies styling to every
+                element on this webpage.
             </p>
 
-            <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
+            <p>
+                This website uses Arial font and border-box sizing
+                through the universal selector.
+            </p>
+
+        </section>
+
     </main>
 
-    <!---------------------------------- Begin the footer ------------->
-    <footer>
-        <span class="title">Example of a Footer Title</span>
-        <div class="container py-4" id="footerTable">
-            <ul class="list-unstyled d-flex justify-content-center">
-                <li class="mx-3">
-                    <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
-                </li>
-            </ul>
-        </div>
-    </footer>
-    <!---------------------------------- End the footer ------------->
-</body>
 
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div id="footerTable">
+
+            <span class="title title-small">
+                Example of a Footer Title
+            </span>
+
+            <ul class="list-unstyled d-flex justify-content-center mt-3">
+
+                <li class="mx-3">
+                    <i class="fa-brands fa-facebook fa-2x"></i>
+                </li>
+
+                <li class="mx-3">
+                    <i class="fa-brands fa-x-twitter fa-2x"></i>
+                </li>
+
+                <li class="mx-3">
+                    <i class="fa-brands fa-instagram fa-2x"></i>
+                </li>
+
+                <li class="mx-3">
+                    <i class="fa-brands fa-github fa-2x"></i>
+                </li>
+
+                <li class="mx-3">
+                    <i class="fa-brands fa-tiktok fa-2x"></i>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+</body>
 </html>
