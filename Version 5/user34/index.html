@@ -16,6 +16,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+
     <!-- CSS -->
     <!-- Bootstrap -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
@@ -79,48 +81,200 @@ a.skip-main:focus,a.skip-main:active {
     font-size: 1.2em;
     z-index: 999;
 }
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-color-type: var(--bs-table-striped-color);
+  --bs-table-bg-type: rgba(0, 0, 255, 0.3)
+}
+
     </style>
 
     <body>
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-            <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+       <!-- Navbar-->
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid justify-content-between">
+    <!-- Left elements -->
+    <div class="d-flex">
+      <!-- Brand -->
+      <a class="navbar-brand me-2 mb-1 d-flex align-items-center" href="#">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJys0Dlv98-M4CytZAdiNycUeZf93HyS-ADrmtK7JoKA&s=10"
+          height="20"
+          alt="Gaming icon"
+          loading="lazy"
+          style="margin-top: 2px;"
+        />
+      </a>
 
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav me-auto">
-                        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                        <li class="nav-item">
-                            <a href="#" class="nav-link active">Home</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                              Link
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><p> <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3yZ842O7tXs3JF1Z94YDr3gks0Bh4Tu5KusuAcnONG_Wlog/viewform?usp=publish-editor">Leave a review!</a></li>
-                                <li><p> <a href="https://dubdoo.com/">GAMING SITE 1!!</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><p> <a href="https://www.coolmathgames.com//">GAMING SITE 2!!</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                        </li>
-                        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                    </ul>
-                    <form class="d-flex">
-                        <button class="btn btn-primary" type="button">Login</button>
-                    </form>
-                </div>
-            </div>
-        </nav>
+      <ul class="navbar-nav flex-row">
+        <li class="nav-item me-3 me-lg-1">
+          <a class="nav-link d-sm-flex align-items-sm-center" href="#">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkndVdoymxmIOZlTjUw9Qog2S4PqrnvZqEPMcfVs2TzQ&s=10"
+              class="rounded-circle"
+              height="32"
+              alt="Minecraft icon"
+              loading="lazy"
+            />
+            <strong class="d-none d-sm-block ms-1">Minecraft</strong>
+          </a>
+        </li>
+      </ul>
+
+    <!-- Center elements -->
+    <ul class="navbar-nav flex-row d-none d-md-flex">
+      <li class="nav-item me-3 me-lg-1 active">
+        <a class="nav-link" href="#">
+          <span><i class="fas fa-home fa-lg"></i></span>
+          <span class="badge rounded-pill badge-notification bg-danger">Check notifications or else (+1000000)</span>
+        </a>
+      </li>
+      
+<style>
+  
+  #flagDropdown {
+    color: #555;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    margin-top: 6px; 
+    transition: color 0.2s ease;
+  }
+
+  #flagDropdown:hover,
+  #flagDropdown:focus {
+    color: #0d6efd;
+  }
+
+  #flagDropdown:hover,
+  #flagDropdown:focus {
+    color: #0d6efd;
+  }
+ 
+  .flag-icon-wrapper {
+    position: relative;
+    display: inline-block;
+    line-height: 1;
+  }
+
+  .notification-dot {
+    position: absolute;
+    top: -3px;
+    right: -4px;
+    width: 8px;
+    height: 8px;
+    background-color: #dc3545;
+    border-radius: 50%;
+    border: 1.5px solid #fff;
+  }
+
+  .custom-dropdown-menu {
+    min-width: 220px;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    margin-top: 0.5rem !important;
+    animation: fadeInDown 0.2s ease-out;
+  }
+
+  .custom-dropdown-menu .dropdown-item {
+    border-radius: 0.5rem;
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+    color: #212529;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .custom-dropdown-menu .dropdown-item:hover,
+  .custom-dropdown-menu .dropdown-item:focus {
+    background-color: #f0f4ff;
+    color: #0d6efd;
+  }
+
+  @keyframes fadeInDown {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+</style>
+
+<!-- Updated HTML -->
+<li class="nav-item dropdown me-3 me-lg-1">
+  <a
+    class="nav-link dropdown-toggle"
+    href="#notices"
+    id="flagDropdown"
+    role="button"
+    data-bs-toggle="dropdown"
+    aria-expanded="false"
+    aria-haspopup="true"
+    aria-label="Notifications and notices menu"
+    title="View Notices"
+  >
+    <span class="flag-icon-wrapper">
+      <i class="fas fa-flag fa-lg" aria-hidden="true"></i>
+      <span class="notification-dot" aria-hidden="true"></span>
+    </span>
+    <span class="visually-hidden">Notifications</span>
+  </a>
+
+  <ul
+    class="dropdown-menu dropdown-menu-end custom-dropdown-menu"
+    aria-labelledby="flagDropdown"
+  >
+    <li>
+      <h6 class="dropdown-header text-uppercase fw-bold small text-muted">
+        Recent Notices
+      </h6>
+    </li>
+    <li><hr class="dropdown-divider" /></li>
+    <li>
+      <a class="dropdown-item" href="/notices/notice-1" title="Read Notice 1">
+        Notice 1
+      </a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/notices/notice-2" title="Read Notice 2">
+        Notice 2
+      </a>
+    </li>
+    <li>
+      <a class="dropdown-item" href="/notices/notice-3" title="Read Notice 3">
+        Notice 3
+      </a>
+    </li>
+  </ul>
+</li>
+
+      <li class="nav-item me-3 me-lg-1">
+        <a class="nav-link" href="#">
+         <span><i class="fas fa-comment fa-lg"></i></span>
+        </a>
+      </li>
+
+      <li class="nav-item me-3 me-lg-1">
+        <a class="nav-link" href="#">
+          <span><i class="fas fa-shopping-bag fa-lg"></i></span>
+        </a>
+      </li>
+
+      <li class="nav-item me-3 me-lg-1">
+        <a class="nav-link" href="#">
+          <span><i class="fas fa-users fa-lg"></i></span>
+        </a>
+      </li>
+    </ul>
+
+    </div>
+</nav>
+<!-- Navbar -->
         <!---------------------------------- End the nav-bar ------------------------------------->
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
@@ -188,21 +342,54 @@ a.skip-main:focus,a.skip-main:active {
             </div>
 
             <!---------Table-Striped------------------------------------------->
-             <p tabindex="0"
-            <div class="container mt-3" name="table-striped">
-            </div>
+            <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Games</th>
+                    <th>Game name</th>
+                    <th>Platform</th>
+                    <th>Release Date</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Minecraft</td>
+                    <td>PC</td>
+                    <td>11/18/2011</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Spiderman 2 </td>
+                    <td>PlayStation 5</td>
+                    <td>10/20/2023</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Zelda breath of the wild</td>
+                    <td>Nintendo Switch</td>
+                    <td>03/03/2017</td>
+                </tr>
+            </tbody>
+        </table>
 
             <!---------List-Group---------------------------------------------->
-             <p tabindex="0"
-            <div class="container mt-3" name="list-group">
-            </div>
+                        <div class="list-group">
+    <a href="#" class="list-group-item list-group-item-action active">
+        <i class="fa fa-home"></i> Where to buy games
+    <a href="https://www.minecraft.net/en-us" class="list-group-item list-group-item-action">
+        <i class="fa fa-cube"></i> Minecraft <span class="badge bg-secondary badge-pill badge-primary pull-right active">08</span>
+    </a>
+    <a href="https://www.playstation.com/en-us/games/marvels-spider-man-2/?srsltid=AY6E9621psA8A31vlEeF-uEWMBrtuTo1DnmAoAGcyHaFdw6_WZiICN3U" target="_blank" class="list-group-item list-group-item-action">
+       <i class="fa fa-spider"></i> Spiderman 2 <span class="badge bg-secondary badge-pill badge-primary pull-right active">13</span>
+    </a>
+    <a href="https://www.nintendo.com/us/store/products/the-legend-of-zelda-breath-of-the-wild-switch/" target="_blank" class="list-group-item list-group-item-action">
+       <i class="fa fa-compass"></i>  Zelda Breath of the Wild <span class="badge bg-secondary badge-pill badge-primary pull-right">12</span>
+    </a>
+</div>
 
             <!---------Form Button--------------------------------------------->
-             <p tabindex="0"
-            <div class="container mt-3 vstack" name="form-button">
-            </div>
-        </main>
-
+            <a href="form.html" class="btn btn-success btn-lg" role="button" aria-pressed="true">Form Page</a>
         <!---------------------------------- Begin the footer ------------------------------------->
         <footer>  <p tabindex="0"
             <span class="title">This is not a good webpage</span>
@@ -226,6 +413,90 @@ a.skip-main:focus,a.skip-main:active {
                 </ul>
             </div>
         </footer>
+
+        <!-- Footer -->
+<footer class="text-center text-lg-start bg-light text-muted">
+
+  <hr class="hr">
+
+  <div class="container">
+    <!-- Section: Links  -->
+    <section class="">
+      <div class="container text-center text-md-start mt-5">
+        <!-- Grid row -->
+        <div class="row mt-3">
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+            <!-- Content -->
+            <h6 class="text-uppercase fw-bold mb-4">
+              <i class="fas fa-gem me-3"></i>Web development
+            </h6>
+            <p>
+              I am Elias and i am in Web development.
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">
+              What classes im taking
+            </h6>
+            <p>
+              <a href="#!" class="text-reset">Japanese</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Human body systems</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">Alternates</a>
+            </p>
+            <p>
+              <a href="#!" class="text-reset">This class</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+          <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+            <!-- Links -->
+            <h6 class="text-uppercase fw-bold mb-4">
+               Non Useful links
+            </h6>
+            <p>
+              <a href="https://www.google.com/?safe=active&ssui=on" class="text-reset">GOOGLE</a>
+            </p>
+            <p>
+              <a href="https://docs.google.com/presentation/u/1/" class="text-reset">GOOGLE SLIDES</a>
+            </p>
+            <p>
+              <a href="https://docs.google.com/document/u/1/" class="text-reset">GOOGLE DOCS</a>
+            </p>
+            <p>
+              <a href="https://drive.google.com/drive/home?dmr=1&ec=wgc-drive-hero-goto" class="text-reset">GOOGLE DRIVE</a>
+            </p>
+          </div>
+          <!-- Grid column -->
+
+          <!-- Grid column -->
+        </div>
+        <!-- Grid row -->
+      </div>
+    </section>
+    <!-- Section: Links  -->
+  </div>
+
+
+
+  <!-- Copyright -->
+  <div class="text-center p-4" style="background-color: rgba(30, 149, 214, 0.05);">
+    © 2026 Copyright:
+    <a class="text-reset fw-bold" href="https://google.com">I am copywrite</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+<!-- Footer -->
         <!---------------------------------- End the footer --------------------------------------->
     </body>
 
