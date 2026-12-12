@@ -2,7 +2,7 @@
 <html lang="en">
 <!--Version 5.0
     Name: yuosuf ali
-    Date Completed: 12/08/2026
+    Date Completed: 12/11/2026
 -->
 
 <head>
@@ -32,11 +32,6 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-        
         .demo-content {
             padding: 15px;
             font-size: 18px;
@@ -58,44 +53,57 @@
 
 <body>
     <!---------------------------------- Begin the nav-bar ----------------------------------->
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark" aria-label="Main Navigation">
         <div class="container-fluid">
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+            <!-- Brand Name / Logo -->
+            <a href="#" class="navbar-brand">Yuosuf's WebDev</a>
+
+            <!-- Mobile Hamburger Button with Accessibility Attributes -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar"
+                    aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon"></span>
             </button>
 
+            <!-- Navbar Links & Styled Dropdown Menu -->
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
                 <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
-                        <a href="#" class="nav-link active">Home</a>
+                        <a href="#" class="nav-link active" aria-current="page">Home</a>
                     </li>
+                    <li class="nav-item">
+                        <a href="form.html" class="nav-link">Form Page</a>
+                    </li>
+
+                    <!-- Styled Dark Dropdown Menu -->
                     <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                          Link
+                        <a class="nav-link dropdown-toggle" href="#" id="projectsDropdown" role="button"
+                           data-bs-toggle="dropdown" aria-expanded="false">
+                            WebDev Activities
                         </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="#">Action</a></li>
-                            <li><a class="dropdown-item" href="#">Another action</a></li>
-                            <li>
-                                <hr class="dropdown-divider">
-                            </li>
-                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        <ul class="dropdown-menu dropdown-menu-dark shadow" aria-labelledby="projectsDropdown">
+                            <li><h6 class="dropdown-header">Bootstrap 5 Projects</h6></li>
+                            <li><a class="dropdown-item" href="#">1.5b Footer</a></li>
+                            <li><a class="dropdown-item" href="#">1.5c Navbar</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">1.5d Adaptive Menu</a></li>
                         </ul>
                     </li>
+
                     <li class="nav-item">
-                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link">Contact</a>
                     </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
-                <form class="d-flex">
-                    <button class="btn btn-primary" type="button">Login</button>
+
+                <!-- Accessible Search Form -->
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search site..." aria-label="Search site">
+                    <button class="btn btn-outline-info" type="submit">Search</button>
                 </form>
             </div>
         </div>
     </nav>
     <!---------------------------------- End the nav-bar ------------------------------------->
+
     <!---------Jumbotron---------------------------------------------->
     <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
         <h4> Bootstrap Examples</h4>
@@ -234,26 +242,28 @@
     </main>
 
     <!---------------------------------- Begin the footer ------------------------------------->
-    <footer>
-        <span class="title">Example of a Footer Title</span>
-        <div class="container py-4" id="footerTable">
-            <ul class="list-unstyled d-flex justify-content-center">
-                <li class="mx-3">
-                    <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
-                </li>
-            </ul>
+    <footer class="bg-dark text-white text-center p-4 mt-5">
+        <div class="container">
+            <h5>SHS WebDev - Yuosuf Ali</h5>
+
+            <!-- Simple Links -->
+            <p class="my-3">
+                <a href="#" class="text-white text-decoration-none mx-2">Home</a> |
+                <a href="form.html" class="text-white text-decoration-none mx-2">Form Page</a> |
+                <a href="mailto:sample@gmail.com?Subject=Hello" class="text-white text-decoration-none mx-2">Contact</a>
+            </p>
+
+            <!-- Social Media Icons -->
+            <div class="my-3">
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-facebook fa-2x"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-x-twitter fa-2x"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-instagram fa-2x"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-github fa-2x"></i></a>
+                <a href="#" class="text-white mx-2"><i class="fa-brands fa-tiktok fa-2x"></i></a>
+            </div>
+
+            <!-- Copyright -->
+            <p class="mb-0 text-secondary">© 2026 Yuosuf Ali | Web Development</p>
         </div>
     </footer>
     <!---------------------------------- End the footer --------------------------------------->
