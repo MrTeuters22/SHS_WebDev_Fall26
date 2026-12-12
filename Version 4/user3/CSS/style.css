@@ -1,40 +1,35 @@
 @import url(rainbow.css);
 
-/* Child Selector: immediate children of #knowledge */
+/* 1. Child Selector (Step 4) */
 #knowledge > * {
   border: 3px red solid;
 }
 
-/* Adjacent Sibling Selector: element immediately following <p> */
+/* 2. Adjacent Sibling Selector (Step 6) */
 p + * {
   background-color: #FFFF00;
 }
 
-/* Marker Pseudo-element: outer list titles only */
-#knowledge > li::marker {
-  color: red;
+/* 3. Special List Styling - affects ONLY the list titles, not sub-items (Steps 8 & 9) */
+#knowledge > ul > li::marker {
   content: "😜 ";
 }
 
-/* Hover Pseudo-class: ONLY rainbow table cells turn black */
+/* 4. Hover ONLY on the rainbow table, not the footer icons (Steps 11 & 12) */
 #rainbow td:hover {
-  background-color: black !important;
+  background-color: black;
 }
 
-/* Extra Pseudo-class 1: :hover on footer icons */
-footer i:hover {
-  color: #0d6efd;
-  transform: scale(1.2);
+/* 5. Three Extra Pseudo-Classes (Step 13) */
+a:hover {
+  color: orange;
+  text-decoration: underline;
 }
 
-/* Extra Pseudo-class 2: :active on Login button */
-.btn-primary:active {
-  background-color: #198754 !important;
-  border-color: #198754 !important;
+a:visited {
+  color: purple;
 }
 
-/* Extra Pseudo-class 3: :focus on main heading */
-h1.title:focus {
-  outline: 3px dashed orange;
-  background-color: #f8f9fa;
+li:first-child {
+  font-weight: bold;
 }
