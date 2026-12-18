@@ -1,0 +1,439 @@
+
+/* =================================
+   COURTVISION - MAIN STYLESHEET
+   ================================= */
+
+/* 1. GLOBAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #101114;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* 2. NAVIGATION BAR */
+
+.site-nav {
+    background-color: #151619;
+    border-bottom: 1px solid #303136;
+    padding: 17px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    letter-spacing: 2px;
+    font-size: 20px;
+}
+
+.brand-mark {
+    display: inline-block;
+    background-color: #ff6b24;
+    color: white;
+    padding: 5px 8px;
+    margin-right: 7px;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.nav-link {
+    color: #c4c4c4 !important;
+    margin-left: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #ff762e !important;
+}
+
+/* 3. BUTTONS */
+
+.btn-orange {
+    background-color: #ff6b24;
+    color: white;
+    border: 2px solid #ff6b24;
+    border-radius: 5px;
+    padding: 13px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-orange:hover {
+    background-color: #e9500c;
+    border-color: #e9500c;
+    color: white;
+    transform: translateY(-3px);
+}
+
+.btn-outline-orange {
+    color: #ff762e;
+    border: 2px solid #ff762e;
+    border-radius: 5px;
+    padding: 11px 22px;
+    font-weight: bold;
+}
+
+.btn-outline-orange:hover {
+    background-color: #ff6b24;
+    color: white;
+}
+
+/* 4. HOME HERO */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(10, 10, 12, 0.95), rgba(10, 10, 12, 0.35)),
+        url("https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1800&q=90");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.eyebrow {
+    color: #ff762e;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 8vw, 90px);
+    line-height: 1;
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #ff762e;
+}
+
+.hero-copy {
+    max-width: 540px;
+    color: #d0d0d0;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* 5. OTHER PAGE HEROES */
+
+.page-hero {
+    min-height: 330px;
+    display: flex;
+    align-items: center;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid #303136;
+}
+
+.page-hero .container {
+    padding-top: 75px;
+    padding-bottom: 75px;
+}
+
+.page-hero h1 {
+    font-size: clamp(45px, 7vw, 75px);
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.page-hero p:not(.eyebrow) {
+    color: #d0d0d0;
+    font-size: 17px;
+}
+
+.teams-hero {
+    background-image:
+        linear-gradient(90deg, rgba(10,10,12,0.92), rgba(10,10,12,0.35)),
+        url("https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=1600&q=85");
+}
+
+.players-hero {
+    background-image:
+        linear-gradient(90deg, rgba(10,10,12,0.92), rgba(10,10,12,0.35)),
+        url("https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=1600&q=85");
+}
+
+.training-hero {
+    background-image:
+        linear-gradient(90deg, rgba(10,10,12,0.92), rgba(10,10,12,0.35)),
+        url("https://images.unsplash.com/photo-1515523110800-9415d13b84a8?auto=format&fit=crop&w=1600&q=85");
+}
+
+.about-hero {
+    background-image:
+        linear-gradient(90deg, rgba(10,10,12,0.92), rgba(10,10,12,0.35)),
+        url("https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1600&q=85");
+}
+
+/* 6. GENERAL SECTION LAYOUT */
+
+.section-padding {
+    padding: 85px 0;
+}
+
+.section-title {
+    font-size: clamp(30px, 5vw, 45px);
+    font-weight: 900;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    max-width: 680px;
+    color: #b8b8b8;
+    font-size: 16px;
+}
+
+.alternate-section {
+    background-color: #17181c;
+    border-top: 1px solid #292a2f;
+    border-bottom: 1px solid #292a2f;
+}
+
+/* 7. IMAGE CARDS */
+
+.info-card,
+.team-card,
+.player-card {
+    background-color: #1b1c20;
+    border: 1px solid #303136;
+    border-radius: 9px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.info-card:hover,
+.team-card:hover,
+.player-card:hover {
+    transform: translateY(-7px);
+    border-color: #ff762e;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.info-card img,
+.team-card img,
+.player-card img {
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3,
+.simple-panel h3 {
+    font-size: 23px;
+    font-weight: 800;
+    margin: 12px 0;
+}
+
+.card-content p,
+.simple-panel p {
+    color: #b8b8b8;
+    font-size: 15px;
+}
+
+.tag {
+    color: #ff762e;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.text-link {
+    display: inline-block;
+    color: #ff762e;
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+.text-link:hover {
+    color: white;
+}
+
+/* 8. BOOTSTRAP BADGES */
+
+.bg-orange {
+    background-color: #ff6b24 !important;
+    color: white !important;
+    padding: 8px 11px;
+    border-radius: 4px;
+}
+
+/* 9. SIMPLE INFORMATION PANELS */
+
+.simple-panel {
+    background-color: #202126;
+    border: 1px solid #35363b;
+    border-left: 4px solid #ff6b24;
+    border-radius: 7px;
+    padding: 28px;
+    transition: 0.3s;
+}
+
+.simple-panel:hover {
+    background-color: #28292f;
+    transform: translateY(-4px);
+}
+
+.value-number {
+    color: #ff762e;
+    font-size: 32px;
+    font-weight: 900;
+}
+
+/* 10. QUOTE SECTION */
+
+.quote-section {
+    padding: 85px 20px;
+    background:
+        linear-gradient(rgba(10,10,12,0.88), rgba(10,10,12,0.88)),
+        url("https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=1600&q=85");
+    background-size: cover;
+    background-position: center;
+}
+
+.quote-section h2 {
+    font-size: clamp(30px, 5vw, 50px);
+    font-weight: 900;
+    margin: 20px 0;
+}
+
+.quote-section p:last-child {
+    color: #c5c5c5;
+}
+
+/* 11. LARGE IMAGES */
+
+.wide-image {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 9px;
+    border: 1px solid #38393e;
+}
+
+/* 12. BOOTSTRAP ACCORDION */
+
+.custom-accordion .accordion-item {
+    background-color: #202126;
+    border: 1px solid #3a3b40;
+    margin-bottom: 12px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+    background-color: #202126;
+    color: white;
+    font-weight: bold;
+    padding: 20px;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #292a30;
+    color: #ff762e;
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:focus {
+    box-shadow: 0 0 0 3px rgba(255, 107, 36, 0.2);
+}
+
+.custom-accordion .accordion-button::after {
+    filter: invert(1);
+}
+
+.custom-accordion .accordion-body {
+    color: #c5c5c5;
+    line-height: 1.8;
+}
+
+/* 13. FOOTER */
+
+.site-footer {
+    background-color: #0b0c0e;
+    border-top: 1px solid #303136;
+    padding: 45px 0 25px;
+    text-align: center;
+}
+
+.site-footer h3 {
+    color: white;
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: 3px;
+}
+
+.site-footer p {
+    color: #a5a5a5;
+    font-size: 14px;
+}
+
+.copyright {
+    border-top: 1px solid #292a2f;
+    margin-top: 25px;
+    padding-top: 20px;
+}
+
+/* 14. RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 500px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .section-padding {
+        padding: 60px 0;
+    }
+
+    .page-hero {
+        min-height: 280px;
+    }
+
+    .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .wide-image {
+        height: 280px;
+    }
+}
