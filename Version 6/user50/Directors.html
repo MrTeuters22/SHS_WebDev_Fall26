@@ -4,6 +4,7 @@
 <head>
 
     <title>Janessa's Version 6</title>
+    <link rel="icon" href="images/favicon.ico"
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -28,6 +29,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
     <!-- Custom styles for this template(And the card img is what I added for img selector to our internal style sheet) -->
+    <!--.card classes it boostrap and padding margin are css box model -->
     <style type="text/css">
         footer {
             font-size: 12px;
@@ -91,7 +93,7 @@
 </head>
 <body>
     <!---------------------------------- Begin the nav-bar ------------->
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-md navbar-dark>
         <div class="container-fluid">
             <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
@@ -102,7 +104,7 @@
                 <ul class="navbar-nav me-auto">
                     <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link active">Top 5</a>
+                        <a href="index.html" class="nav-link">Top 5</a>
                     </li>
                     <li class="nav-item">
                         <a href="recommendation.html" class="nav-link">Recommendation</a>
@@ -111,16 +113,13 @@
                         <a href="upcoming.html" class="nav-link">Upcoming</a>
                     </li>
                     <li class="nav-item">
-                        <a href="Directors.html" class="nav-link">Directors</a>
+                        <a href="Directors.html" class="nav-link active">Directors</a>
                     </li>
                     <li class="nav-item">
-                        <a href="profit.html" class="nav-link">Profit</a>
+                        <a href="actor.html" class="nav-link">Actors</a>
                     </li>
                     <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
-                <form class="d-flex">
-                    <button class="btn btn-primary" type="button">Login</button>
-                </form>
             </div>
         </div>
     </nav>
@@ -144,14 +143,14 @@
             </div>
         </div>
         <div class="card">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4upapDEL34szXKUB8XXwYP5DQk0O_jH6Qzrbkz5byhftg2sv8dmjXh2r9&s=10" alt="Ryan Coogler">
+            <img src="https://images-r2-1.thebrag.com/var/uploads/2025/06/GettyImages-2210271175-910x511.jpg" alt="Ryan Coogler">
             <div class="nameplate">
                 <h4><b>Ryan Coogler</b></h4>
                 <p style="color:black"> American film director</p>
             </div>
         </div>
         <div class="card">
-            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQbagB-xWn4QJrUhDDQCiuz08JJitHt5ihS5Nvt07RsSDIg3IIAd7YwbTLA&s=10" alt="Christopher Nolan">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSL4DOwHDg1eO-lmzyHuG7DLolpIv67VlR_TtIAS5UI0jy11MUqNGpQx7Pd&s=10" alt="Christopher Nolan">
             <div class="nameplate">
                 <h4><b>Christopher Nolan</b></h4>
                 <p style="color:black"> British-American film director</p>
@@ -168,25 +167,22 @@
     </main>
 
     <!---------------------------------- Begin the footer ------------->
- <footer style="background-color: darkblue;">
-            <div class="container-fluid p-0" id="footerTable">
-                <div class="row align-items-center">
-                    <div class="col-md-6 text-start">
-                    </div>
-                    <div class="col-md-6 text-center">
+    <footer style="background-color: darkblue; color:aliceblue;">
+            <div class="container-fluid py-4" id="footerTable">
+                <div class="row justify-content-center">
+                    <div class="col-md-8 col-lg-6 text-center">
                         <!--Having one h1 shows the search engine the topic of the page-->
-                        <span class="title d-block mb-3" ><h1>Janessa's Footer</h1></span>
-                        <div class="row">
-                        <!--Grid column-->
-                        <div class="col-md-6 text-start">
+                        <span class="title d-block mb-3" ><h1>Credits</h1></span>
                             <h5 class="text-uppercase">Quote</h5>
 
                             <p style="color:aliceblue;">
-                                "The fact is, you don't know what
-                                 directing is until the sun is setting 
-                                 and you've got to get five shots and you're
-                                  only going to get two."
-                                  — David Fincher
+                                "People say I pay too much 
+                                attention to the look of a 
+                                movie but for God’s sake, I’m 
+                                not producinga Radio 4 Play for 
+                                Today, I’m making a movie that 
+                                people are going to look at."
+                                – Ridley Scott
 
                             </p>
                         </div>
@@ -215,8 +211,6 @@
                 <a class="text-body" href="https://www.copyright.gov/">Copyright.gov</a>
             </div>
     </footer>
-    <!---------------------------------- End the footer ------------->
 </body>
-
 </html>
 

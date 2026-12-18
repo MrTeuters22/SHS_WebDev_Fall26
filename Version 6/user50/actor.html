@@ -4,6 +4,7 @@
 <head>
 
     <title>Janessa's Version 6</title>
+    <link rel="icon" href="images/favicon.ico"
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -28,6 +29,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
     <!-- Custom styles for this template(And the card img is what I added for img selector to our internal style sheet) -->
+    <!--Padding, margin, border-raduus are css box model-->
     <style type="text/css">
         footer {
             font-size: 12px;
@@ -87,11 +89,42 @@
         .caption {
             color:black;
         }
+        .list li::marker {
+            content: "🎭";
+            font-size: 1.2rem;
+        }
+        .list li img {
+            display: none;
+            width: 150px;
+            border-radius: 8px;
+            margin-top: 8px;
+        }
+        .list li:hover img {
+            display: block;
+        }
+        .list li {
+            white-space: normal;
+        }
+         main {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+            gap: 20px 40px;
+            max-width: 1200px;
+            margin: 0 auto 158px auto;
+        }
+        main h1 {
+            grid-column: 1/-1;
+        }
+        ol {
+            font-size:25px;
+        }
+        
     </style>
 </head>
 <body>
     <!---------------------------------- Begin the nav-bar ------------->
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <nav class="navbar navbar-expand-md navbar-dark">
+        <!--Bootstrap for the container-fluid-->
         <div class="container-fluid">
             <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
@@ -102,7 +135,7 @@
                 <ul class="navbar-nav me-auto">
                     <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link active">Top 5</a>
+                        <a href="index.html" class="nav-link">Top 5</a>
                     </li>
                     <li class="nav-item">
                         <a href="recommendation.html" class="nav-link">Recommendation</a>
@@ -114,40 +147,90 @@
                         <a href="Directors.html" class="nav-link">Directors</a>
                     </li>
                     <li class="nav-item">
-                        <a href="profit.html" class="nav-link">Profit</a>
+                        <a href="actor.html" class="nav-link active">Actors</a>
                     </li>
                     <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
-                <form class="d-flex">
-                    <button class="btn btn-primary" type="button">Login</button>
-                </form>
             </div>
         </div>
     </nav>
     <!---------------------------------- End the nav-bar ------------------------------------->
-<main>
+<main class="container-fluid mt-3">
+
+        <h1 class="text-left my-3">Actors</h1>
+        <!-- Edit this line for the title of your page -->
+
+        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+        <div>
+        <h2>Younger Actors</h2>
+        <ol class="list">
+            <li>Joseph Zada
+                <img src="https://hips.hearstapps.com/hmg-prod/images/43f02300-ead0-474b-95b6-9c4722d99d17.jpeg?crop=0.375xw:0.562xh;0.308xw,0.114xh&resize=1200:*" alt="Joseph Zada">
+            </li>
+            <li>Mckenna Grace
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR496GfRhAdAk1cstkc8Qn_tpDd18IC9e0Wc0rvML1VnQ&s" alt="Mckenna Grace">
+            </li>
+            <li>Jenna Ortega
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXBBWWw2GjR1mXak3fJYIkagB_GCOpPhkYfy5RkFHcNg&s=10" alt="Jenna Ortega">
+            </li>
+            <li>Leah Sava Jeffries
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCj-nL4Hb-9aw7UiQgoouQEZNzEXODB4EXQMh9_E92mA&s=10" alt="Leah Sava Jeffries">
+            </li>
+        </ol>
+        </div>
+        <div>
+        <h2>Middle Actors</h2>
+        <ol class="list">
+            <li>Tom Holland
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCpCpaOfaebuTLtUcNeFu8sfYAg2xjh-KbRwz5AJNIvA&s=10" alt="Tom Holland">
+            </li>
+            <li>Zendaya
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQOdSwLeUJOVNR4fQwdJr_xRZGhQa_2XXRma9mTSD-hA&s" alt="Zendaya">
+            </li>
+            <li>Ryan Gosling
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPyHDi2w2I3ft4_E0r1Z5GmcWwVwHTB8AqnvfD4s1nvg&s=10" alt="Ryan Gosling">
+            </li>
+            <li>Zoe Saldaña
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ6OW6T8ocupLWRXHKR3STzwKfKuMoE-4-xoI6DZReoA&s=10" alt="Zoe Saldaña">
+            </li>
+        </ol>
+        </div>
+        <div>
+        <h2>Older Actors</h2>
+        <ol class="list">
+            <li>Dick Van Dyke
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCbRN2kXIdy5JuzocT5DsI1E8PPGM_wtpXYGpdiZClsQ&s=10" alt="Dick Van Dyke">
+            </li>
+            <li>Robin Williams
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRChYeywixHStsG4VmNtBjELdlcXx73n49a5y2yQ8ugCA&s=10" alt="Robin Williams">
+            </li>
+            <li>Jim Carrey
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvU5S-fD54XRJ48jsf9ljm8h0IQbwW4GAORGLcm56p3Q&s=10" alt="Jim Carrey">
+            </li>
+            <li>Nicole Kidman
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiGxvD7efzrwgYedvWH0lE0JcfwIQZMVOdMrMCcnlBFg&s=10" alt="Nicole Kidman">
+            </li>
+        </ol>
+        </div>
     
 </main>
     <!---------------------------------- Begin the footer ------------->
- <footer style="background-color: darkblue;">
-            <div class="container-fluid p-0" id="footerTable">
-                <div class="row align-items-center">
-                    <div class="col-md-6 text-start">
-                    </div>
-                    <div class="col-md-6 text-center">
+ <footer style="background-color: darkblue; color:aliceblue;">
+            <div class="container-fluid py-4" id="footerTable">
+                <div class="row justify-content-center">
+                    <div class="col-md-8 col-lg-6 text-center">
                         <!--Having one h1 shows the search engine the topic of the page-->
-                        <span class="title d-block mb-3" ><h1>Janessa's Footer</h1></span>
-                        <div class="row">
-                        <!--Grid column-->
-                        <div class="col-md-6 text-start">
+                        <span class="title d-block mb-3" ><h1>Credits</h1></span>
                             <h5 class="text-uppercase">Quote</h5>
 
                             <p style="color:aliceblue;">
-                                "The fact is, you don't know what
-                                 directing is until the sun is setting 
-                                 and you've got to get five shots and you're
-                                  only going to get two."
-                                  — David Fincher
+                                "The characters in my films try 
+                                to live honestly and make the most 
+                                of the lives they’ve been given. I 
+                                believe you must live honestly and 
+                                develop your abilities to the full. 
+                                People who do this are the real heroes."
+                                – Akira Kurosawa
 
                             </p>
                         </div>

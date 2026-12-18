@@ -21,15 +21,25 @@ th {
 	background-color: #6f92ec;
 }
 
-ol {
-	color:blueviolet;
-	font-family:fantasy; 
-}
 
-ul {
-	color:blue;
-	font-family: fantasy;
+ h5, h1, p, h2, ol {
+	color:aliceblue;
+	font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
- h5, h1, p, h2 {
-            color:aliceblue;
-        }
+.navbar {
+	background-color:mediumpurple;
+	padding:15px;
+}
+.navbar .nav-link {
+	color:lightskyblue;
+    transition: 0.3s;
+}
+.navbar .nav-link.active {
+	color: lightskyblue;
+}
+.navbar .nav-link:hover {
+	color:dodgerblue;
+}
+.navbar .nav-item {
+    margin-right: 15px;
+}
