@@ -1,3 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&family=Oswald:wght@200..700&display=swap');
+
+* {
+    font-family: "Metal Mania", system-ui !important;
+}
+
 .navbar {
     background-color: #000000;
     display: flex;
@@ -246,6 +252,22 @@ body.plant-bg {
     background-repeat: no-repeat;
 }
 
+body.music-bg {
+    background-image: url("https://i.redd.it/p8s61gtc7wkd1.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+body.character-bg {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQH_u1aQGSE1XT5bE8lor00VahtsF9Z2h2gV_FV_Ia0E9weRxGw3onKChF-&s=10");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
 .character .zombie-text {
     color: #7c7b7b;
     height: 60px;                    
@@ -259,3 +281,14 @@ body.plant-bg {
 body.game-bg p, body.zombie-bg p {
     color: white;
 }
+
+.metal-mania-regular {
+  font-family: "Metal Mania", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+h1, h2 {
+    font-family: "Metal Mania", system-ui;
+}
+

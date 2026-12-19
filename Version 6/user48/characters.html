@@ -4,10 +4,13 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>PvZ Characters</title>
+    <link rel="icon" type="image/png" href="https://static.wikia.nocookie.net/fiction-taxonomy/images/0/09/1769829-plant_peashooter_thumb.png">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Metal+Mania&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="CSS/style.css">
+
 </head>
-<body>
+<body class="character-bg metal-mania-regular">
 
     <nav class="navbar">
         <a href="index.html" class="brand">PvZ</a>
@@ -18,9 +21,10 @@
             <li><a href="plants.html">Plants</a></li>
             <li><a href="zombies.html">Zombies</a></li>
             <li><a href="games.html">Games</a></li>
+            <li><a href="music.html">Music</a></li>
         </ul>
 
-        <button class="suprise" type="button">Suprise Me</button>
+        <button class="suprise" type="button" onclick="window.location.href=['characters.html','plants.html','zombies.html','games.html','music.html'][Math.floor(Math.random()*5)]">Surprise Me</button>
     </nav>
 
 <div class="characters-container">
@@ -47,36 +51,48 @@
         <h2>Dr. Zomboss</h2>
         <p class="description">Ruler of all the zombies.</p>
     </div>
+
+    <div class="character">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRawVM_UYeylJ8Q2Owwyq2nBIonjHdiroeGc5oO23p0Qg&s=10" alt="Patrica Blazing">
+        <h2>Patrica Blazing</h2>
+        <p class="description">Crazy Dave's neice.</p>
+    </div>
+
+    <div class="character">
+        <img src="https://static.wikitide.net/loathsomecharacterswiki/thumb/0/07/Nate_Timely_Comics.png/522px-Nate_Timely_Comics.png" alt="Nate Timely">
+        <h2>Nate Timely</h2>
+        <p class="description">Patrice's best friend.</p>
+    </div>
+
+    <div class="character">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXOb44nNZjhfRB4n7aJzMZCMLXVgi76Fs--Yb2_fEiQA&s=10" alt="Tugboat">
+        <h2>Tugboat</h2>
+        <p class="description">Dr Zomboss's assistent.</p>
+    </div>
+
+    <div class="character">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa4EnQkTu7b1nw21AJovtteM5p8fu4ar3ZapztwfE57v3GG-Fj0HKRHeQ&s=10" alt="Gumbot">
+        <h2>Gumbot</h2>
+        <p class="description">Sidekick of Crazy Dave in a comic and power up in old version of PvZ3.</p>
+    </div>
 </div>
 
 <footer class="bg-dark text-light border-top border-success border-4 mt-5 pt-4 pb-3">
     <div class="container">
-        <div class="row align-items-center text-center text-md-start gy-3">
+        <div class="d-flex justify-content-between align-items-start flex-wrap gap-3">
             
-            <div class="col-md-5">
-                <h5 class="text-success fw-bold mb-1">
-                    Plants vs. Zombies Fan Website 
-                </h5>
-            </div>
+            <h5 class="text-success fw-bold mb-1">
+                Plants vs. Zombies Fan Website
+            </h5>
 
-            <div class="col-md-4 text-center">
-                <a href="index.html" class="text-light text-decoration-none me-3">Home</a>
-                <a href="characters.html" class="text-light text-decoration-none me-3">Characters</a>
-                <a href="plants.html" class="text-light text-decoration-none me-3">Plants</a>
-                <a href="zombies.html" class="text-light text-decoration-none me-3">Zombies</a>
-                <a href="games.html" class="text-light text-decoration-none">Games</a>
-            </div>
-
-            <div class="col-md-3 text-md-end">
-                <a href="#" class="btn btn-success btn-sm fw-bold">Back to Top &uarr;</a>
-            </div>
+            <a href="#" class="btn btn-success btn-sm fw-bold">Back to Top ↑</a>
 
         </div>
 
         <hr class="border-secondary my-3">
 
         <p class="text-center text-secondary small mb-0">
-            Fan-made project &bull; Plants vs. Zombies belongs to PopCap Games / EA.
+            Fan-made project • Plants vs. Zombies belongs to PopCap Games / EA.
         </p>
         <p class="text-center text-secondary small mb-0">
             Project not affiliated with PopCap Games / EA.
