@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<!--Version 5.0
+    Name:
+    Date Completed:
+-->
+
+    <head>
+    <title>Project D Expedition Team</title>
+<link rel="icon" href="images/favicon.ico" />
+    <!-- Homepage meta data -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="SHS WebDev Version 5.0 - Index Project D Expedition Team">
+
+    <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Orbitron:wght@400..900&family=Share+Tech+Mono&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <style type="text/css">
+        .hidden {
+    display: none;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+        footer {
+            
+            font-size: 12px;
+            text-align: center;
+        }
+        
+        .demo-content {
+    padding: 15px;
+    font-size: 18px;
+    background: rgba(255, 85, 80, 0.3);
+    border: 1px solid #dee2e6;
+    margin-bottom: 15px;
+}
+
+.demo-content.bg-alt {
+    background: rgba(255, 85, 80, 0.45);
+}
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-color-type: var(--bs-table-striped-color);
+  --bs-table-bg-type: rgba(255, 85, 80, 0.3);
+}
+
+
+h1, .navbar-brand {
+    .michroma-regular {
+        font-family: "Michroma", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+    }
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.table thead th {
+    background-color: #212529;
+    color: #ffffff;
+    border-bottom: 3px solid #dc3545;
+}
+
+/* Clean Footer Styling */
+footer {
+    font-size: 13px;
+    text-align: center;
+    background-color:#343a40;
+    border-top: 3px solid #dc3545;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+footer h5, footer h6 {
+    color: #dc3545;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.navbar .nav-link {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: #dc3545 !important;
+}
+.navbar {
+  --bs-navbar-padding-x: 0;
+  --bs-navbar-padding-y: 0.5rem;
+  --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+  --bs-navbar-hover-color: rgba(var(--bs-emphasis-color-rgb), 0.8);
+  --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+  --bs-navbar-active-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-brand-padding-y: 0.3125rem;
+  --bs-navbar-brand-margin-end: 1rem;
+  --bs-navbar-brand-font-size: 1.25rem;
+  --bs-navbar-brand-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-brand-hover-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-nav-link-padding-x: 0.5rem;
+  --bs-navbar-toggler-padding-y: 0.25rem;
+  --bs-navbar-toggler-padding-x: 0.75rem;
+  --bs-navbar-toggler-font-size: 1.25rem;
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  --bs-navbar-toggler-border-color: rgba(var(--bs-emphasis-color-rgb), 0.15);
+  --bs-navbar-toggler-border-radius: var(--bs-border-radius);
+  --bs-navbar-toggler-focus-width: 0.25rem;
+  --bs-navbar-toggler-transition: box-shadow 0.15s ease-in-out;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x);
+  flex-wrap: nowrap;
+justify-content: flex-start;
+.navbar-dark .navbar-nav .show > .nav-link, 
+.navbar-dark .navbar-nav .active > .nav-link, 
+.navbar-dark .navbar-nav .nav-link.show, 
+.navbar-dark .navbar-nav .nav-link.active { 
+    color: #fff; 
+}
+}
+.dropdown-menu-dark .dropdown-item:hover,
+.dropdown-menu-dark .dropdown-item:focus {
+    background-color: #dc3545 !important;
+    color: #ffffff !important;
+}
+.share-tech-mono-regular {
+  font-family: "Share Tech Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+    </style>
+</head>
+
+    <body>
+        <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
+
+        <!---------------------------------- Begin the nav-bar ----------------------------------->
+      <nav class="navbar navbar-dark bg-black border-bottom border-danger border-3 sticky-top" aria-label="Main Navigation">
+        <div class="container flex-column align-items-stretch">
+            <!-- Top Row: Locked Left & Right -->
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <a class="navbar-brand fw-bold text-uppercase mb-0" href="index.html">
+                    <span class="text-danger">PROJECT</span> <span class="text-white">D</span>
+                </a>
+
+                <button class="navbar-toggler border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <!-- Collapsible Drawer Below -->
+            <div class="collapse navbar-collapse mt-3 pt-2 border-top border-secondary" id="navbarCollapse">
+                <ul class="navbar-nav text-end">
+                    <li class="nav-item mb-2">
+    <a href="index.html" class="btn btn-outline-light btn-sm fw-bold text-uppercase">Home</a>
+
+
+                    <!-- Inner Drop-Down Menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="teamDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Team Roster
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark border-danger ms-auto text-end" aria-labelledby="teamDropdown" style="max-width: 240px;">
+                            <li><a class="dropdown-item" href="TakumiFujiwara.html">Takumi Fujiwara (AE86)</a></li>
+                            <li><a class="dropdown-item" href="RyosukeTakahashi.html">Ryosuke Takahashi (FC3S)</a></li>
+                            <li><a class="dropdown-item" href="KeisukeTakahashi.html">Keisuke Takahashi (FD3S)</a></li>
+                            <li><hr class="dropdown-divider border-danger"></li>
+                            <li><a class="dropdown-item text-danger fw-semibold" href="ChallengeUsForm.html">Challenge Project D</a></li>
+                        </ul>
+        
+
+                    <li class="nav-item mt-2">
+                        <a href="ChallengeUsForm.html" class="btn btn-outline-danger btn-sm fw-bold text-uppercase">Challenge Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+</nav>
+
+        <!---------------------------------- End the nav-bar ------------------------------------->
+        <!---------Jumbotron---------------------------------------------->
+        <header class="p-5 bg-dark text-white border-bottom border-danger border-3" name="Jumbotron">
+            <h1> TOUGE EXPEDITION UNIT</h1>
+            <p class="lead"> Gunma's Undefeated Touge Expedition Team
+            </p>
+        </header>
+
+        <main id="main">
+            <!---------Three Column Layouts------------------------------------>
+            <section class="container my-5">
+  <h2 class="pd-section-title">Core Expedition Lineup</h2>
+  <div class="row g-4">
+    <!-- Downhill Ace -->
+    <div class="col-sm-4">
+<div class="pd-card h-100">
+    <span class="badge bg-danger mb-2">DOWNHILL SPECIALIST</span>
+    <h4 class="mb-1">Takumi Fujiwara</h4>
+    <p class="text-secondary small mb-3">Toyota Sprinter Trueno (AE86)</p>
+
+    <!-- Portrait + Description side by side -->
+    <div class="d-flex flex-column gap-3">
+      <img src="https://i.pinimg.com/736x/95/66/0c/95660c6bb2a79b1a11dfddac3d6abd03.jpg" alt="Takumi Fujiwara" class="pd-avatar flex-shrink-0" style="width:200px;height:200px;padding:10px;">
+      <p class="mb-0">
+        Lightweight chassis and precise braking conquer steep mountain hairpins through weight transfer and gutter runs.
+      </p>
+    </div>
+  </div>
+</div>
+
+
+    <!-- Uphill Ace -->
+   <div class="col-sm-4">
+  <div class="pd-card h-100">
+    <span class="badge bg-danger mb-2">UPHILL SPECIALIST</span>
+    <h4 class="mb-1">Keisuke Takahashi</h4>
+    <p class="text-secondary small mb-3">Mazda Efini RX-7 (FD3S)</p>
+
+    <!-- Portrait + Description side by side -->
+  <div class="d-flex flex-column gap-3">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHQWIsKTwqMbXRVbR2Nc9egnp2jC2vPc-_yzOa9FvBMw&s=10" alt="Keisuke Takahashi" class="pd-avatar flex-shrink-0" style="width:200px;height:200px;padding:10px;">
+      <p class="mb-0">
+        High horsepower and twin-turbo rotary acceleration dominate steep climbing straights with razor-sharp cornering balance.
+      </p>
+    </div>
+  </div>
+</div>
+                                                                                                                                                                                                                                                                                                                                                           
+
+ 
+  <!-- Team Leader & Tactician (Full Width) -->
+    <div class="col-sm-4">
+  <div class="pd-card h-100">
+    <span class="badge bg-danger mb-2">TEAM LEADER & TACTICIAN</span>
+    <h4 class="mb-1">Ryosuke Takahashi</h4>
+    <p class="text-secondary small mb-3">Mazda Savanna RX-7 (FC3S)</p>
+
+    <!-- Portrait + Description side by side -->
+    <div class="d-flex flex-column gap-3">
+      <img src="https://i.redd.it/rdkn83wvkchg1.jpeg" alt="Ryosuke Takahashi" class="pd-avatar flex-shrink-0" style="width:200px;height:200px;padding:10px;">
+      <p class="mb-0">
+        The mastermind and strategist behind Project D. Analyzing rival courses, telemetry, and driver matchups, Ryosuke builds winning race plans for every expedition across Kanto.
+      </p>
+    </div>
+  </div>
+</div>
+</section>
+
+
+                <!---------Auto Layout Columns--------->
+                <div class="pd-course-bar mb-3">
+  <span class="text-secondary small text-uppercase fw-bold me-2">Target & Home Passes:</span>
+  <span class="pd-pill">Mt. Akina <small class="text-danger">(Gunma)</small></span>
+  <span class="pd-pill">Mt. Akagi <small class="text-danger">(Gunma)</small></span>
+  <span class="pd-pill">Mt. Myogi <small class="text-danger">(Gunma)</small></span>
+  <span class="pd-pill">Usui Pass <small class="text-danger">(Gunma/Nagano)</small></span>
+  <span class="pd-pill">Happogahara <small class="text-danger">(Tochigi)</small></span>
+  <span class="pd-pill">Mt. Tsukuba <small class="text-danger">(Ibaraki)</small></span>
+</div>
+                <!---------Flexible Layouts--------->
+                
+<section class="container my-5">
+  <h2 class="pd-section-title">Active Driver Roster</h2>
+  <div class="table-responsive pd-table-wrapper">
+    <table class="table table-dark table-hover align-middle mb-0 pd-table">
+      <thead>
+        <tr>
+          <th scope="col" class="text-center" style="width: 80px;">Rank</th>
+          <th scope="col">Driver</th>
+          <th scope="col">Car Model</th>
+          <th scope="col">Home Course</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="text-center fw-bold text-danger">01</td>
+          <td class="fw-semibold">Takumi Fujiwara</td>
+          <td>Toyota Sprinter Trueno AE86</td>
+          <td class="text-secondary">Mount Akina</td>
+        </tr>
+        <tr>
+          <td class="text-center fw-bold text-danger">02</td>
+          <td class="fw-semibold">Ryosuke Takahashi</td>
+          <td>Mazda Savanna RX-7 FC3S</td>
+          <td class="text-secondary">Mount Akagi</td>
+        </tr>
+        <tr>
+          <td class="text-center fw-bold text-danger">03</td>
+          <td class="fw-semibold">Keisuke Takahashi</td>
+          <td>Mazda Efini RX-7 FD3S</td>
+          <td class="text-secondary">Mount Akagi</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+        
+       <!-- Expedition Route & Status List -->
+<section class="container my-5">
+  <h2 class="pd-section-title">Kanto Expedition Status</h2>
+  <div class="pd-table-wrapper">
+    <ul class="list-group list-group-flush pd-expedition-list">
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <span><strong>Gunma Prefecture</strong> <span class="text-secondary">— Home Base (Akina / Akagi)</span></span>
+        <span class="badge bg-secondary">HOME TURF</span>
+      </li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <span><strong>Tochigi Prefecture</strong> <span class="text-secondary">— Momiji Line & Happogahara</span></span>
+        <span class="badge bg-danger">RECORD BROKEN</span>
+      </li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <span><strong>Saitama Prefecture</strong> <span class="text-secondary">— Sadamine, Shomaru & Tsuchisaka</span></span>
+        <span class="badge bg-danger">RECORD BROKEN</span>
+      </li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <span><strong>Ibaraki Prefecture</strong> <span class="text-secondary">— Tsukuba Fruits Line</span></span>
+        <span class="badge bg-danger">RECORD BROKEN</span>
+      </li>
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <span><strong>Kanagawa Prefecture</strong> <span class="text-secondary">— Tsubaki Line</span></span>
+        <span class="badge bg-danger">RECORD BROKEN</span>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- 2. CHALLENGE CTA BANNER -->
+<section class="container my-5">
+  <div class="pd-cta-box d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+    <div>
+      <h4 class="mb-1 fw-bold">THINK YOU CAN DEFEND YOUR HOME COURSE?</h4>
+      <p class="text-secondary mb-0 small">
+        Submit your team name, mountain pass, and downhill/uphill lineup. Project D accepts all serious challengers across Kanto.
+      </p>
+    </div>
+    <a href="ChallengeUsForm.html" class="btn btn-danger fw-bold px-4 py-2 text-nowrap">CHALLENGE PROJECT D</a>
+  </div>
+</section>
+
+<!-- 3. CLEAN FOOTER -->
+<footer class="pd-footer mt-5 py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    <div class="text-secondary small">
+      © 2026 <strong class="text-light">ProjectD.com</strong> — Gunma's Undefeated Touge Expedition Team
+    </div>
+    <div class="d-flex gap-3 fs-5">
+      <!-- Keep your existing social icons here -->
+    </div>
+  </div>
+</footer>
+        <!---------------------------------- End the footer --------------------------------------->
+    </body>
+
+</html>

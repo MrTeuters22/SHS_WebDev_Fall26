@@ -1,0 +1,464 @@
+body {
+    background-color: #000000;
+    color: #f8f9fa;
+}
+
+.navbar-brand {
+    letter-spacing: 2px;
+}
+
+
+.grid-box {
+    background-color: #3d1619;
+    border: 1px solid #8c2d35;
+    color: #f8f9fa;
+    padding: 0.75rem 1rem;
+    font-size: 0.8rem;
+}
+
+
+.custom-table th,
+.custom-table td {
+    background-color: #000000;
+    border-color: #2b2b2b;
+    font-size: 0.85rem;
+    padding: 0.6rem 0.75rem;
+}
+
+.custom-table .row-red-tint td {
+    background-color: #3d1619;
+}
+
+
+h1, h2, .navbar-brand {
+    font-family: 'Orbitron', sans-serif;
+    letter-spacing: 2px;
+}
+
+
+.grid-box, .card {
+    background-color: #1c0b0d;
+    border: 1px solid #8c2d35;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.grid-box:hover, .card:hover {
+    transform: translateY(-3px);
+    border-color: #dc3545;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.25);
+}
+
+
+.dropdown-menu-dark .dropdown-item:hover,
+.dropdown-menu-dark .dropdown-item:focus {
+    background-color: #dc3545 !important;
+    color: #ffffff !important;
+}
+body {
+  background-color: #111317;
+  color: #e6e8ec;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+}
+
+
+.pd-card {
+  background-color: #191d24;
+  border: 1px solid #2a303c;
+  border-top: 3px solid #d93848; 
+  border-radius: 2px;
+  padding: 1.5rem;
+  height: 100%;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+    box-shadow: inset 3px 0 0 #d9534f;
+}
+
+.pd-card:hover {
+  transform: translateY(-2px);
+  border-color: #d93848;
+}
+
+/* Section headers with subtle divider */
+.pd-section-title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #ff4d5e;
+  border-bottom: 1px solid #2a303c;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Sleeker dark table instead of solid red rows */
+.pd-table {
+  background-color: #191d24;
+  border: 1px solid #2a303c;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.pd-table thead {
+  background-color: #222730;
+  color: #9aa4b2;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.pd-table td, .pd-table th {
+  padding: 0.85rem 1.25rem;
+  border-bottom: 1px solid #2a303c;
+}
+
+/* Course & Team filter badges */
+.pd-pill {
+  background-color: rgba(230, 57, 70, 0.15) !important;
+  border: 1px solid #e63946;
+  color: #f9eeef !important;
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+}
+.pd-table-wrapper {
+   background-color: rgba(220, 53, 69, 0.08);
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+    box-shadow: inset 3px 0 0 #dc3545;
+}
+
+.pd-table {
+  --bs-table-bg: #191d24;
+  --bs-table-hover-bg: #222732;
+  border-color: #2a303c;
+}
+
+.pd-table thead th {
+  background-color: #14171d;
+  color: #9aa4b2;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  padding: 0.9rem 1.25rem;
+  border-bottom: 1px solid #2a303c;
+}
+
+.pd-table tbody td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #242933;
+}
+
+.pd-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.pd-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+
+.pd-box {
+  background-color: #191d24;
+  border: 1px solid #2a303c;
+  border-radius: 2px;
+  padding: 1.5rem;
+}
+.pd-expedition-list .list-group-item {
+  background: rgba(230, 57, 70, 0.15); border: 1px solid #e63946;
+  padding: 1rem 1.25rem;
+}
+
+.pd-expedition-list .list-group-item:hover {
+  background-color: #222732;
+}
+
+/* Challenge CTA card */
+.pd-cta-box {
+  background: linear-gradient(135deg, #191d24 0%, #23181c 100%);
+  border: 1px solid #3a2328;
+  border-left: 4px solid #d93848;
+  border-radius: 2px;
+  padding: 1.75rem;background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Clean dark footer */
+.pd-footer {
+  background-color: #0d0f12;
+  border-top: 1px solid #2a303c;
+}
+.pd-input {
+  background-color: #111317;
+  border: 1px solid #2a303c;
+  color: #e6e8ec;
+}
+
+.pd-input::placeholder {
+  color: #6c757d;
+}
+
+.pd-input:focus {
+  background-color: #14171d;
+  border-color: #d93848;
+  color: #ffffff;
+  box-shadow: 0 0 0 0.2rem rgba(217, 56, 72, 0.25);
+}
+:root {
+  --font-display: 'Michroma', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+  
+  /* Classic Project D dark-screen palette */
+  --bg-dark: #0b0d10;
+  --panel-bg: #14181f;
+  --accent-red: #d92b2b;
+  --accent-cyan: #38bdf8;
+  --text-main: #e2e8f0;
+  --text-muted: #94a3b8;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Main Logo & Section Titles */
+h1, h2, h3, .project-d-title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.75rem;
+}
+
+h1, .project-d-title {
+  font-size: 2rem;
+  color: #ffffff;
+  border-bottom: 2px solid var(--accent-red);
+  padding-bottom: 0.5rem;
+}
+
+/* Course Telemetry, Battle Logs & Map Readouts */
+.telemetry-data, .course-record, table {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.status-badge {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  background-color: var(--accent-red);
+  color: #ffffff;
+  padding: 2px 8px;
+}
+.badge.bg-danger {
+  background-color: rgba(230, 57, 70, 0.15) !important;
+  border: 1px solid #e63946;
+  color: #ff4d5a !important;
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+}
+
+.badge.bg-secondary {
+  background-color: rgba(245, 158, 11, 0.15) !important;
+  border: 1px solid #f59e0b;
+  color: #fbbf24 !important;
+  border-radius: 2px;
+  letter-spacing: 0.08em;
+}
+header {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+footer {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.badge.bg-danger, .badge.bg-secondary  {
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+/* Separate the rows vertically and remove outer table borders */
+.pd-table-wrapper {
+    background: transparent !important;
+    border: none !important;
+}
+
+.pd-table {
+    border-collapse: separate !important;
+    border-spacing: 0 10px !important;
+    background-color: transparent !important;
+}
+
+/* Hide the header row to match the status list */
+.pd-table thead {
+    display: none;
+}
+
+/* Match the exact dark charcoal-red card color and orange-red left bar */
+.pd-table tbody tr {
+    background-color: #1c1819 !important;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+    box-shadow: inset 3px 0 0 #d9534f;
+}
+
+/* Remove vertical lines between cells and match the subtle outer border */
+.pd-table tbody td {
+    background-color: transparent !important;
+    border-left: none !important;
+    border-right: none !important;
+    border-top: 1px solid #d9534f !important;
+    border-bottom: 1px solid #d9534f !important;
+    padding: 14px 18px;
+}
+
+.pd-table tbody td:first-child {
+    border-left: 1px solid #d9534f !important;
+    color: #d9534f !important;
+}
+
+.pd-table tbody td:last-child {
+    border-right: 1px solid #d9534f !important;
+    text-align: right;
+    color: #d9534f !important;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+/* Default technical monospace font for body, labels, inputs, and footer */
+body,
+.pd-input,
+.form-label,
+.pd-footer,
+p,
+a {
+    font-family: 'Space Mono', monospace;
+}
+
+/* Wide geometric display font for main headings and section titles */
+h1, h2, h3,
+.pd-section-title,
+.badge,
+.btn {
+    font-family: 'Michroma', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* Keep inputs and placeholders clean in Space Mono */
+.pd-input::placeholder {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.85rem;
+}
+
+/* Slightly tighten Space Mono size on labels for a crisp dashboard feel */
+.form-label {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+/* 3D Flip Card Wrapper */
+.pd-flip-box {
+    height: 330px;
+    perspective: 1000px;
+}
+
+.pd-flip-box .flipper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.6s ease;
+    transform-style: preserve-3d;
+}
+
+.pd-flip-box:hover .flipper {
+    transform: rotateY(180deg);
+}
+
+/* Front & Back Cards */
+.pd-flip-box .front,
+.pd-flip-box .back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    background-color: #2a1417;
+    background-image: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+    background-size: 24px 24px;
+    border: 1px solid #61262c;
+    box-shadow: inset 0 3px 0 #e63946;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Manga Panel Image */
+.pd-flip-box .front img {
+    width: 100%;
+    height: 255px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid #61262c;
+}
+
+/* Move Title on Front */
+.pd-flip-box .caption {
+    font-family: 'Michroma', sans-serif;
+    font-size: 0.72rem;
+    color: #ffffff;
+    text-transform: uppercase;
+    text-align: center;
+    letter-spacing: 1px;
+    margin: 8px 0 0 0;
+}
+
+/* Back Card Text */
+.pd-flip-box .back {
+    transform: rotateY(180deg);
+    justify-content: flex-start;
+    overflow-y: auto;
+}
+
+.pd-flip-box .back a {
+    text-decoration: none;
+}
+
+.pd-flip-box .back h2 {
+    font-family: 'Michroma', sans-serif;
+    font-size: 0.85rem;
+    color: #e63946;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.pd-flip-box .description {
+    font-family: 'Space Mono', monospace;
+    font-size: 0.72rem;
+    color: #e2e8f0;
+    line-height: 1.55;
+    margin: 0;
+}
