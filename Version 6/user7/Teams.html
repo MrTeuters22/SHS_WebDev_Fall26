@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Version 3.0
+        Name:
+        Date Completed:
+    -->
+
+<head>
+
+    <title>My Website</title>
+
+    
+
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="SHS WebDev Version 3.0">
+
+    <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+ 
+    <!-- Custom styles for this template -->
+    <style type="text/css">
+        footer {
+            font-size: 12px;
+            text-align: top;
+        }
+        body {
+        background-color: #e4e3e3;
+        color: rgb(2, 0, 0);
+        }
+        .hero {
+            background-image: url("images/mj.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center -50%;
+            background-attachment: fixed;
+            padding: 270px 10px;
+  
+        nav {
+            margin-bottom: 20px;
+            position: top;
+            top: -271px;
+            width: 102%;
+            min-height: 60px;
+            transform: translateX(-10px);
+        }
+        .hero h1 {
+            margin-top: 0;
+            transform: translateY(-300px);
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&display=swap');
+        .hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+    font-size: 65px;
+    text-transform: uppercase;
+   
+}
+.teams-intro {
+    text-align: center;
+    color: white;
+    margin: 30px auto 40px;
+    text-shadow: 2px 2px 5px black;
+}
+
+.teams-intro h1 {
+    color: orange;
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 55px;
+    font-weight: 800;
+    font-style: italic;
+}
+
+.teams-intro p {
+    font-size: 20px;
+}
+
+.teams-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 35px;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.team-card {
+    grid-column: span 2;
+    background: rgba(0, 0, 0, 0.9);
+    border: 3px solid red;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    color: white;
+}
+
+.team-card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.team-card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+.team-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border: 3px solid orange;
+    border-radius: 10px;
+}
+
+.team-card h2 {
+    color: orange;
+    font-size: 23px;
+    margin-top: 15px;
+}
+
+.team-card p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Makes the layout fit smaller screens */
+@media (max-width: 800px) {
+    .teams-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-card,
+    .team-card:nth-child(4),
+    .team-card:nth-child(5) {
+        grid-column: span 1;
+    }
+}
+
+@media (max-width: 550px) {
+    .teams-container {
+        grid-template-columns: 1fr;
+    }
+
+
+ </style>
+
+</head>
+<body class="hero">
+    <!---------------------------------- Begin the nav-bar ------------->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a href="http://shakonet.isd720.com" class="navbar-brand"> 🏀 HOOP CENTRAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto">
+                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Players.html" class="nav-link">Players</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Teams.html" class="nav-link active">Teams</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="History.html" class="nav-link">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Highlights.html" class="nav-link">Highlights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                    </li>
+                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+                </ul>
+                <form class="d-flex">
+                    <button class="btn btn-primary" type="button">Login</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!---------------------------------- End the nav-bar ------------------------------------->
+
+    <main class="container-fluid" style="margin-top: -200px;">
+        <div class="teams-intro">
+    <h1>THE GREATEST NBA TEAMS</h1>
+    <p>Explore five legendary teams that dominated the NBA and made history.</p>
+</div>
+
+<section class="teams-container">
+
+    <div class="team-card">
+        <img src="images/bulls.png" alt="1995-96 Chicago Bulls">
+        <h2>1995-96 CHICAGO BULLS</h2>
+        <p>Led by Michael Jordan, the Bulls finished 72-10 and won the NBA championship.</p>
+    </div>
+
+    <div class="team-card">
+        <img src="images/wars.png" alt="2016-17 Golden State Warriors">
+        <h2>2016-17 GOLDEN STATE WARRIORS</h2>
+        <p>Led by Stephen Curry and Kevin Durant, the Warriors finished 67-15 and won the championship.</p>
+    </div>
+
+    <div class="team-card">
+        <img src="images/celtic.png" alt="1985-86 Boston Celtics">
+        <h2>1985-86 BOSTON CELTICS</h2>
+        <p>Led by Larry Bird, Boston finished 67-15 and won the NBA championship.</p>
+    </div>
+
+    <div class="team-card">
+        <img src="images/lakers2000.png" alt="2000-01 Los Angeles Lakers">
+        <h2>2000-01 LOS ANGELES LAKERS</h2>
+        <p>Led by Shaquille O'Neal and Kobe Bryant, the Lakers won the championship with a dominant playoff run.</p>
+    </div>
+
+    <div class="team-card">
+        <img src="images/lakers86.png" alt="1986-87 Los Angeles Lakers">
+        <h2>1986-87 LOS ANGELES LAKERS</h2>
+        <p>Led by Magic Johnson and Kareem Abdul-Jabbar, the Lakers won the NBA championship.</p>
+    </div>
+    </section>
+    
+    
+    
+</a>
+
+        <h1 class="text-left my-3"></h1>
+        <!-- Edit this line for the title of your page -->
+
+        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+        <p>
+           
+        </p>
+    </main>
+<style>
+
+</style>
+    <!---------------------------------- Begin the footer ------------->
+    <footer>
+        <div>
+            
+        </div>
+    </footer>
+    <!---------------------------------- End the footer ------------->
+</body>
+</html>

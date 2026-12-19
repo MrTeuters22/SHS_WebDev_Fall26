@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Version 3.0
+        Name:
+        Date Completed:
+    -->
+
+<head>
+
+    <title>My Website</title>
+
+    
+
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="SHS WebDev Version 3.0">
+
+    <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+ 
+    <!-- Custom styles for this template -->
+    <style type="text/css">
+        footer {
+            font-size: 12px;
+            text-align: top;
+        }
+        body {
+        background-color: #e4e3e3;
+        color: rgb(2, 0, 0);
+        }
+        .hero {
+            background-image: url("images/mj.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center -50%;
+            background-attachment: fixed;
+            padding: 270px 10px;
+  
+        nav {
+            margin-bottom: 20px;
+            position: top;
+            top: -271px;
+            width: 102%;
+            min-height: 60px;
+            transform: translateX(-10px);
+        }
+        .hero h1 {
+            margin-top: 0;
+            transform: translateY(-300px);
+        }
+
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@1,700;1,800&display=swap');
+        .hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-weight: 800;
+    font-style: italic;
+    font-size: 65px;
+    text-transform: uppercase;
+   }
+    .players-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1050px;
+    margin: -200px auto 0;
+    padding: 40px 20px;
+}
+    
+}
+    
+.flip-card {
+    width: 300px;
+    height: 430px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border: 3px solid red;
+    border-radius: 15px;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px;
+    text-align: center;
+}
+
+.flip-card-front img {
+    width: 100%;
+    height: 330px;
+    object-fit: contain;
+}
+
+.flip-card-front h2 {
+    color: white;
+    font-size: 23px;
+    margin-top: 10px;
+}
+
+.flip-card-back {
+    transform: rotateY(180deg);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.flip-card-back h2 {
+    color: orange;
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.flip-card-back p {
+    font-size: 19px;
+    margin: 8px 0;
+}
+        
+.player-intro {
+    text-align: center;
+    color: white;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+.player-intro h1 {
+    font-size: 50px;
+    font-weight: bold;
+     transform: translateY(-220px);
+}
+
+.player-intro p {
+    font-size: 20px;
+    line-height: 1.6;
+     transform: translateY(-220px);
+}
+
+
+ </style>
+
+</head>
+<body class="hero">
+    <!---------------------------------- Begin the nav-bar ------------->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a href="http://shakonet.isd720.com" class="navbar-brand"> 🏀 HOOP CENTRAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto">
+                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Players.html" class="nav-link active">Players</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Teams.html" class="nav-link">Teams</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="History.html" class="nav-link">History</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Highlights.html" class="nav-link">Highlights</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                    </li>
+                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+                </ul>
+                <form class="d-flex">
+                    <button class="btn btn-primary" type="button">Login</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!---------------------------------- End the nav-bar ------------------------------------->
+
+    <main class="container-fluid mt-3">
+        
+        <div class="player-intro">
+    <h1>THE STARS OF THE NBA</h1>
+
+    <p>
+        Explore some of the biggest stars in the NBA. From incredible
+        scoring and athleticism to unbelievable skills on the court,
+        these players continue to make basketball exciting. Get to know
+        Anthony Edwards, Victor Wembanyama, and Luka Doncic.
+    </p>
+</div>
+       
+        <section class="players-section">
+
+    <!-- Anthony Edwards -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+
+            <div class="flip-card-front">
+                <img src="images/antman.png" alt="Anthony Edwards">
+                <h2>ANTHONY EDWARDS</h2>
+            </div>
+
+            <div class="flip-card-back">
+                <h2>ANTHONY EDWARDS</h2>
+                <p>Points: 33.3</p>
+                <p>Rebounds: 4.8</p>
+                <p>Assists: 3.5</p>
+                <p>Team: Minnesota Timberwolves</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Victor Wembanyama -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+
+            <div class="flip-card-front">
+                <img src="images/wemby.png" alt="Victor Wembanyama">
+                <h2>VICTOR WEMBANYAMA</h2>
+            </div>
+
+            <div class="flip-card-back">
+                <h2>VICTOR WEMBANYAMA</h2>
+                <p>Points: 32.2</p>
+                <p>Rebounds: 12.5</p>
+                <p>Assists: 3.2</p>
+                <p>Team: San Antonio Spurs</p>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Luka Doncic -->
+    <div class="flip-card">
+        <div class="flip-card-inner">
+
+            <div class="flip-card-front">
+                <img src="images/luka.png" alt="Luka Doncic">
+                <h2>LUKA DONCIC</h2>
+            </div>
+
+            <div class="flip-card-back">
+                <h2>LUKA DONCIC</h2>
+                <p>Points: 36.1</p>
+                <p>Rebounds: 6.6</p>
+                <p>Assists: 7.7</p>
+                <p>Team: Los Angeles Lakers</p>
+     </div>
+
+    </section>
+        
+    
+    
+    
+</a>
+
+        <h1 class="text-left my-3"></h1>
+        <!-- Edit this line for the title of your page -->
+
+        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+        <p>
+           
+        </p>
+    </main>
+<style>
+
+</style>
+    <!---------------------------------- Begin the footer ------------->
+    <footer>
+        <div>
+            
+        </div>
+    </footer>
+    <!---------------------------------- End the footer ------------->
+</body>
+</html>
