@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<!--Version 4.0
+        Name: Preisha B
+        Date Completed:
+    -->
+
+<head>
+
+    <title>My Website</title>
+
+    <!-- Meta -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="SHS WebDev Version 4.0 - Index">
+
+    <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom styles for this template -->
+    <style type="text/css">
+        footer {
+            font-size: 12px;
+            text-align: center;
+        }
+
+        button:hover {
+            background-color: rgb(109, 46, 181);
+        }
+
+        td:hover {
+            background-color: rgb(211, 238, 247);
+        }
+           * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 24px 16px 40px;
+      background-color: #c1e1ef;
+      font-family: "Trebuchet MS", Arial, sans-serif;
+      color: #1f2b33;
+    }
+
+    .container {
+      max-width: 660px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      margin: 0 0 18px;
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: #182228;
+    }
+
+    nav {
+      display: flex;
+      background-color: #8b8cea;
+      margin-bottom: 18px;
+    }
+
+    nav a {
+      flex: 1;
+      text-align: center;
+      padding: 6px 0;
+      color: #eaf2e6;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      background-color: #e7f3fa;
+    }
+
+    .intro {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      margin-bottom: 22px;
+    }
+
+    .intro img {
+      width: 195px;
+      height: auto;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    .intro p {
+      margin: 0 0 14px;
+      font-size: 0.96rem;
+      line-height: 1.4;
+    }
+
+    .intro a {
+      color: #1c5a8a;
+    }
+
+    h2 {
+      margin: 22px 0 10px;
+      font-size: 1.25rem;
+      color: #182228;
+    }
+
+    ol, ul {
+      margin: 0 0 18px;
+      padding-left: 26px;
+      font-size: 0.95rem;
+      line-height: 1.45;
+    }
+
+    .video-wrapper {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background-color: #5c5959;
+    }
+
+    .video-wrapper iframe {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    @media (max-width: 520px) {
+      .intro {
+        flex-direction: column;
+      }
+
+      .intro img {
+        width: 100%;
+      }
+    }
+    </style>
+</head>
+
+<body>
+    <!---------------------------------- Begin the nav-bar ------------->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container-fluid">
+            
+            
+
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto">
+                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Chipotle.html" class="nav-link">Chipotle</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="ChickFilA.html" class="nav-link">Chick Fil A</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="McDonalds.html" class="nav-link">McDonald's</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="In-N-Out.html" class="nav-link">In-N-Out</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled"
+                            tabindex="-1">Contact</a>
+                    </li>
+                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
+                </ul>
+                <form class="d-flex">
+                    <button class="btn btn-primary" type="button">Login</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!---------------------------------- End the nav-bar ------------------------------------->
+
+    <main class="container-fluid mt-3">
+
+        <h1 class="text-left my-3 title" tabindex="0">Chipotle</h1>
+        <!-- Edit this line for the title of your page -->
+
+        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
+<section id="Chipotle" class="Chipotle.html">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/en/3/3b/Chipotle_Mexican_Grill_logo.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
+        alt="Chipotle logo"
+      >
+      <div>
+        <p>
+          One of my favorite places to get food is from Chipotle.
+          I Love to get their rice bowls and I also love to get their chips and queso on the side.
+          Surprisingly, there's many different ways to get food from Chipotle, and I love to try all of them.
+        </p>
+        <p>
+          If you want to learn more about Chipotle, check out their
+          <a href="https://www.chipotle.com/" target="_blank" rel="noopener">Official Website</a>.
+        </p>
+      </div>
+    </section>
+
+
+            <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
+    </main>
+
+    <!---------------------------------- Begin the footer ------------->
+    <footer>
+        <span class="title title-small">Check these out!</span>
+        <div class="container py-4" id="footerTable">
+            <ul class="list-unstyled d-flex justify-content-center">
+                <li class="mx-3">
+                    <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
+                </li>
+                <li class="mx-3">
+                    <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
+                </li>
+            </ul>
+        </div>
+    </footer>
+    <!---------------------------------- End the footer ------------->
+</body>
+
+</html>
