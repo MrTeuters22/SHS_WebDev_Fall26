@@ -1,0 +1,38 @@
+.image-row {
+    display: flex;
+    gap: 10px;
+    }
+.image-row img {
+    width: 20%;
+    height: auto;
+    align-self: center;
+    }
+
+.image-row-end {
+    display: flex;
+    gap: 10px;
+    }
+.image-row-end img {
+    width: 30%;
+    height: auto;
+    align-self: center;
+    }
+
+body {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVtRsz8OlDf3LQAP8dXAllZP5zhbnmYvUXfU2tOc9fEQ&s);
+    }
+
+.website-text {
+    color:aquamarine;
+    }
+
+.website-text-center {
+    color:aquamarine;
+    text-align: center;
+    } 
+
+.home img{
+    width: 50%;
+    height: auto;
+    align-self: center;
+    }
