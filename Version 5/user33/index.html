@@ -6,13 +6,13 @@
 -->
 
 <head>
-    <title>Bootstrap Examples</title>
+    <title>Bootstrap</title>
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+    <meta name="description" content="Basketball Player Stats">
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -47,49 +47,174 @@
         .demo-content.bg-alt {
             background: #abb1b8;
         }
+
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+            --bs-table-color-type: var(--bs-table-striped-color);
+            --bs-table-bg-type: var(rgb(255, 207, 207));
+        }
+
+        
     </style>
 
     <body>
         <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-            <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+<!--Main Navigation-->
+<header class="mb-4 fixed-top">
+  <!-- Jumbotron -->
+  <div class="p-3 text-center bg-white border-bottom">
+    <div class="container-fluid">
+      <div class="row">
+        <!-- Right elements -->
+        <div
+          class="col-md-5 d-flex justify-content-center justify-content-md-start align-items-center d-none d-lg-flex">
+          <a class="text-reset me-3" href="#">
+            <i class="fas fa-th-large"></i>
+          </a>
+          <a class="text-reset me-3" href="#">
+            <i class="fas fa-home"></i>
+          </a>
+          <a class="text-reset me-3" href="#">
+            <i class="fas fa-columns me-1"></i>
+            <span class="d-none d-xl-inline-block">Boards</span>
+          </a>
 
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav me-auto">
-                        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                        <li class="nav-item">
-                            <a href="#" class="nav-link active">Home</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                              Link
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                        </li>
-                        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                    </ul>
-                    <form class="d-flex">
-                        <button class="btn btn-primary" type="button">Login</button>
-                    </form>
-                </div>
-            </div>
-        </nav>
+          <form class="d-flex input-group w-auto my-auto mb-3 mb-md-0">
+            <input autocomplete="off" type="search" class="form-control rounded" placeholder="Search" />
+            <span class="input-group-text border-0 d-none d-lg-flex"><i class="fas fa-search"></i></span>
+          </form>
+        </div>
+        <!-- Right elements -->
+
+        <!-- Center elements -->
+        <div class="col-md-2 d-none d-lg-block">
+          <a href="#!" class="ms-md-2">
+            <img src="https://mdbootstrap.com/img/logo/mdb-transaprent-noshadows.png" height="35" />
+          </a>
+        </div>
+        <!-- Center elements -->
+
+        <!-- Right elements -->
+        <div class="col-lg-5 d-flex justify-content-center justify-content-md-end align-items-center">
+          <a class="text-reset me-3" href="#">
+            <i class="fas fa-plus"></i>
+          </a>
+          <a class="text-reset me-3" href="#">
+            <i class="fas fa-info-circle"></i>
+          </a>
+
+          <!-- Notification -->
+          <div class="dropdown">
+            <a class="text-reset me-3 dropdown-toggle hidden-arrow" href="#" id="navbarDropdownMenuLink" role="button"
+              data-mdb-dropdown-init aria-expanded="false">
+              <i class="fas fa-bell"></i>
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+              <li><a class="dropdown-item" href="#">Some news</a></li>
+              <li><a class="dropdown-item" href="#">Another news</a></li>
+              <li>
+                <a class="dropdown-item" href="#">Something else here</a>
+              </li>
+            </ul>
+          </div>
+
+          <!-- User -->
+          <div class="dropdown">
+            <a class="text-reset dropdown-toggle d-flex align-items-center hidden-arrow" href="#"
+              id="navbarDropdownMenuLink" role="button" data-mdb-dropdown-init aria-expanded="false">
+              <img src="https://mdbootstrap.com/img/Photos/Avatars/img (31).jpg" class="rounded-circle" height="22"
+                alt="" loading="lazy" />
+            </a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="navbarDropdownMenuLink">
+              <li><a class="dropdown-item" href="#">My profile</a></li>
+              <li><a class="dropdown-item" href="#">Settings</a></li>
+              <li><a class="dropdown-item" href="#">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+        <!-- Right elements -->
+      </div>
+    </div>
+  </div>
+  <!-- Jumbotron -->
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white d-none d-lg-block">
+    <!-- Container wrapper -->
+    <div class="container-fluid justify-content-center justify-content-md-between">
+      <!-- Left elements -->
+      <div class="d-flex align-items-center">
+        <button class="btn btn-outline-primary me-1" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          <i class="fas fa-clipboard-list me-1"></i>Board
+        </button>
+
+        <button class="btn btn-link me-1" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          MDB board
+        </button>
+
+        <button class="btn btn-outline-primary me-1 px-2" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          <i class="fas fa-star"></i>
+        </button>
+
+        <button class="btn btn-outline-primary me-1" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          <i class="fas fa-users me-2"></i>Team
+        </button>
+
+        <a href="">
+          <img src="https://mdbootstrap.com/img/new/avatars/1.jpg" class="border rounded-circle" alt=""
+            style="height: 30px" />
+        </a>
+
+        <a href="">
+          <img src="https://mdbootstrap.com/img/new/avatars/2.jpg" class="border rounded-circle" alt=""
+            style="height: 30px" />
+        </a>
+
+        <a href="">
+          <img src="https://mdbootstrap.com/img/new/avatars/3.jpg" class="border rounded-circle" alt=""
+            style="height: 30px" />
+        </a>
+
+        <a href="">
+          <img src="https://mdbootstrap.com/img/new/avatars/4.jpg" class="border rounded-circle" alt=""
+            style="height: 30px" />
+        </a>
+
+        <a href="">
+          <img src="https://mdbootstrap.com/img/new/avatars/5.jpg" class="border rounded-circle" alt=""
+            style="height: 30px" />
+        </a>
+        <button type="button" class="btn btn-outline-primary btn-floating btn me-1" style="height: 30px; width: 30px">
+          +2
+        </button>
+
+        <button class="btn btn-outline-primary me-1" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          <i class="fas fa-user-plus me-2"></i>Invite
+        </button>
+      </div>
+      <!-- Left elements -->
+
+      <!-- Right elements -->
+      <div>
+        <button class="btn btn-outline-primary" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          <i class="fas fa-concierge-bell me-1"></i>Tips
+        </button>
+        <button class="btn btn-outline-primary" data-mdb-ripple-init data-mdb-ripple-color="dark" type="button">
+          <i class="fas fa-bars me-2"></i>Show menu
+        </button>
+      </div>
+      <!-- Right elements -->
+    </div>
+    <!-- Container wrapper -->
+  </nav>
+  <!-- Navbar -->
+</header>
+<!--Main Navigation-->
+
+  <div class="mask" style="background-color: rgba(0, 0, 0, 0.7)"></div>
+</main>
+<!--Main layout-->
         <!---------------------------------- End the nav-bar ------------------------------------->
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
@@ -154,14 +279,48 @@
 
             <!---------Table-Striped------------------------------------------->
             <div class="container mt-3" name="table-striped">
+            <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Row</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Clark</td>
+                    <td>Kent</td>
+                    <td>clarkkent@mail.com</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>John</td>
+                    <td>Carter</td>
+                    <td>johncarter@mail.com</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Peter</td>
+                    <td>Parker</td>
+                    <td>peterparker@mail.com</td>
+                </tr>
+            </tbody>
+        </table>
             </div>
 
             <!---------List-Group---------------------------------------------->
             <div class="container mt-3" name="list-group">
+                <a href="https://www.shakopeesabers.com/">Sabers Athletics and Activities Page</a>
+                <a href="images/saberhead.jpg"></a>
+                </a>
             </div>
 
             <!---------Form Button--------------------------------------------->
             <div class="container mt-3 vstack" name="form-button">
+                <a href="form.html" class="btn btn-success btn-lg" role="button" aria-pressed="true">Form Page</a>
             </div>
         </main>
 
