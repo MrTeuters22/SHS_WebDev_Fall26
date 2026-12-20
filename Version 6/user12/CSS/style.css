@@ -1,0 +1,313 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Source+Sans+3:wght@400;500;600;700&display=swap');
+
+:root {
+	color-scheme: light;
+	--ink: #172a25;
+	--muted: #596760;
+	--paper: #f2f4ef;
+	--surface: #ffffff;
+	--line: #d9e0d9;
+	--accent: #c94f35;
+	--accent-dark: #a83b27;
+	--highlight: #e7c94d;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	min-width: 320px;
+	background: var(--paper);
+}
+
+html body {
+	min-height: 100vh;
+	margin: 0;
+	color: var(--ink);
+	font-family: 'Source Sans 3', sans-serif;
+	font-size: 1.05rem;
+	line-height: 1.6;
+	background-color: var(--paper);
+	background-image: repeating-linear-gradient(135deg, rgba(23, 42, 37, 0.025) 0, rgba(23, 42, 37, 0.025) 1px, transparent 1px, transparent 8px);
+}
+
+h1,
+h2,
+h3,
+h5 {
+	color: var(--ink);
+	font-family: 'Roboto', sans-serif;
+	font-weight: 700;
+	line-height: 1.05;
+}
+
+html body > h1 {
+	width: min(1120px, calc(100% - 2rem));
+	margin: 0 auto;
+	padding: 2rem 0 1.5rem;
+	font-size: clamp(2.5rem, 7vw, 5rem);
+	letter-spacing: 0;
+	text-transform: uppercase;
+}
+
+body .navbar {
+	min-height: 4.25rem;
+	padding: 0.65rem 0;
+	background: var(--ink) !important;
+	box-shadow: 0 4px 18px rgba(23, 42, 37, 0.12);
+}
+
+body .navbar .container {
+	max-width: 1120px;
+}
+
+body .navbar .navbar-brand {
+	color: var(--highlight);
+	font-family: 'Roboto', sans-serif;
+	font-size: 1.7rem;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+
+body .navbar .nav-link {
+	padding: 0.55rem 0.85rem;
+	color: rgba(255, 255, 255, 0.82);
+	font-weight: 600;
+}
+
+body .navbar .nav-link:hover,
+body .navbar .nav-link:focus {
+	color: var(--highlight);
+}
+
+body .navbar .navbar-toggler {
+	border-color: rgba(255, 255, 255, 0.42);
+}
+
+body .navbar .navbar-toggler:focus {
+	box-shadow: 0 0 0 0.2rem rgba(231, 201, 77, 0.45);
+}
+
+body main.container,
+body .profile-container {
+	display: grid;
+	grid-template-columns: minmax(240px, 0.85fr) minmax(0, 1.15fr);
+	align-items: center;
+	gap: 1.25rem 3.5rem;
+	max-width: 1120px;
+	min-height: 62vh;
+	margin: 2rem auto 3rem;
+	padding: clamp(1.25rem, 5vw, 4rem);
+	border: 1px solid var(--line);
+	border-top: 6px solid var(--accent);
+	border-radius: 8px;
+	background: var(--surface);
+	box-shadow: 0 18px 50px rgba(23, 42, 37, 0.08);
+}
+
+body main.container > img,
+body .profile-container > img {
+	grid-column: 1;
+	grid-row: 1 / span 3;
+	width: 100%;
+	height: auto;
+	max-height: 540px;
+	object-fit: contain;
+	object-position: center;
+	border-radius: 6px;
+	background: var(--paper);
+}
+
+body main.container > h1,
+body .profile-container > h1 {
+	align-self: end;
+	margin: 0;
+	font-size: clamp(2.5rem, 5vw, 4.5rem);
+	letter-spacing: 0;
+}
+
+body .profile-container > p {
+	grid-column: 2;
+	align-self: start;
+	max-width: 46ch;
+	margin: 0;
+	color: var(--muted);
+	font-size: 1.15rem;
+}
+
+body .profile-container > .more-info-button {
+	grid-column: 2;
+	justify-self: start;
+	padding: 0.65rem 1rem;
+	border: 1px solid var(--accent);
+	border-radius: 4px;
+	color: var(--accent-dark);
+	background: var(--paper);
+	font-weight: 700;
+	text-decoration: underline;
+	transition: color 160ms ease, background-color 160ms ease;
+}
+
+body .profile-container > .more-info-button:hover,
+body .profile-container > .more-info-button:focus {
+	color: #fff;
+	background: var(--accent);
+}
+
+body main.container > h5 {
+	align-self: end;
+	margin: 0;
+	color: var(--muted);
+	font-size: 1.15rem;
+	text-transform: uppercase;
+}
+
+body main.container > ol {
+	display: grid;
+	gap: 0.75rem;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+body main.container > ol li a,
+body > ol li a {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	padding: 0.85rem 1rem;
+	border: 1px solid var(--line);
+	border-radius: 5px;
+	color: var(--ink);
+	background: var(--paper);
+	font-weight: 700;
+	text-decoration: none;
+	transition: color 160ms ease, background-color 160ms ease, transform 160ms ease;
+}
+
+body main.container > ol li a::after {
+	content: '\2192';
+	color: var(--accent);
+	font-size: 1.25rem;
+}
+
+body main.container > ol li a:hover,
+body main.container > ol li a:focus,
+body > ol li a:hover,
+body > ol li a:focus {
+	transform: translateX(3px);
+	color: #fff;
+	background: var(--accent);
+}
+
+body > ol {
+	display: grid;
+	gap: 0;
+	width: min(900px, calc(100% - 2rem));
+	margin: 1rem auto 2rem;
+	padding: 0;
+	border-top: 1px solid var(--line);
+	list-style-position: inside;
+}
+
+body > ol li {
+	padding: 1rem 0.5rem;
+	border-bottom: 1px solid var(--line);
+	color: var(--ink);
+}
+
+body > ol li::marker {
+	color: var(--accent);
+	font-family: 'Roboto', sans-serif;
+	font-size: 1.25rem;
+	font-weight: 700;
+}
+
+body > img {
+	display: block;
+	width: min(1000px, calc(100% - 2rem));
+	height: auto;
+	margin: 1.5rem auto 2rem;
+	border: 8px solid var(--surface);
+	border-radius: 8px;
+	object-fit: contain;
+	box-shadow: 0 18px 50px rgba(23, 42, 37, 0.16);
+}
+
+body > a[href='index.html'] {
+	display: block;
+	width: fit-content;
+	margin: 0 auto 3rem;
+	padding: 0.7rem 1.1rem;
+	border-radius: 4px;
+	color: #fff;
+	background: var(--accent);
+	font-weight: 700;
+	text-decoration: none;
+}
+
+body > a[href='index.html']:hover,
+body > a[href='index.html']:focus {
+	background: var(--accent-dark);
+}
+
+body footer {
+	margin-top: 3rem;
+	border-top: 1px solid var(--line);
+	color: var(--muted);
+	background: var(--surface) !important;
+}
+
+body footer a {
+	color: var(--accent-dark) !important;
+}
+
+body .copyright-strip {
+	background-color: rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 700px) {
+	body > h1 {
+		padding: 1.5rem 0 1rem;
+	}
+
+	body main.container,
+	body .profile-container {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 1rem;
+		margin: 1rem auto 2rem;
+		padding: 1.25rem;
+	}
+
+	body main.container > img,
+	body .profile-container > img {
+		grid-column: 1;
+		grid-row: auto;
+		width: min(100%, 360px);
+		max-height: 390px;
+		margin: 0 auto 0.5rem;
+	}
+
+	body main.container > h1,
+	body main.container > h5,
+	body main.container > ol,
+	body .profile-container > p,
+	body .profile-container > .more-info-button {
+		grid-column: 1;
+	}
+
+	body > img {
+		border-width: 5px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		scroll-behavior: auto !important;
+		transition-duration: 0.01ms !important;
+	}
+}
