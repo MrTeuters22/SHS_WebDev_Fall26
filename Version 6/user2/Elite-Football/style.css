@@ -1,0 +1,311 @@
+
+/*
+Website: Elite Football
+Name: Abdi Ahmed
+Date Completed: 12/17/2026
+Version: 2.0
+*/
+
+/* =========================
+   WEBSITE COLORS
+========================= */
+
+:root {
+    --main-background: #101010;
+    --card-background: #1c1c1c;
+    --main-text: #ffffff;
+    --secondary-text: #bdbdbd;
+    --accent-color: #35c46a;
+    --border-color: #303030;
+}
+
+/* =========================
+   GENERAL WEBSITE STYLING
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--main-background);
+    color: var(--main-text);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    font-weight: bold;
+    color: var(--main-text);
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 18px;
+}
+
+p {
+    color: var(--secondary-text);
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    background-color: #101010;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Website Logo */
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+    color: white !important;
+    letter-spacing: 1px;
+}
+
+.navbar-brand span {
+    color: var(--accent-color);
+}
+
+/* Navigation Links */
+
+.navbar-nav .nav-link {
+    color: var(--secondary-text) !important;
+    font-size: 15px;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+
+.navbar-nav .nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* Active Link */
+
+.navbar-nav .nav-link.active {
+    color: var(--accent-color) !important;
+    font-weight: bold;
+}
+
+/* Mobile Menu */
+
+.navbar-toggler {
+    border-color: var(--accent-color);
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* =========================
+   MAIN CONTENT
+========================= */
+
+main {
+    min-height: 70vh;
+}
+
+main section {
+    margin-bottom: 50px;
+}
+
+.lead {
+    color: var(--secondary-text);
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Section Headings */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--accent-color);
+}
+
+/* =========================
+   IMAGES
+========================= */
+
+img {
+    max-width: 100%;
+}
+
+.img-fluid {
+    border-radius: 8px;
+}
+
+main img {
+    transition: 0.3s;
+}
+
+main img:hover {
+    opacity: 0.92;
+}
+
+/* =========================
+   BOOTSTRAP CARDS
+========================= */
+
+.card {
+    background-color: var(--card-background);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-color) !important;
+}
+
+.card-title {
+    color: var(--accent-color);
+    font-weight: bold;
+}
+
+.card-text {
+    color: var(--secondary-text);
+}
+
+.card-body {
+    padding: 22px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn-success {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #101010;
+    font-weight: bold;
+}
+
+.btn-success:hover {
+    background-color: #269d50;
+    border-color: #269d50;
+    color: white;
+}
+
+/* =========================
+   BADGES
+========================= */
+
+.badge.bg-success {
+    background-color: var(--accent-color) !important;
+    color: #101010;
+}
+
+/* =========================
+   TABLES
+========================= */
+
+.table {
+    border-color: var(--border-color);
+}
+
+.table th {
+    color: var(--accent-color);
+}
+
+.table td {
+    color: var(--main-text);
+}
+
+/* =========================
+   CONTENT BOXES
+========================= */
+
+main .border-secondary {
+    border-color: var(--border-color) !important;
+}
+
+main .rounded {
+    border-radius: 10px !important;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #0b0b0b;
+    border-top: 1px solid var(--border-color);
+    padding: 30px 15px;
+}
+
+footer strong {
+    font-size: 20px;
+    letter-spacing: 1px;
+}
+
+footer strong span {
+    color: var(--accent-color);
+}
+
+footer p {
+    margin-bottom: 8px;
+}
+
+footer small {
+    color: #888888;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 991px) {
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .navbar {
+        padding: 15px 0;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .navbar-brand {
+        font-size: 21px;
+    }
+
+    .card-body {
+        padding: 18px;
+    }
+
+    main section {
+        margin-bottom: 35px;
+    }
+
+}
