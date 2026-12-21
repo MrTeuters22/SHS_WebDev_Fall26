@@ -1,6 +1,6 @@
 table {
 	font-family: "Marker Felt", "Comic Sans MS", fantasy;
-	color: #003366;
+	color: #001a66;
 	margin-left: auto;
 	margin-right: auto;
 	text-align: left;
@@ -11,11 +11,26 @@ table {
 tr {
 	border: 1px solid #ffffff;
 	text-align: center;
-	background-color:#9FB6CD; 
+	background-color:#9fb9cd; 
 }
 
 th {
 	text-align: center;
 	color: #ffffff;
-	background-color: #003366;
+	background-color: #2062b8;
+}
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReMzYqmWDk9BznEtPWJAaxM6agEjBFFPXXUsjLmsDqsQRlCf_XBJTIBw1y&s=10");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+ol {
+    list-style-type: upper-roman;
+    color: hsl(200, 100%, 50%);
+}
+
+ul {
+    list-style-type: square;
+    line-height: 1.8;
+	color: #00b3ff;
 }

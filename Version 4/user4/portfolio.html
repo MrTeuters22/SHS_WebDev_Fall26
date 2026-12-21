@@ -1,8 +1,9 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 4.0
         Name:
-        Date Completed:
+        Date Completed: 12/4/2026
     -->
 
 <head>
@@ -16,39 +17,68 @@
     <meta name="description" content="SHS WebDev Version 4.0 - Portfolio">
 
     <!-- CSS -->
-    <!-- Bootstrap -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <!-- Custom -->
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="stylesheet" href="CSS/gallery.css">
 
     <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
-
-
-    <!-- Custom styles for this template -->
     <style type="text/css">
         footer {
             font-size: 12px;
             text-align: center;
         }
-        
+
         #rainbow {
             width: 100%;
+        }
+
+        /* Child selector */
+        #knowledge > * {
+            border: 3px red solid;
+        }
+
+        /* Adjacent selector */
+        p + * {
+            background-color: #FFFF00;
+        }
+
+        /* List marker */
+        #knowledge > li::marker {
+            color: red;
+            content: "😜 ";
+        }
+
+        /* Rainbow hover */
+        #rainbow td:hover {
+            background-color: black;
+        }
+
+        /* Pseudo-class 1 */
+        #knowledge ul li:first-child {
+            color: blue;
+        }
+
+        /* Pseudo-class 2 */
+        #knowledge ul li:last-child {
+            color: green;
+        }
+
+        /* Pseudo-class 3 */
+        button:active {
+            background-color: red !important;
         }
     </style>
 </head>
 
 <body>
-    <!---------------------------------- Begin the nav-bar ------------->
+
+    <!-- Begin nav-bar -->
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
             <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
@@ -58,9 +88,8 @@
 
             <div class="collapse navbar-collapse" id="collapsibleNavbar">
                 <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link ">Home</a>
+                        <a href="index.html" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
                         <a href="display.html" class="nav-link">Display</a>
@@ -74,7 +103,6 @@
                     <li class="nav-item">
                         <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
                     </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
                 <form class="d-flex">
                     <button class="btn btn-primary" type="button">Login</button>
@@ -82,16 +110,16 @@
             </div>
         </div>
     </nav>
-    <!---------------------------------- End the nav-bar ------------------------------------->
+
+    <!-- End nav-bar -->
 
     <main class="container-fluid mt-3">
 
         <h1 class="text-left my-3 title" tabindex="0">Check out my work!</h1>
-        <!-- Edit this line for the title of your page -->
 
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <h3 id="topHeading">I'm a Web Developer</h3>
-        <div id="knowledge">
+
+        <ul id="knowledge">
             <li>CSS
                 <ul>
                     <li>Classes</li>
@@ -106,37 +134,33 @@
                     <li>Nav Bar</li>
                 </ul>
             </li>
-        </div>
+        </ul>
+
         <p>
             These are the things I know in the <strong>WEB DEVELOPMENT</strong> <u>world</u>.
         </p>
+
         <p>
             I will use my knowledge to create an amazing website for you and your needs.
         </p>
+
         <div>
             <table id="rainbow">
                 <tr>
-                    <td class="background-red">
-                    </td>
-                    <td class="background-orange">
-                    </td>
-                    <td class="background-yellow">
-                    </td>
-                    <td class="background-green">
-                    </td>
-                    <td class="background-blue">
-                    </td>
-                    <td class="background-indigo">
-                    </td>
-                    <td class="background-violet">
-                    </td>
+                    <td class="background-red"></td>
+                    <td class="background-orange"></td>
+                    <td class="background-yellow"></td>
+                    <td class="background-green"></td>
+                    <td class="background-blue"></td>
+                    <td class="background-indigo"></td>
+                    <td class="background-violet"></td>
                 </tr>
             </table>
         </div>
-        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
+
     </main>
 
-    <!---------------------------------- Begin the footer ------------->
+    <!-- Begin footer -->
     <footer>
         <span class="title d-block">Example of a Footer Title</span>
         <div class="container py-1" id="footerTable">
@@ -159,7 +183,7 @@
             </ul>
         </div>
     </footer>
-    <!---------------------------------- End the footer ------------->
+
 </body>
 
 </html>

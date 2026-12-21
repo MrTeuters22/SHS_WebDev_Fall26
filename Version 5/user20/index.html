@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Vinh Nguyen
+    Date Completed: 12/11/2026
 -->
 
 <head>
@@ -15,179 +15,367 @@
     <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
 
     <!-- CSS -->
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
-    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <!-- Custom -->
     <link rel="stylesheet" href="CSS/style.css">
 
-    <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <!-- Bootstrap 5.3.2 Bundle JS (includes Popper; jQuery is not needed) -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
 
     <!-- Custom styles for this template -->
-    <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-        
+    <style>
         .demo-content {
             padding: 15px;
-            font-size: 18px;
-            background: #dbdfe5;
+            font-size: 1rem;
+            font-weight: 500;
+            background: #e9ecef;
+            border: 1px solid #ced4da;
+            border-radius: 0.375rem;
             margin-bottom: 15px;
+            text-align: center;
+            transition: transform 0.15s ease, box-shadow 0.15s ease;
         }
-        
+
+        .demo-content:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+        }
+
         .demo-content.bg-alt {
-            background: #abb1b8;
+            background: #ced4da;
+        }
+
+        /* Part IV: Custom Striped Table Override */
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+            --bs-table-color-type: var(--bs-table-striped-color);
+            --bs-table-bg-type: rgba(255, 0, 0, 0.25);
+        }
+
+        /* Subtle hover effect for footer links and social icons */
+        footer a.footer-link:hover,
+        footer a.social-icon:hover {
+            color: #0d6efd !important;
+            transition: color 0.2s ease-in-out;
         }
     </style>
+</head>
 
-    <body>
-        <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-            <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
+<body class="d-flex flex-column min-vh-100">
+    <!-- Accessibility Skip Link (belongs at top of body) -->
+    <a class="visually-hidden-focusable p-2 bg-primary text-white" href="#main">Skip to main content</a>
 
-                <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                    <ul class="navbar-nav me-auto">
-                        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                        <li class="nav-item">
-                            <a href="#" class="nav-link active">Home</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                              Link
-                            </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
-                            </ul>
-                        </li>
-                        <li class="nav-item">
-                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                        </li>
-                        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                    </ul>
-                    <form class="d-flex">
-                        <button class="btn btn-primary" type="button">Login</button>
-                    </form>
-                </div>
-            </div>
-        </nav>
-        <!---------------------------------- End the nav-bar ------------------------------------->
-        <!---------Jumbotron---------------------------------------------->
-        <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
-            <h4> Bootstrap Examples</h4>
-            <p class="lead"> Let's look at the man different examples of how we can use bootstrap and what bootstrap can do!
-            </p>
-        </header>
+    <!---------------------------------- Begin the nav-bar ----------------------------------->
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container-fluid">
+            <a href="http://shakonet.isd720.com" class="navbar-brand fw-bold">
+                <i class="fa-solid fa-code me-1 text-primary"></i> WebDev
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar"
+                    aria-controls="collapsibleNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <main>
-            <!---------Three Column Layouts------------------------------------>
-            <div class="container mt-3">
-                <!--Row with two equal columns-->
-                <div class="row">
-                    <div class="col-md-6">
-                        <div class="demo-content">.col-md-6</div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="demo-content bg-alt">.col-md-6</div>
-                    </div>
-                </div>
-                <!--Row with two columns divided in 1:2 ratio-->
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="demo-content">.col-md-4</div>
-                    </div>
-                    <div class="col-md-8">
-                        <div class="demo-content bg-alt">.col-md-8</div>
-                    </div>
-                </div>
-                <!--Row with two columns divided in 1:3 ratio-->
-                <div class="row">
-                    <div class="col-md-3">
-                        <div class="demo-content">.col-md-3</div>
-                    </div>
-                    <div class="col-md-9">
-                        <div class="demo-content bg-alt">.col-md-9</div>
-                    </div>
-                </div>
-
-                <!---------Auto Layout Columns--------->
-                <div class="row">
-                    <div class="col demo-content">Column one</div>
-                    <div class="col demo-content bg-alt">Column two</div>
-                    <div class="col demo-content">Column three</div>
-                    <div class="col demo-content bg-alt">Column four</div>
-                    <div class="col demo-content">Column five</div>
-                    <div class="col demo-content bg-alt">Column six</div>
-                </div>
-
-                <!---------Flexible Layouts--------->
-                <div class="row">
-                    <div class="col-md-4 col-lg-3">
-                        <div class="demo-content">.col-md-4 .col-lg-3</div>
-                    </div>
-                    <div class="col-md-8 col-lg-6">
-                        <div class="demo-content bg-alt">.col-md-8 .col-lg-6</div>
-                    </div>
-                    <div class="col-md-12 col-lg-3">
-                        <div class="demo-content">.col-md-12 .col-lg-3</div>
-                    </div>
-                </div>
-            </div>
-
-            <!---------Table-Striped------------------------------------------->
-            <div class="container mt-3" name="table-striped">
-            </div>
-
-            <!---------List-Group---------------------------------------------->
-            <div class="container mt-3" name="list-group">
-            </div>
-
-            <!---------Form Button--------------------------------------------->
-            <div class="container mt-3 vstack" name="form-button">
-            </div>
-        </main>
-
-        <!---------------------------------- Begin the footer ------------------------------------->
-        <footer>
-            <span class="title">Example of a Footer Title</span>
-            <div class="container py-4" id="footerTable">
-                <ul class="list-unstyled d-flex justify-content-center">
-                    <li class="mx-3">
-                        <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav me-auto">
+                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+                    <li class="nav-item">
+                        <a href="#" class="nav-link active" aria-current="page">Home</a>
                     </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
+                    <li class="nav-item">
+                        <a href="aboutMe.html" class="nav-link">About Me</a>
                     </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Projects
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#grid-examples">Grid Layouts</a></li>
+                            <li><a class="dropdown-item" href="#table-striped">Striped Table</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="form.html">Form Page</a></li>
+                        </ul>
                     </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
+                    <li class="nav-item">
+                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link">Contact</a>
                     </li>
-                    <li class="mx-3">
-                        <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
-                    </li>
+                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </ul>
+                <div class="d-flex">
+                    <button class="btn btn-primary btn-sm px-3" type="button">Login</button>
+                </div>
             </div>
-        </footer>
-        <!---------------------------------- End the footer --------------------------------------->
-    </body>
+        </div>
+    </nav>
+    <!---------------------------------- End the nav-bar ------------------------------------->
+
+    <!---------Jumbotron---------------------------------------------->
+    <header class="py-5 bg-primary-subtle text-dark border-bottom">
+        <div class="container">
+            <h1 class="display-6 fw-bold">Bootstrap Examples</h1>
+            <p class="lead mb-0">
+                Let's look at the many different examples of how we can use Bootstrap and what Bootstrap can do!
+            </p>
+        </div>
+    </header>
+
+    <main id="main" class="flex-grow-1">
+        <!---------Three Column Layouts------------------------------------>
+        <section id="grid-examples" class="container mt-4">
+            <h2 class="h5 text-uppercase text-muted mb-3">
+                <i class="fa-solid fa-table-columns me-2 text-primary"></i>Responsive Grid Layouts
+            </h2>
+
+            <!--Row with two equal columns-->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="demo-content">.col-md-6</div>
+                </div>
+                <div class="col-md-6">
+                    <div class="demo-content bg-alt">.col-md-6</div>
+                </div>
+            </div>
+
+            <!--Row with two columns divided in 1:2 ratio-->
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="demo-content">.col-md-4</div>
+                </div>
+                <div class="col-md-8">
+                    <div class="demo-content bg-alt">.col-md-8</div>
+                </div>
+            </div>
+
+            <!--Row with two columns divided in 1:3 ratio-->
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="demo-content">.col-md-3</div>
+                </div>
+                <div class="col-md-9">
+                    <div class="demo-content bg-alt">.col-md-9</div>
+                </div>
+            </div>
+
+            <!---------Auto Layout Columns--------->
+            <div class="row">
+                <div class="col-6 col-md demo-content">Column one</div>
+                <div class="col-6 col-md demo-content bg-alt">Column two</div>
+                <div class="col-6 col-md demo-content">Column three</div>
+                <div class="col-6 col-md demo-content bg-alt">Column four</div>
+                <div class="col-6 col-md demo-content">Column five</div>
+                <div class="col-6 col-md demo-content bg-alt">Column six</div>
+            </div>
+
+            <!---------Flexible Layouts--------->
+            <div class="row">
+                <div class="col-md-4 col-lg-3">
+                    <div class="demo-content">.col-md-4 .col-lg-3</div>
+                </div>
+                <div class="col-md-8 col-lg-6">
+                    <div class="demo-content bg-alt">.col-md-8 .col-lg-6</div>
+                </div>
+                <div class="col-md-12 col-lg-3">
+                    <div class="demo-content">.col-md-12 .col-lg-3</div>
+                </div>
+            </div>
+        </section>
+
+        <!---------Table-Striped------------------------------------------->
+        <section id="table-striped" class="container mt-4">
+            <h2 class="h5 text-uppercase text-muted mb-3">
+                <i class="fa-solid fa-table me-2 text-primary"></i>Custom Striped Table
+            </h2>
+            <div class="table-responsive shadow-sm rounded">
+                <table class="table table-striped table-hover align-middle mb-0">
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">#</th>
+                            <th scope="col">First Name</th>
+                            <th scope="col">Last Name</th>
+                            <th scope="col">Email</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">0</th>
+                            <td>Vinh</td>
+                            <td>Nguyen</td>
+                            <td>301454@shakopeeschools.org</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">1</th>
+                            <td>Clark</td>
+                            <td>Kent</td>
+                            <td>clarkkent@mail.com</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">2</th>
+                            <td>John</td>
+                            <td>Carter</td>
+                            <td>johncarter@mail.com</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">3</th>
+                            <td>Peter</td>
+                            <td>Parker</td>
+                            <td>peterparker@mail.com</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!---------List-Group---------------------------------------------->
+        <section id="list-group" class="container mt-4">
+            <h2 class="h5 text-uppercase text-muted mb-3">
+                <i class="fa-solid fa-list me-2 text-primary"></i>List Groups &amp; Badges
+            </h2>
+            <div class="row g-4">
+                <!-- Example List Group from Step 19 -->
+                <div class="col-md-6">
+                    <div class="list-group shadow-sm">
+                        <a href="#" class="list-group-item list-group-item-action active" aria-current="true">
+                            <i class="fa fa-home me-2"></i> Home
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            <span><i class="fa fa-camera me-2"></i> Pictures</span>
+                            <span class="badge bg-secondary rounded-pill">145</span>
+                        </a>
+                        <a href="https://www.spotify.com/" target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            <span><i class="fa fa-music me-2"></i> Music</span>
+                            <span class="badge bg-secondary rounded-pill">50</span>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            <span><i class="fa fa-film me-2"></i> Videos</span>
+                            <span class="badge bg-secondary rounded-pill">8</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Custom List Group from Step 21 -->
+                <div class="col-md-6">
+                    <div class="list-group shadow-sm">
+                        <a href="https://github.com" target="_blank" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            <span><i class="fa-brands fa-github me-2"></i> GitHub Repositories</span>
+                            <span class="badge bg-primary rounded-pill">12</span>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            <span><i class="fa-solid fa-gamepad me-2"></i> Games</span>
+                            <span class="badge bg-primary rounded-pill">24</span>
+                        </a>
+                        <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                            <span><i class="fa-solid fa-code me-2"></i> Projects</span>
+                            <span class="badge bg-primary rounded-pill">5</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!---------Form Button--------------------------------------------->
+        <div class="container mt-4 mb-5 d-grid">
+            <a href="form.html" class="btn btn-success btn-lg shadow-sm" role="button">
+                <i class="fa-solid fa-arrow-right me-2"></i>Go to Form Page
+            </a>
+        </div>
+    </main>
+
+    <!---------------------------------- Begin the footer ------------------------------------->
+    <footer class="bg-dark text-light pt-5 pb-4 mt-auto">
+        <div class="container text-center text-md-start">
+            <div class="row text-center text-md-start">
+
+                <!-- Column 1: Brand & Mission -->
+                <div class="col-md-4 col-lg-4 col-xl-4 mx-auto mt-3">
+                    <h5 class="text-uppercase mb-3 fw-bold text-primary">
+                        <i class="fa-solid fa-code me-2"></i>SHS WebDev
+                    </h5>
+                    <p class="small text-secondary">
+                        Exploring responsive web design, grid layouts, and modern UI components using the Bootstrap 5.3.2 framework.
+                    </p>
+                </div>
+
+                <!-- Column 2: Quick Navigation -->
+                <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-3 fw-bold text-light">Navigation</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#" class="text-secondary text-decoration-none footer-link">Home</a></li>
+                        <li class="mb-2"><a href="#grid-examples" class="text-secondary text-decoration-none footer-link">Grid Examples</a></li>
+                        <li class="mb-2"><a href="form.html" class="text-secondary text-decoration-none footer-link">Form Page</a></li>
+                        <li class="mb-2"><a href="http://shakonet.isd720.com" target="_blank" class="text-secondary text-decoration-none footer-link">Shakonet</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Resources -->
+                <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-3 fw-bold text-light">Resources</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="https://getbootstrap.com/docs/5.3/" target="_blank" class="text-secondary text-decoration-none footer-link">Bootstrap Docs</a></li>
+                        <li class="mb-2"><a href="https://fontawesome.com/icons" target="_blank" class="text-secondary text-decoration-none footer-link">Font Awesome</a></li>
+                        <li class="mb-2"><a href="https://github.com" target="_blank" class="text-secondary text-decoration-none footer-link">GitHub</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Contact Info -->
+                <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                    <h6 class="text-uppercase mb-3 fw-bold text-light">Contact</h6>
+                    <p class="small text-secondary mb-2">
+                        <i class="fa-solid fa-location-dot me-2 text-primary"></i>Shakopee, MN 55379
+                    </p>
+                    <p class="small text-secondary mb-2">
+                        <i class="fa-solid fa-envelope me-2 text-primary"></i>sample@gmail.com
+                    </p>
+                    <p class="small text-secondary mb-2">
+                        <i class="fa-solid fa-phone me-2 text-primary"></i>(952) 555-0199
+                    </p>
+                </div>
+
+            </div>
+
+            <hr class="my-4 border-secondary">
+
+            <!-- Bottom Row: Copyright & Clickable Social Links -->
+            <div class="row align-items-center">
+                <div class="col-md-7 col-lg-8 text-center text-md-start">
+                    <p class="small text-secondary mb-0">
+                        &copy; 2026 Copyright:
+                        <a href="http://shakonet.isd720.com" class="text-light text-decoration-none fw-bold">SHS WebDev</a>
+                    </p>
+                </div>
+
+                <div class="col-md-5 col-lg-4 text-center text-md-end mt-3 mt-md-0">
+                    <ul class="list-unstyled list-inline mb-0">
+                        <li class="list-inline-item mx-2">
+                            <a href="https://facebook.com" target="_blank" class="text-light social-icon" aria-label="Facebook">
+                                <i class="fa-brands fa-facebook fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://x.com" target="_blank" class="text-light social-icon" aria-label="X Twitter">
+                                <i class="fa-brands fa-x-twitter fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://instagram.com" target="_blank" class="text-light social-icon" aria-label="Instagram">
+                                <i class="fa-brands fa-instagram fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://github.com" target="_blank" class="text-light social-icon" aria-label="GitHub">
+                                <i class="fa-brands fa-github fa-lg"></i>
+                            </a>
+                        </li>
+                        <li class="list-inline-item mx-2">
+                            <a href="https://tiktok.com" target="_blank" class="text-light social-icon" aria-label="TikTok">
+                                <i class="fa-brands fa-tiktok fa-lg"></i>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!---------------------------------- End the footer --------------------------------------->
+</body>
 
 </html>

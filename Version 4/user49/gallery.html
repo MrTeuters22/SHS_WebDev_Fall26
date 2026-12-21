@@ -35,6 +35,8 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+       @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
         footer {
             font-size: 12px;
             text-align: center;
@@ -43,6 +45,79 @@
         #rainbow {
             width: 100%;
         }
+       
+        #gallery {
+            font-family: "Playfair Display", serif;
+            line-height: 1.5em;
+            text-align: center;
+        }
+
+        .container {
+            display: inline-block;
+            margin: 3%;
+             perspective: 1000px;
+        }
+        .flipper {
+            position: relative;    
+            transition: 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .front, .back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 250px;
+            height: 320px;
+            box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+            backface-visibility: hidden;
+        }
+
+        .front{
+            z-index:2;
+        }
+
+        .back{
+            transform:rotateY(180deg);
+        }
+
+        img {
+        width: 100%;
+        }
+
+        .container, .front, .back {
+            width: 250px;
+            height: 320px;
+        }
+
+        .container:hover .flipper {
+        transform: rotateY(180deg);
+        }
+
+        a {
+        color: black;
+        }
+
+        .caption, .back h1 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.7em;
+        padding: 10px 10px 0 10px;
+        margin: 0;
+        text-align: center;
+        }
+
+        p.caption {
+        position: absolute;
+        bottom: 1vh;
+        }
+
+        .description {
+        font-size: 0.9em;
+        padding: 0 20px 20px 20px;
+        text-align: left;
+        }
+
+
     </style>
 </head>
 
@@ -135,8 +210,20 @@
                         <p class="description">A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.</p>
                     </div>
                 </div>
+            </div> <div class="container">
+                <div class="flipper">
+                    <div class="front">
+                        <img src="https://www.dataprise.com/wp-content/uploads/2023/11/SSDs-Spinning-Disks.png.webp" alt="Storage">
+                        <p class="caption">Computer Part</p>
+                    </div>
+                    <div class="back">
+                        <a href="https://en.wikipedia.org/wiki/Random-access_memory" target="_blank">
+                            <h2>Storage</h2>
+                        </a>
+                        <p class="description"> Long-term storage for your operating system, apps, and files. SSDs use flash memory and are much faster than spinning HDDs.</p>
+                    </div>
+                </div>
             </div>
-        </div>
 
         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
     </main>

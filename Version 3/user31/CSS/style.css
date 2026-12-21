@@ -19,3 +19,20 @@ th {
 	color: #ffffff;
 	background-color: #003366;
 }
+body {
+    background-image: url("../music.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+ol {
+    color: purple;
+    font-size: 20px;
+    list-style-type: upper-roman;
+}
+
+ul {
+    color: blue;
+    font-size: 18px;
+    list-style-type: square;
+}

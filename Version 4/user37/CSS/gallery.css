@@ -1,4 +1,4 @@
-@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
+@import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
 * {
   box-sizing: border-box;
 }
@@ -53,12 +53,21 @@ img {
 }
 
 a {
-  color: black;
+  color: #0000EE;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: red;
 }
 
 .caption, .back h1 {
-  font-family: "Orbitron", sans-serif;
-  font-size: 1.7em;
+  font-family: "Space Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
   padding: 10px 10px 0 10px;
   margin: 0;
   text-align: center;
@@ -74,3 +83,4 @@ p.caption {
   padding: 0 20px 20px 20px;
   text-align: left;
 }
+

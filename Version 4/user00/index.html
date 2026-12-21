@@ -24,6 +24,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
     <!-- Custom -->
     <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="CSS/rainbow.css">
 
     <!-- JavaScript -->
     <!-- These are needed to get the responsive menu to work -->
@@ -37,6 +38,13 @@
             font-size: 12px;
             text-align: center;
         }
+        button:hover {
+            color: darkgoldenrod;
+        }
+        td:hover {
+            background-color: blueviolet;
+        }
+
     </style>
 </head>
 
@@ -63,6 +71,9 @@
                     </li>
                     <li class="nav-item">
                         <a href="gallery.html" class="nav-link">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Reinforcement/index.html" class="nav-link" >Reinforcement</a>
                     </li>
                     <li class="nav-item">
                         <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
@@ -104,13 +115,16 @@
                     <button class="button button2 red">Hire me</button>
                 </td>
                 <td>
-                    <!-- New button 1 here-->
+                    <button class="button fire">FIRE ME!
+                    </button>
                 </td>
                 <td>
-                    <!-- New button 2 here-->
+                    <button class="button water">FIRE ME!
+                    </button>
                 </td>
                 <td>
-                    <!-- New button 3 here-->
+                    <button class="button air">FIRE ME!
+                    </button>
                 </td>
             </tr>
         </table>
@@ -131,7 +145,7 @@
 
             </div>
 
-            <p id="morecontent">
+            <p id="morecontent"  :hover::shadow>
                 Even more content
             </p>
 

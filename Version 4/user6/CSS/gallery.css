@@ -1,10 +1,10 @@
-@import url(https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap);
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
 * {
   box-sizing: border-box;
 }
 
 #gallery {
-  font-family: "Orbitron", sans-serif;
+  
   line-height: 1.5em;
   text-align: center;
 }
@@ -29,6 +29,15 @@
   height: 320px;
   box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
   backface-visibility: hidden;
+  font-family: "Bitcount Grid Double", system-ui;
+  font-optical-sizing: auto;
+  font-weight: weight(400);
+  font-style: normal;
+  font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
 }
 
 .front {
@@ -53,7 +62,7 @@ img {
 }
 
 a {
-  color: black;
+  color: rgb(35, 120, 149);
 }
 
 .caption, .back h1 {
@@ -74,3 +83,4 @@ p.caption {
   padding: 0 20px 20px 20px;
   text-align: left;
 }
+

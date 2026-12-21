@@ -19,3 +19,18 @@ th {
 	color: #ffffff;
 	background-color: #003366;
 }
+
+ol {
+    color: blue;
+    font-size: 20px;
+}
+
+ul {
+    color: green;
+    list-style-type: square;
+}
+
+body {
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+}

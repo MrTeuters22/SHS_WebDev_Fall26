@@ -6,13 +6,13 @@
 -->
 
 <head>
-    <title>Bootstrap Examples</title>
+    <title>Bootstrap Grid Examples | Web Development</title>
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+    <meta name="description" content="Learn about Bootstrap grid layouts, responsive web design, rows, and columns through practical examples.">
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -32,6 +32,37 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+.hidden {
+    display: none;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+
         footer {
             font-size: 12px;
             text-align: center;
@@ -47,14 +78,17 @@
         .demo-content.bg-alt {
             background: #abb1b8;
         }
-    </style>
+   </style>
+    </head>
 
     <body>
+        <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+<nav class="navbar navbar-expand-md navbar-dark bg-dark" aria-label="Main navigation">
+
             <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <a href="http://shakonet.isd720.com" class="navbar-brand" aria-label="Web Development Home">WebDev</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar" aria-controls="collapsibleNavbar" aria-label="Toggle navigation" aria-expanded="false">
                     <span class="navbar-toggler-icon"></span>
                 </button>
 
@@ -66,19 +100,19 @@
                         </li>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                              Link
+                              Examples
                             </a>
-                            <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <ul class="dropdown-menu dropdown-menu-dark shadow"> 
+                                <li><a class="dropdown-item" href="#">Bootstrap</a></li>
+                                <li><a class="dropdown-item" href="#">HTML</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
                                 </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                <li><a class="dropdown-item" href="#">CSS</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
-                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
+                            <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link">Contact</a>
                         </li>
                         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                     </ul>
@@ -89,15 +123,16 @@
             </div>
         </nav>
         <!---------------------------------- End the nav-bar ------------------------------------->
+        
         <!---------Jumbotron---------------------------------------------->
-        <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
-            <h4> Bootstrap Examples</h4>
+        <header class="p-5 bg-primary-subtle text-black" name="Jumbotron" tabindex="0">
+            <h1> Bootstrap Examples</h1>
             <p class="lead"> Let's look at the man different examples of how we can use bootstrap and what bootstrap can do!
             </p>
         </header>
-
-        <main>
-            <!---------Three Column Layouts------------------------------------>
+  <div id="main" class="hidden" tabindex="-1"></div>
+<main tabindex="0">          
+  <!---------Three Column Layouts------------------------------------>
             <div class="container mt-3">
                 <!--Row with two equal columns-->
                 <div class="row">
@@ -153,20 +188,70 @@
 
             <!---------Table-Striped------------------------------------------->
             <div class="container mt-3" name="table-striped">
+                <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Row</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Clark</td>
+                    <td>Kent</td>
+                    <td>clarkkent@mail.com</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>John</td>
+                    <td>Carter</td>
+                    <td>johncarter@mail.com</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Peter</td>
+                    <td>Parker</td>
+                    <td>peterparker@mail.com</td>
+                </tr>
+            </tbody>
+        </table>
             </div>
 
             <!---------List-Group---------------------------------------------->
             <div class="container mt-3" name="list-group">
+                <div class="list-group">
+    <a href="#" class="list-group-item list-group-item-action active">
+        <i class="fa fa-home"></i> Home
+    </a>
+    <a href="#" class="list-group-item list-group-item-action">
+        <i class="fa fa-camera"></i> Pictures <span class="badge bg-secondary badge-pill badge-primary pull-right active">145</span>
+    </a>
+    <a href="https://www.spotify.com/" target="_blank" class="list-group-item list-group-item-action">
+        <i class="fa fa-music"></i> Music <span class="badge bg-secondary badge-pill badge-primary pull-right active">50</span>
+    </a>
+    <a href="#" class="list-group-item list-group-item-action">
+        <i class="fa fa-film"></i> Videos <span class="badge bg-secondary badge-pill badge-primary pull-right">8</span>
+    </a>
+</div>
             </div>
 
             <!---------Form Button--------------------------------------------->
             <div class="container mt-3 vstack" name="form-button">
+                <div class="container mt-3 vstack" name="form-button">
+    <a href="form.html" class="btn btn-success btn-lg" role="button" aria-pressed="true">Form Page</a>
+</div>
             </div>
         </main>
 
         <!---------------------------------- Begin the footer ------------------------------------->
-        <footer>
-            <span class="title">Example of a Footer Title</span>
+        <footer tabindex="0">
+            <span class="text-center fs-4 fw-bold mb-3">Connect With Us</span>
+            <p class="text-center text-muted mt-3 mb-0">
+    © 2026 WebDev. All Rights Reserved.
+</p>
             <div class="container py-4" id="footerTable">
                 <ul class="list-unstyled d-flex justify-content-center">
                     <li class="mx-3">

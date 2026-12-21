@@ -1,170 +1,170 @@
 <!DOCTYPE html>
 <html lang="en">
-<!--Version 4.0
-        Name:
-        Date Completed:
-    -->
-
 <head>
-
-    <title>Gallery</title>
-
-    <!-- Meta -->
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev Version 4.0 - Gallery">
-
-    <!-- CSS -->
-    <!-- Bootstrap -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Animate -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
-    <!-- Custom -->
-    <link rel="stylesheet" href="CSS/style.css">
-    <link rel="stylesheet" href="CSS/gallery.css">
-
-    <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
-
-
-    <!-- Custom styles for this template -->
-    <style type="text/css">
-        footer {
-            font-size: 12px;
-            text-align: center;
-        }
-        
-        #rainbow {
-            width: 100%;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Flip Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
 </head>
-
 <body>
-    <!---------------------------------- Begin the nav-bar ------------->
-    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
-        <div class="container-fluid">
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
-                <span class="navbar-toggler-icon"></span>
-            </button>
 
-            <div class="collapse navbar-collapse" id="collapsibleNavbar">
-                <ul class="navbar-nav me-auto">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-                    <li class="nav-item">
-                        <a href="#" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="display.html" class="nav-link">Display</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="portfolio.html" class="nav-link">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="gallery.html" class="nav-link active">Gallery</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
-                    </li>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your NavBar ↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-                </ul>
-                <form class="d-flex">
-                    <button class="btn btn-primary" type="button">Login</button>
-                </form>
-            </div>
+  <div id="gallery">
+
+    <!-- Container 1 -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/cb/The_Blue_Marble_%28remastered%29.jpg" alt="Earth">
+          <p class="caption">Planet 1</p>
         </div>
-    </nav>
-    <!---------------------------------- End the nav-bar ------------------------------------->
-
-    <main class="container-fluid mt-3">
-
-        <h1 class="text-left my-3 title" tabindex="0">Check out my favorite images</h1>
-        <!-- Edit this line for the title of your page -->
-
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-
-        <div id="gallery">
-            <p>Hover over the images to get the answer</p>
-            <div class="container">
-                <div class="flipper">
-                    <div class="front">
-                        <img src="https://www.axiomtek.com/Download/Ptype3/en-US/ATX_Motherboard.jpg" alt="ATX_Motherboard">
-                        <p class="caption">Computer Part</p>
-                    </div>
-                    <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Motherboard" target="_blank">
-                            <h2 class="mh-100">Motherboard</h2>
-                        </a>
-                        <p class="description">A motherboard (also called mainboard, main circuit board, or mobo) is the main printed circuit board (PCB) in general-purpose computers and other expandable systems.</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container">
-                <div class="flipper">
-                    <div class="front">
-                        <img src="https://sc04.alicdn.com/kf/H2d9c1b6b8d5748efb5cc2fca2c0ae8e2U.jpg" alt="RAM Stick">
-                        <p class="caption">Computer Part</p>
-                    </div>
-                    <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Random-access_memory" target="_blank">
-                            <h2>RAM</h2>
-                        </a>
-                        <p class="description">Random-access memory is a form of computer memory that can be read and changed in any order, typically used to store working data and machine code</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container">
-                <div class="flipper">
-                    <div class="front">
-                        <img src="https://www.notebookcheck.net/fileadmin/Notebooks/NVIDIA/Turing/nvidia_TU117_chip.jpg" alt="NVIDIA GPU">
-                        <p class="caption">Computer Part</p>
-                    </div>
-                    <div class="back">
-                        <a href="https://en.wikipedia.org/wiki/Graphics_processing_unit" target="_blank">
-                            <h2 class="">GPU</h2>
-                        </a>
-                        <p class="description">A graphics processing unit (GPU) is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device.</p>
-                    </div>
-                </div>
-            </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Earth" target="_blank">
+            <h1>Earth</h1>
+          </a>
+          <p class="description">Earth is the third planet from the Sun and the only astronomical object known to harbor life, with over 70% of its surface covered by water.</p>
         </div>
+      </div>
+    </div>
 
-        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
-    </main>
-
-    <!---------------------------------- Begin the footer ------------->
-    <footer>
-        <span class="title d-block">Example of a Footer Title</span>
-        <div class="container py-1" id="footerTable">
-            <ul class="list-unstyled d-flex justify-content-center">
-                <li class="mx-3">
-                    <i class="fa-brands fa-facebook fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-x-twitter fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-instagram fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-github fa-3x" aria-hidden="true"></i>
-                </li>
-                <li class="mx-3">
-                    <i class="fa-brands fa-tiktok fa-3x" aria-hidden="true"></i>
-                </li>
-            </ul>
+    <!-- Container 2 -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Mars_-_August_30_2021_-_Flickr_-_Kevin_M._Gill.png" alt="Mars">
+          <p class="caption">Planet 2</p>
         </div>
-    </footer>
-    <!---------------------------------- End the footer ------------->
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Mars" target="_blank">
+            <h1>Mars</h1>
+          </a>
+          <p class="description">Mars is the fourth planet from the Sun, often called the "Red Planet" due to iron oxide on its surface. It is home to Olympus Mons, the largest volcano in the solar system.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container 3 -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Saturn_during_Equinox.jpg" alt="Saturn">
+          <p class="caption">Planet 3</p>
+        </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Saturn" target="_blank">
+            <h1>Saturn</h1>
+          </a>
+          <p class="description">Saturn is the sixth planet from the Sun and the second-largest in the Solar System, famous for its prominent ring system composed mostly of ice particles.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Container 4 (Newly Added!) -->
+    <div class="container">
+      <div class="flipper">
+        <div class="front">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Jupiter_OPAL_2024.png" alt="Jupiter">
+          <p class="caption">Planet 4</p>
+        </div>
+        <div class="back">
+          <a href="https://en.wikipedia.org/wiki/Jupiter" target="_blank">
+            <h1>Jupiter</h1>
+          </a>
+          <p class="description">Jupiter is the fifth planet from the Sun and the largest in our Solar System. It is a gas giant well known for its Great Red Spot, a giant storm.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
 </body>
-
 </html>
+2. gallery.css
+Create/open gallery.css and paste this complete stylesheet in:
+
+CSS
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500&display=swap');
+
+#gallery {
+  font-family: "Orbitron", sans-serif;
+  line-height: 1.5em;
+  text-align: center;
+}
+
+.container {
+  display: inline-block;
+  margin: 3%;
+  perspective: 1000px;
+}
+
+.flipper {
+  position: relative;
+  /* Changed timing from 0.6s to 0.8s for a smoother flip */
+  transition: 0.8s;
+  transform-style: preserve-3d;
+}
+
+.front, .back {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 320px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  backface-visibility: hidden;
+  background-color: white;
+}
+
+.front {
+  z-index: 2;
+}
+
+.back {
+  transform: rotateY(180deg);
+}
+
+img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.container, .front, .back {
+  width: 250px;
+  height: 320px;
+}
+
+/* Hover effect: rotates 180 degrees on the Y-axis */
+.container:hover .flipper {
+  transform: rotateY(180deg);
+}
+
+a {
+  color: black;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #0066cc;
+}
+
+.caption, .back h1 {
+  font-family: "Orbitron", sans-serif;
+  font-size: 1.5em;
+  padding: 10px 10px 0 10px;
+  margin: 0;
+  text-align: center;
+}
+
+p.caption {
+  position: absolute;
+  bottom: 1vh;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.description {
+  font-family: Arial, sans-serif;
+  font-size: 0.9em;
+  padding: 10px 20px 20px 20px;
+  text-align: left;
+}

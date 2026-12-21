@@ -19,3 +19,21 @@ th {
 	color: #ffffff;
 	background-color: #003366;
 }
+
+body {
+    background-image: url("../images/Spiderman.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    margin: 0;
+    color: white; /* Change this to any color name or hex code */
+}
+
+ ol {
+	list-style-type: upper-alpha;
+ }
+ ul {
+	list-style-type: circle;
+ }
+

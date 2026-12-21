@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 2.0
-        Name:
-        Date Completed:
+        Name: Elias James 
+        Date Completed: 11/16/26
     -->
 
 <head>
@@ -19,7 +19,61 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
+        #banner{
+    border: 5px outset red;
+    background-color: lightblue;
+    text-align: center;
+}   
+div#face {
+    width: 40vw;
+    height: 40vw;
+    max-width: 400px;
+    max-height: 400px;
+    margin: 0 auto;
+    position: relative;
+    background: rgb(251, 255, 5);
+    margin-top: 2rem;
+}
 
+div#face, div#face * {
+    border-radius: 50%;
+}
+
+.eye {
+    width: 25%;
+    height: 25%;
+    background: #fff;
+    position: absolute;
+    top: 40%;
+}
+
+.left.eye {
+    left: 75%;
+}
+
+.right.eye {
+    right:4;
+}
+
+.pupil {
+    background: #2bff00;
+    width: 37%;
+    height: 25%;
+    position: relative;
+    left: 25%;
+    transform-origin: bottom;
+}
+
+#mouth {
+    position: relative;
+    width: 60%;
+    left: 20%;
+    height: 40%;
+    border: 1vw solid transparent;
+    border-radius: 50%;
+    top: 50%;
+    border-bottom-color: #cf156c;
+}
     </style>
 </head>
 
@@ -30,26 +84,49 @@
         <h1>About Me</h1>
         <div id="tags">
             <p>
-                This is my first webpage! I was able to code all the HTML and CSS in order to make it.
+                This is my 1st webpage! I was able to code all the HTML and CSS in order to make it.
                 Watch out world of web design here I come!
             </p>
 
             <h2>Heading Examples</h2>
 
-            <!-- Put your Headings ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
-
+            <!-- Put your Headings ↓↓↓↓↓↓Below↓↓↓↓↓↓ here--> 
+            <h1>I am heading 1</h1>
+            <h2>I am heading 2</h2>
+            <h3>I am heading 3</h3>
+            <h4>I am heading 4</h4>
+            <h5>I am heading 5</h5>
+            <h6>I am heading 6</h6>
             <!-- Put your Headings ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
 
             <h2>Examples of "Other" HTML elements</h2>
 
             <!-- Put your 8 examples of other elements ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->
+            <del> I am a text with a line through me </del> 
+            <ins> I am a text with an underline(Im important now) </ins> 
+            <sub>SUPSCRIPT</sub> 
+            <sup>Hello I am Elias </sup> 
+            <small>Im not that creative and I have no idea what to put here...</small> 
+            <progress value="74" max="100" > </progress > 
+            <hr> 
+         <abbr title="World Trade Organization" > WTO </abbr> 
 
             <!-- Put your 8 examples of other elements ↑↑↑↑↑↑Above↑↑↑↑↑↑ here-->
         </div>
-        <div id="banner">
+        <div id="banner"> 
+            <h1>Hello this is my banner</h1>
         </div>
-        <div id="face">
-
+        <div id="face"> 
+            <div class="left eye">
+         <div class="pupil">
+         </div>
+    </div>
+    <div class="right eye">
+         <div class="pupil">
+         </div>
+    </div>
+    <div id="mouth">
+    </div>
         </div>
     </main>
 
@@ -57,10 +134,19 @@
     <footer>
 
         <p>
-            <center> Webpage made by <a href="#" target="_blank">[your name]</a></center>
+            <center> Webpage made by <a href="#" target="_blank"> Elias James</a></center>
         </p>
+<h1>Why I chose web development</h1>
+<section>
+    <h2>Exploring Careers</h2>
+<section>
+    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Adipiscing elit quisque faucibus ex sapien vitae pellentesque. Vitae pellentesque sem placerat in id cursus mi. Cursus mi pretium tellus duis convallis tempus leo. Tempus leo eu aenean sed diam urna tempor. Urna tempor pulvinar vivamus fringilla lacus nec metus.</h2>
 
-    </footer>
+<section>
+    <h2>Needed An elective to choose</h2>
+    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Adipiscing elit quisque faucibus ex sapien vitae pellentesque. Vitae pellentesque sem placerat in id cursus mi. Cursus mi pretium tellus duis convallis tempus leo. Tempus leo eu aenean sed diam urna tempor. Urna tempor pulvinar vivamus fringilla lacus nec metus.</p>
+</section>
+
 </body>
 
 </html>

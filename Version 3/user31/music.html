@@ -6,8 +6,12 @@
     -->
 
 <head>
-
+    <link rel="stylesheet" href="CSS/style.css">
     <title>Music for Web Dev User ## </title>
+    <link rel="icon" type="image/x-icon" href="CSS/images/favicon.ico">
+    <link rel="icon" type="image/png" href="music.png">
+
+</head>    
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -37,6 +41,9 @@
             font-size: 12px;
             text-align: center;
         }
+        td {
+    color: #FF0000;
+}
     </style>
 </head>
 
@@ -59,10 +66,10 @@
                         <a href="aboutMe.html" class="nav-link">About Me</a>
                     </li>
                     <li class="nav-item">
-                        <a href="music.html" class="nav-link">Music</a>
+                        <a href="music.html" class="nav-link active ">Music</a>
                     </li>
                     <li class="nav-item">
-                        <a href="list.html" class="nav-link">Lists</a>
+                        <a href="list.html" class="nav-link active">Lists</a>
                     </li>
                     <li class="nav-item">
                         <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
@@ -91,37 +98,48 @@
                     <th>Artist</th>
                     <th>Song</th>
                     <th>Album Art</th>
-                </tr>
-            </thead>
-            <tr>
-                <td>1</td>
-                <td>Rush</td>
-                <td>Fly By Night</td>
-                <td></td>
+
+                    <style>
+                        #songs img {
+                             width: 100px; 
+                             height: 100px;
+                             object-fit: cover;
+                        }
+                    </style>    
+             </thead> 
+             <body>
+                <main class="container-fluid mt-3"
+                    <table id="songs">
+                      </thead>
+                            <tr>
+                <td style="color:#00FF00; background-color:sienna;">1</td>
+                <td>Aventura y Judy Santos</td>
+                <td>Obsesión</td>
+                <td><img src="images/obs.png" alt=""/></td>
             </tr>
-            <tr>
+            <<tr style="background-color: pink;">>
                 <td>2</td>
-                <td>BNL</td>
-                <td>One Week</td>
-                <td></td>
+                <td>Lil Peep and rainy bear</td>
+                <td>nuts</td>
+                <td><img src="images/nuts.png" alt=""/></td>
             </tr>
             <tr>
                 <td>3</td>
-                <td>Dave Matthews Band</td>
-                <td>Grey Street</td>
-                <td></td>
+                <td>Stunna Girl</td>
+                <td>Back in the Day</td>
+                <td><img src="images/bitd.png" alt=""/></td>
             </tr>
             <tr>
                 <td>4</td>
-                <td>Modest Mouse</td>
-                <td>One Chance</td>
-                <td></td>
+                <td>Princess Alba</td>
+                <td>Convéncete</td>
+                <td><img src="images/conv.png" alt=""/></td>
             </tr>
             <tr>
                 <td>5</td>
-                <td>New Radicals</td>
-                <td>Someday We'll Know</td>
-                <td></td>
+                <td>El Bogueto y Yeri Mua y Uzielito Mix</td>
+                <td>Nena Moxita</td>
+                <td><img src="images/nena.png" alt=""/></td>
             </tr>
         </table>
     </main>

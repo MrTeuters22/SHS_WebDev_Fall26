@@ -1,37 +1,115 @@
+
+@import url(rainbow.css);
+
 .button {
-	background-color: #4CAF50;
-	border: none;
-	color: white;
-	padding: 20px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	font-size: 16px;
-	margin: 4px 2px;
-	cursor: pointer;
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
 }
 
 .button1 {
-	border-radius: 8px;
+    border-radius: 8px;
 }
 
 .button2 {
-	border-radius: 30%;
+    border-radius: 30%;
 }
 
 .red {
-	background-color: #ff0000;
+    background-color: #ff0000;
 }
 
-td{
-	padding:20px;
+td {
+    padding: 20px;
 }
 
-table{
-	margin-left: auto;
-	margin-right: auto;
+table {
+    margin-left: auto;
+    margin-right: auto;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+}
+
+.button.blue {
+    background-color: blue;
+}
+
+.button.dark {
+    background-color: black;
+}
+
+.button.purple {
+    background-color: purple;
+}
+
+.button.rounded {
+    border-radius: 25px;
+}
+
+.button.shadow {
+    box-shadow: 4px 4px 8px gray;
+}
+
+.button.outlined {
+    border: 3px solid black;
+}
+
+.title {
+    color: red;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+    font-size: 2rem;
+}
+
+.title-small {
+    font-size: .5rem;
+}
+
+#morecontent {
+    background-color: yellow;
+}
+
+#hireButtons {
+    background-color: lightgray;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+#footerTable {
+    background-color: lightblue;
+    border: 2px solid black;
+}
+
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+.dropdown-menu {
+    background-color: #212529;
+    border: 1px solid #444;
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: #495057;
+    color: white;
+}
+
+.navbar-brand {
+    font-weight: bold;
 }

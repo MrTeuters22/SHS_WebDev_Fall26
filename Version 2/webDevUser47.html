@@ -19,11 +19,58 @@
     <link rel="stylesheet" href="style.css">
 
     <style>
+        .hidden {
+    display: none;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+        #banner{ 
+    border: 5px outset rgb(150, 91, 27);
+    background-color: rgb(245, 207, 165);
+    text-align: center;
+    }
+    div#face {
+    width: 40vw;
+    height: 40vw;
+    max-width: 400px;
+    max-height: 400px;
+    margin: 0 auto;
+    position: relative;
+    background: rgb(0, 255, 0);
+    margin-top: 2rem;
+}
 
     </style>
 </head>
 
 <body>
+    <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
+    <div id="main" class="hidden" tabindex="-1"></div>
     <main class="wideMargin">
 
         <!-- Your 1st Heading-->
@@ -33,7 +80,22 @@
                 This is my first webpage! I was able to code all the HTML and CSS in order to make it.
                 Watch out world of web design here I come!
             </p>
+            <tabindex="0">
+            <h1>Bread Maker</h1>
+    <address>
+        <blockquote>
+            <h2>Why Bread?</h2>
+            <p>Bread good bread fine and yummers.</p>
+        </blockquote>
+    </address>
 
+    <address>
+        <blockquote>
+            <h2>How Bread?</h2>
+            <p>Make bread = money, good money, money = bread, bread good! Just like Lorem ipsum dolor sit amet.</p>
+        </blockquote>
+    </address>
+            <tabindex="0"></tabindex>
             <h2>Heading Examples</h2>
 
             <!-- Put your Headings ↓↓↓↓↓↓Below↓↓↓↓↓↓ here-->

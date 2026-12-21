@@ -1,3 +1,5 @@
+@import url(rainbow.css);
+
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -11,15 +13,15 @@
 	cursor: pointer;
 }
 
-.button1 {
+.button-Large {
 	border-radius: 8px;
 }
 
-.button2 {
+.button-small {
 	border-radius: 30%;
 }
 
-.red {
+.color-red {
 	background-color: #ff0000;
 }
 
@@ -34,4 +36,43 @@ table{
 
 h1, h2, h3, h4, h5, h6{
 	text-align:center;
+}
+
+.color-bread {
+	background-color: bisque;
+}
+
+.color-pen {
+	background-color: blue;
+}
+
+.color-apple {
+	background-color: crimson;
+}
+
+.title{
+  color: red;
+  font-family: 'Trebuchet MS', sans-serif; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: .5rem;
+}
+
+#morecontent {
+  background-color: yellow;
+}
+
+#footerTable {
+	background-color: aquamarine;
+	border: 10px dotted mediumseagreen
+}
+
+#hireButtons {
+	background-color: aliceblue;
+	border: 5px groove mintcream;
 }

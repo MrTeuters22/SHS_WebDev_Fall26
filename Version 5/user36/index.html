@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Alexander Krueger
+    Date Completed: 11/17/26
 -->
 
 <head>
-    <title>Bootstrap Examples</title>
+
+    <h1>Welcome to My Website</h1>
+
+
 
     <!-- Homepage meta data -->
     <meta charset="utf-8">
@@ -14,8 +17,171 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
 
+    <!-- SEO Meta Tags -->
+    <meta name="keywords" content="HTML, CSS, Bootstrap, Web Development, SHS">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph SEO Tags -->
+    <meta property="og:title" content="SHS WebDev Version 5.0">
+    <meta property="og:description" content="SHS WebDev Version 5.0 - Index Bootstrap Examples">
+    <meta property="og:type" content="website">
+<title>Website title</title>
+
     <!-- CSS -->
     <!-- Bootstrap -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Assignment</title>
+
+    <!-- Bootstrap 5 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #e9f0f7;
+            padding: 25px;
+        }
+
+        .container {
+            background-color: white;
+            padding: 25px;
+            border-radius: 12px;
+        }
+
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+            --bs-table-bg-type: rgba(0, 120, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">WebDev</a>
+
+        <ul class="navbar-nav me-auto">
+            <li class="nav-item">
+                <a class="nav-link active" href="index.html">Home</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="list.html">My Lists</a>
+            </li>
+
+            <li class="nav-item">
+                <a class="nav-link" href="form.html">Contact</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+
+<div class="container">
+
+    <h1 class="text-center text-primary mb-4">Welcome to My Bootstrap Website</h1>
+
+    <h2>About Bootstrap</h2>
+    <p>Bootstrap makes it easier to create responsive websites using prebuilt classes and components.</p>
+
+    <!-- Bootstrap Grid -->
+    <h2>Bootstrap Grid System</h2>
+
+    <div class="row text-center mb-3">
+        <div class="col-md-6 bg-primary text-white p-3">Column 1</div>
+        <div class="col-md-6 bg-secondary text-white p-3">Column 2</div>
+    </div>
+
+    <div class="row text-center mb-4">
+        <div class="col-md-4 bg-success text-white p-3">Column 1</div>
+        <div class="col-md-8 bg-warning p-3">Column 2</div>
+    </div>
+
+    <!-- Bootstrap Table -->
+    <h2>My Favorite Activities</h2>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Activity</th>
+                <th>Category</th>
+                <th>Rating</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Basketball</td>
+                <td>Sports</td>
+                <td>10/10</td>
+            </tr>
+            <tr>
+                <td>Video Games</td>
+                <td>Entertainment</td>
+                <td>9/10</td>
+            </tr>
+            <tr>
+                <td>Music</td>
+                <td>Entertainment</td>
+                <td>10/10</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- Bootstrap List Group -->
+    <h2>My Favorite Websites</h2>
+
+    <div class="list-group mb-4">
+        <a href="https://www.youtube.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-youtube text-danger"></i> YouTube
+        </a>
+
+        <a href="https://www.google.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-google text-primary"></i> Google
+        </a>
+
+        <a href="https://www.spotify.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-spotify text-success"></i> Spotify
+        </a>
+
+        <a href="https://www.github.com" target="_blank" class="list-group-item list-group-item-action">
+            <i class="fa-brands fa-github"></i> GitHub
+        </a>
+    </div>
+
+    <!-- Second List Group -->
+    <h2>My Hobbies</h2>
+
+    <div class="list-group mb-4">
+        <div class="list-group-item">
+            <i class="fa-solid fa-basketball text-warning"></i> Basketball
+        </div>
+        <div class="list-group-item">
+            <i class="fa-solid fa-gamepad text-primary"></i> Gaming
+        </div>
+        <div class="list-group-item">
+            <i class="fa-solid fa-music text-success"></i> Music
+        </div>
+    </div>
+
+    <!-- Bootstrap Button -->
+    <h2>Buttons and Forms</h2>
+
+    <a href="form.html" class="btn btn-success btn-lg mb-4">
+        Go to Form Page
+    </a>
+
+</div>
+
+</body>
+</html>
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -46,14 +212,81 @@
         
         .demo-content.bg-alt {
             background: #abb1b8;
+             .hidden {
+        display: none;
+    }
+
+    a.skip-main {
+        left: -999px;
+        position: absolute;
+        top: auto;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        z-index: -999;
+    }
+
+    a.skip-main:focus,a.skip-main:active {
+        color: #fff;
+        background-color: #000;
+        left: auto;
+        top: auto;
+        width: 30%;
+        height: auto;
+        overflow: auto;
+        margin: 10px 35%;
+        padding: 5px;
+        border-radius: 15px;
+        border: 4px solid red;
+        text-align: center;
+        font-size: 1.2em;
+        z-index: 999;
+    }
         }
     </style>
 
+    
     <body>
-        <!---------------------------------- Begin the nav-bar ----------------------------------->
-        <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+
+        <a class="navbar-brand" href="index.html">My Website</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="list.html">My Lists</a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <a class="skip-main" tabindex="0" href="#main">
+        Skip to main content
+    </a>
+
+    <header>
+        <h1 class="text-center">Bootstrap </h1>
+    </header>
+
+
+    
             <div class="container-fluid">
-                <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
                     <span class="navbar-toggler-icon"></span>
                 </button>
@@ -91,12 +324,15 @@
         <!---------------------------------- End the nav-bar ------------------------------------->
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
-            <h4> Bootstrap Examples</h4>
+            <h4> Bootstrap</h4>
             <p class="lead"> Let's look at the man different examples of how we can use bootstrap and what bootstrap can do!
             </p>
         </header>
 
         <main>
+    <div id="main" class="hidden" tabindex="-1"></div>
+
+    
             <!---------Three Column Layouts------------------------------------>
             <div class="container mt-3">
                 <!--Row with two equal columns-->
@@ -166,7 +402,7 @@
 
         <!---------------------------------- Begin the footer ------------------------------------->
         <footer>
-            <span class="title">Example of a Footer Title</span>
+            <span class="title">Footers!</span>
             <div class="container py-4" id="footerTable">
                 <ul class="list-unstyled d-flex justify-content-center">
                     <li class="mx-3">
@@ -187,7 +423,45 @@
                 </ul>
             </div>
         </footer>
+
+<footer class="bg-dark text-white pt-4 pb-3 mt-5">
+    <div class="container" style="background-color: transparent;">
+        <div class="row">
+
+            <div class="col-md-4">
+                <h5>About Me</h5>
+                <p>Welcome to my website! Thanks for visiting.</p>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                 <ul class="list-unstyled">
+    <li><a href="index.html" class="text-white">Home</a></li>
+    <li><a href="list.html" class="text-white">My Lists</a></li>
+</ul>
+                </ul>
+            </div>
+
+            <div class="col-md-4">
+                <h5>Contact</h5>
+                <p>Thanks for checking out my website!</p>
+                <p>239152@shakopeeschools.org</p>
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="text-center mb-0">
+            &copy; 2026 My Website. All Rights Reserved.
+        </p>
+    </div>
+</footer>
+
+       
         <!---------------------------------- End the footer --------------------------------------->
+         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     </body>
 
 </html>

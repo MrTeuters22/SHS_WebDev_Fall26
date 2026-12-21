@@ -1,37 +1,145 @@
+
+@import url("rainbow.css");
+
+/* Basic button */
 .button {
-	background-color: #4CAF50;
-	border: none;
-	color: white;
-	padding: 20px;
-	text-align: center;
-	text-decoration: none;
-	display: inline-block;
-	font-size: 16px;
-	margin: 4px 2px;
-	cursor: pointer;
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 4px 2px;
+    cursor: pointer;
 }
 
 .button1 {
-	border-radius: 8px;
+    border-radius: 8px;
 }
 
 .button2 {
-	border-radius: 30%;
+    border-radius: 30%;
 }
 
 .red {
-	background-color: #ff0000;
+    background-color: #ff0000;
 }
 
-td{
-	padding:20px;
+.button3 {
+    background-color: #2196F3;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px gray;
 }
 
-table{
-	margin-left: auto;
-	margin-right: auto;
+.button4 {
+    background-color: #9C27B0;
+    border-radius: 5px;
+    padding: 15px 30px;
+    font-weight: bold;
 }
 
-h1, h2, h3, h4, h5, h6{
-	text-align:center;
+.button5 {
+    background-color: #222222;
+    border: 2px solid #FFD700;
+    border-radius: 25px;
+    letter-spacing: 2px;
+}
+
+.title {
+    color: red;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.title-large {
+    font-size: 2rem;
+}
+
+.title-small {
+    font-size: .5rem;
+}
+
+#morecontent {
+    background-color: yellow;
+}
+
+#hireButtons {
+    background-color: #e6f2ff;
+    border: 3px solid #2196F3;
+    border-radius: 12px;
+}
+
+#footerTable {
+    background-color: #eeeeee;
+    border-top: 3px solid #9C27B0;
+    padding: 20px;
+}
+
+td {
+    padding: 20px;
+}
+
+table {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+a:hover {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:active {
+    color: red;
+}
+
+/* Child selector */
+#knowledge > li {
+    border: 3px solid red;
+}
+
+/* Adjacent sibling selector */
+p + div {
+    background-color: #FFFF00;
+}
+
+/* Marker pseudo-element */
+#knowledge > li::marker {
+    content: "🌈 ";
+    color: red;
+}
+
+/* Pseudo-classes */
+#knowledge > li:first-child {
+    color: blue;
+}
+
+#knowledge > li:nth-child(2) {
+    color: purple;
+}
+
+a:focus {
+    outline: 3px solid blue;
+}
+
+#knowledge > li:hover {
+    background-color: lightblue;
+}
+
+/* Rainbow table hover */
+#rainbow td:hover {
+    background-color: black;
 }

@@ -4,7 +4,6 @@
     Name:
     Date Completed:
 -->
-
 <head>
     <title>Bootstrap Examples</title>
 
@@ -47,9 +46,50 @@
         .demo-content.bg-alt {
             background: #abb1b8;
         }
+        .hidden {
+            display: none;
+        }
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-color-type: var(--bs-table-striped-color);
+  --bs-table-bg-type: rgba(0, 200, 0, 0.3)
+}
+
+footer {
+    background-color:#949698
+}
+
+
     </style>
 
     <body>
+        <a class="skip-main" tabindex="0" href="#main">Skip to main content</a>
         <!---------------------------------- Begin the nav-bar ----------------------------------->
         <nav class="navbar navbar-expand-md navbar-dark bg-dark">
             <div class="container-fluid">
@@ -69,12 +109,15 @@
                               Link
                             </a>
                             <ul class="dropdown-menu">
-                                <li><a class="dropdown-item" href="#">Action</a></li>
-                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li><a class="dropdown-item" href="https://coolmathgames.com">wanna play?</a></li>
+                                </li>
+                                      <hr class="dropdown-divider">
+                                <li>
+                                <li><a class="dropdown-item" href="https://spotify.com">litsen to music</a></li>
                                 <li>
                                     <hr class="dropdown-divider">
                                 </li>
-                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                <li><a class="dropdown-item" href="https://chipotle.com">you hungry?</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
@@ -89,8 +132,133 @@
             </div>
         </nav>
         <!---------------------------------- End the nav-bar ------------------------------------->
+        <div id="main" class="hidden" tabindex="-1"></div>
         <!---------Jumbotron---------------------------------------------->
         <header class="p-5 bg-primary-subtle text-black" name="Jumbotron">
+        <!--Main Navigation-->
+    <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <!-- Container wrapper -->
+      <div class="container">
+        <!-- Toggle button -->
+        <button data-mdb-collapse-init class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Collapsible wrapper -->
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <!-- Navbar brand -->
+          <a class="navbar-brand mt-2 mt-lg-0" href="#">
+            <img
+              src="https://mdbcdn.b-cdn.net/img/logo/mdb-transaprent-noshadows.webp"
+              height="15"
+              alt="MDB Logo"
+              loading="lazy"
+            />
+          </a>
+          <!-- Left links -->
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="dropdown nav-item">
+              <a class="nav-link dropdown-toggle" href="" id="navbarDropdown" role="button" data-bs-toggle="collapse" data-bs-target="dropdown-menu" aria-expanded="true">
+                games
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://chess.com">games</a></li>
+                <li><a class="dropdown-item" href="https://coolmathgames.com">games</a></li>
+                <li><a class="dropdown-item" href="https://gamejupiter.com">games</a></li>
+              </ul>
+            </li>
+            <li class="dropdown nav-item">
+              <a class="nav-link dropdown-toggle" href="" id="navbarDropdown2" role="button" data-bs-toggle="collapse" data-bs-target="dropdown-menu" aria-expanded="true">
+                music
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://spotify.com">music</a></li>
+              </ul>
+            </li>
+            <li class="dropdown nav-item">
+              <a class="nav-link dropdown-toggle" href="" id="navbarDropdown3" role="button" data-bs-toggle="collapse" data-bs-target="dropdown-menu" aria-expanded="true">
+                food
+              </a>
+                
+            </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="https://chipotle.com">food</a></li>
+                <li><a class="dropdown-item" href="https://dominos.com">food</a></li>
+                <li><a class="dropdown-item" href="https://mcdonalds.com">food</a></li>
+              </ul>
+            </li>
+          </ul>
+          <!-- Left links -->
+        </div>
+        <!-- Collapsible wrapper -->
+
+        <!-- Right elements -->
+        <div class="d-flex align-items-center">
+          <!-- Icon -->
+          <a class="text-reset me-3" href="#">
+            <i class="fas fa-shopping-cart"></i>
+          </a>
+
+          <!-- Notifications -->
+          <div class="dropdown">
+            <a
+              data-mdb-dropdown-init
+              class="text-reset me-3 dropdown-toggle arrow"
+              href="#"
+              id="navbarDropdownMenuLink"
+              role="button"
+              aria-expanded="true"
+            >
+              <i class="fas fa-bell"></i>
+              <span class="badge rounded-pill badge-notification bg-danger">1</span>
+            </a>
+            <ul
+              class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="navbarDropdownMenuLink"
+            >
+            </ul>
+          </div>
+          <!-- Avatar -->
+          <div class="dropdown">
+            <a
+              data-mdb-dropdown-init
+              class="dropdown-toggle d-flex align-items-center hidden-arrow"
+              href="#"
+              id="navbarDropdownMenuAvatar"
+              role="button"
+              aria-expanded="false"
+            >
+              <img
+                src="images/HURTS.PNG"
+                class="rounded-circle"
+                height="25"
+                loading="lazy"
+              />
+            </a>
+            <ul
+              class="dropdown-menu dropdown-menu-end"
+              aria-labelledby="navbarDropdownMenuAvatar"
+            >
+              <li>
+                <a class="dropdown-item" href="#">My profile</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Settings</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#">Logout</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!-- Right elements -->
+      </div>
+      <!-- Container wrapper -->
+    </nav>
+    <!-- Navbar -->
+<!--Main Navigation-->
             <h4> Bootstrap Examples</h4>
             <p class="lead"> Let's look at the man different examples of how we can use bootstrap and what bootstrap can do!
             </p>
@@ -151,6 +319,56 @@
                 </div>
             </div>
 
+            <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Row</th>
+                    <th>First Name</th>
+                    <th>Last Name</th>
+                    <th>Email</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Clark</td>
+                    <td>Kent</td>
+                    <td>clarkkent@mail.com</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>John</td>
+                    <td>Carter</td>
+                    <td>johncarter@mail.com</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Peter</td>
+                    <td>Parker</td>
+                    <td>peterparker@mail.com</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="list-group">
+    <a href="#" class="list-group-item list-group-item-action active">
+        <i class="fa fa-home"></i> Home
+    </a>
+    <a href="https://www.coolmathgames.com/" target="_blank" class="list-group-item list-group-item-action">
+        <i class="fa fa-camera"></i> coolmathgames <span class="badge bg-secondary badge-pill badge-primary pull-right active"></span>
+    </a>
+    <a href="https://www.spotify.com/" target="_blank" class="list-group-item list-group-item-action">
+        <i class="fa fa-music"></i> spotify <span class="badge bg-secondary badge-pill badge-primary pull-right active"></span>
+    </a>
+    <a href="https://www.chess.com/" target="_blank" class="list-group-item list-group-item-action">
+        <i class="fa fa-film"></i> chess <span class="badge bg-secondary badge-pill badge-primary pull-right"></span>
+    </a>
+    </div>
+
+    <a href="form.html" class="btn btn-success btn-lg" role="button" aria-pressed="true">Form Page</a>
+
+
+
             <!---------Table-Striped------------------------------------------->
             <div class="container mt-3" name="table-striped">
             </div>
@@ -166,7 +384,106 @@
 
         <!---------------------------------- Begin the footer ------------------------------------->
         <footer>
-            <span class="title">Example of a Footer Title</span>
+            <footer class="bg-body-tertiary text-center text-lg-start">
+  <!-- Grid container -->
+  <div class="container p-4">
+    <!--Grid row-->
+    <div class="row">
+      <!--Grid column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">games</h5>
+
+        <ul class="list-unstyled mb-0">
+          <li>
+            <a href="https://www.chess.com/" target="_blank" class="text-body">Chess</a>
+          </li>
+          <li>
+            <a href="https://www.coolmathgames.com/" target="_blank" class="text-body">Cool Math Games</a>
+          </li>
+          <li>
+            <a href="https://www.gamejupiter.com/" target="_blank" class="text-body">Game Jupiter</a>
+          </li>
+          <li>
+            <a href="https://www.gamecomets.com/" target="_blank" class="text-body">Game Comets</a>
+          </li>
+        </ul>
+      </div>
+      <!--Grid column-->
+
+      <!--Grid column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase mb-0">music</h5>
+
+        <ul class="list-unstyled">
+          <li>
+            <a href="https://www.spotify.com/" target="_blank" class="text-body">spotify</a>
+          </li>
+          <li>
+            <a href="https://music.youtube.com/" target="_blank" class="text-body">youtube music</a>
+          </li>
+          <li>
+            <a href="https://music.amazon.com/" target="_blank" class="text-body">amazon music</a>
+          </li>
+          <li>
+            <a href="https://music.apple.com/" target="_blank" class="text-body">apple music</a>
+          </li>
+        </ul>
+      </div>
+      <!--Grid column-->
+
+      <!--Grid column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase">school</h5>
+
+        <ul class="list-unstyled mb-0">
+          <li>
+            <a href="https://docs.google.com/" target="_blank" class="text-body">docs</a>
+          </li>
+          <li>
+            <a href="https://canvas.instructure.com/" target="_blank" class="text-body">canvas</a>
+          </li>
+          <li>
+            <a href="https://www.canva.com/" target="_blank" class="text-body">canva</a>
+          </li>
+          <li>
+            <a href="https://www.chatgpt.com/" target="_blank" class="text-body">secret helper</a>
+          </li>
+        </ul>
+      </div>
+      <!--Grid column-->
+
+      <!--Grid column-->
+      <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
+        <h5 class="text-uppercase mb-0">order food</h5>
+
+        <ul class="list-unstyled">
+          <li>
+            <a href="https://www.chipotle.com/" target="_blank" class="text-body">chipotle</a>
+          </li>
+          <li>
+            <a href="https://www.dominos.com/" target="_blank" class="text-body">dominos</a>
+          </li>
+          <li>
+            <a href="https://www.mcdonalds.com/" target="_blank" class="text-body">mcdonalds</a>
+          </li>
+          <li>
+            <a href="https://www.arbys.com/" target="_blank" class="text-body">mystery meat</a>
+          </li>
+        </ul>
+      </div>
+      <!--Grid column-->
+    </div>
+    <!--Grid row-->
+  </div>
+  <!-- Grid container -->
+</footer>
+            <!-- Copyright -->
+            <div class="text-center p-3" style="background-color: rgba(255, 255, 255, 0.3);">
+            © Magazu's Copyright:
+            <a class="text-body" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+            </div>
+            <!-- Copyright -->
+            <strong><span class="title">app's</span></strong>
             <div class="container py-4" id="footerTable">
                 <ul class="list-unstyled d-flex justify-content-center">
                     <li class="mx-3">

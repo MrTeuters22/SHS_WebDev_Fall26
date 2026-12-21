@@ -1,5 +1,6 @@
+@import url(rainbow.css);
 .button {
-	background-color: #4CAF50;
+	background-color: #00ff08;
 	border: none;
 	color: white;
 	padding: 20px;
@@ -19,6 +20,10 @@
 	border-radius: 30%;
 }
 
+.button3 {
+	border-radius: 50%;
+}
+
 .red {
 	background-color: #ff0000;
 }
@@ -34,4 +39,26 @@ table{
 
 h1, h2, h3, h4, h5, h6{
 	text-align:center;
+}
+.title{
+  color: red;
+  font-family: 'Trebuchet MS', sans-serif; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: .5rem;
+}
+*{
+    text-align:right;
+    border: 2px dashed rgb(0, 174, 255);
+	font-family: 'Trebuchet MS', sans-serif; 
+}
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReMzYqmWDk9BznEtPWJAaxM6agEjBFFPXXUsjLmsDqsQRlCf_XBJTIBw1y&s=10");
+  background-size: cover;
+  background-repeat: no-repeat;
 }

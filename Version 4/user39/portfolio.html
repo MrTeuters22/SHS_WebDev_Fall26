@@ -44,6 +44,57 @@
         #rainbow {
             width: 100%;
         }
+        #knowledge > * {
+  border: 3px red solid;
+}
+p + * {
+  background-color: #FFFF00;
+}
+div li::marker{
+  color: red;
+}
+div > li::marker {
+  content: "😜 ";
+}
+td:hover {
+  background-color: black;
+}
+
+#knowledge ul li:first-child {
+  font-weight: bold;
+  color: green;
+}
+
+
+form .btn-primary:active {
+  background-color: purple !important;
+}
+
+#rainbow td:nth-child(odd) {
+  border: 4px dashed white;
+}
+nav .nav-link:not(.active) {
+  opacity: 0.6;
+}
+
+
+.title:focus {
+  outline: 3px solid orange;
+  background-color: lightyellow;
+}
+main p:first-of-type {
+  color: darkblue;
+  background-color: lightblue;
+  font-size: 20px;
+  padding: 8px;
+}
+
+footer li i:hover {
+  color: deeppink;
+  transform: scale(1.2);
+}
+
+
     </style>
 </head>
 
@@ -51,7 +102,7 @@
     <!---------------------------------- Begin the nav-bar ------------->
     <nav class="navbar navbar-expand-md navbar-dark bg-dark">
         <div class="container-fluid">
-            <a href="http://shakonet.isd720.com" class="navbar-brand">WebDev</a>
+            <a href="http://shakonet.isd720.com/WebDev2/Version4.0" class="navbar-brand">WebDev</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
                 <span class="navbar-toggler-icon"></span>
             </button>

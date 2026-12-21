@@ -1,3 +1,5 @@
+@import url(rainbow.css);
+
 .button {
 	background-color: #4CAF50;
 	border: none;
@@ -11,16 +13,55 @@
 	cursor: pointer;
 }
 
-.button1 {
+.button-smallRadius {
 	border-radius: 8px;
 }
 
-.button2 {
+.button-largeRadius {
 	border-radius: 30%;
+}
+
+.blue {
+	background-color: #1900ff;
 }
 
 .red {
 	background-color: #ff0000;
+}
+
+.buttonstrange {
+	background-color:#44c767;
+	border-radius:42px;
+	border:12px solid #18ab29;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:28px;
+	padding:32px 0px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #2f6627;
+}
+
+.buttonstrange2 {
+	background-color: #ff00dd;
+	border-radius: 10%;
+	padding: 50px;
+}
+
+.glowbutton {
+	box-shadow: 0px 0px 50px 20px #c21b1b;
+	background-color:#c74545;
+	border-radius:20px;
+	border:7px solid #ab1919;
+	display:inline-block;
+	cursor:pointer;
+	color:#ffffff;
+	font-family:Arial;
+	font-size:17px;
+	padding:20px 31px;
+	text-decoration:none;
+	text-shadow:0px 1px 0px #b82828;
 }
 
 td{
@@ -34,4 +75,59 @@ table{
 
 h1, h2, h3, h4, h5, h6{
 	text-align:center;
+}
+
+.title{
+  color: red;
+  font-family: 'Trebuchet MS', sans-serif; 
+}
+
+.title-large {
+  font-size: 2rem;
+}
+
+.title-small {
+  font-size: .5rem;
+}
+
+#knowledge > * {
+  border: 3px red solid;
+}
+
+
+td:hover {
+  background-color: black;
+}
+
+div li::marker{
+  color: red;
+}
+
+div li::marker{
+  content:"😜 ";
+}
+
+#footerTable i {
+  cursor: pointer;
+}
+
+#footerTable i:hover {
+  opacity: 0.4; /* Instant fade on hover */
+}
+
+.navbar:hover {
+  background-color: rgb(0, 120, 0) !important;
+}
+
+.btn-primary:active {
+  background-color: rgb(255, 0, 0) !important;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.2), rgba(59, 130, 246, 0.2), rgba(45, 212, 191, 0.2));
+  background-attachment: fixed;
+  color: #0f172a;
 }

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 3.0
-        Name:
-        Date Completed:
+        Name: Lucas Tippie
+        Date Completed: November 23, 2026
     -->
 
 <head>
 
-    <title>Web Dev User ## </title>
+    <title>My Lists | Lucas Tippie</title>
 
     <!-- Meta -->
     <meta charset="utf-8">
@@ -33,11 +33,54 @@
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+        body {
+            margin: 0;
+            background: #f4f3ed;
+            color: #1c302b;
+            font-family: Arial, sans-serif;
+        }
+
+        .lists {
+            width: min(92%, 920px);
+            margin: 40px auto;
+        }
+
+        .lists h1 {
+            margin: 0 0 24px;
+            font-size: clamp(2.5rem, 7vw, 4.5rem);
+            letter-spacing: -0.045em;
+        }
+
+        .list-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+            gap: 20px;
+        }
+
+        .list-grid section {
+            padding: 24px;
+            border: 1px solid #cbd4cb;
+            border-top: 5px solid #33634e;
+            border-radius: 8px;
+            background: white;
+        }
+
+        .list-grid section + section { border-top-color: #af633e; }
+        .list-grid h2 { margin: 0 0 16px; font-size: 1.4rem; }
+        .list-grid ol { list-style-type: upper-roman; }
+        .list-grid ul { list-style-type: square; }
+        .list-grid ol, .list-grid ul { padding-left: 2.4rem; margin: 0; }
+        .list-grid li { padding: 12px 0 12px 6px; }
+        .list-grid li + li { border-top: 1px solid #e2e6e1; }
+        .list-grid ol li::marker { color: #33634e; font-weight: bold; }
+        .list-grid ul li::marker { color: #98502e; }
+
         footer {
             font-size: 12px;
             text-align: center;
         }
     </style>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
 </head>
 
 <body>
@@ -53,7 +96,7 @@
                 <ul class="navbar-nav me-auto">
                     <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your NavBar ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <li class="nav-item">
-                        <a href="index.html" class="nav-link active">Home</a>
+                        <a href="index.html" class="nav-link">Home</a>
                     </li>
                     <li class="nav-item">
                         <a href="aboutMe.html" class="nav-link">About Me</a>
@@ -62,7 +105,7 @@
                         <a href="music.html" class="nav-link">Music</a>
                     </li>
                     <li class="nav-item">
-                        <a href="list.html" class="nav-link">Lists</a>
+                        <a href="list.html" class="nav-link active" aria-current="page">Lists</a>
                     </li>
                     <li class="nav-item">
                         <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-link disabled" tabindex="-1">Contact</a>
@@ -77,21 +120,32 @@
     </nav>
     <!---------------------------------- End the nav-bar ------------->
 
-    <main class="container-fluid mt-3">
-
-        <h1 class="text-left my-3">My Lists</h1>
-        <!-- Edit this line for the title of your page -->
-
-        <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
-
-
-        <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑-->
+    <main class="lists">
+        <h1>My Lists</h1>
+        <div class="list-grid">
+            <section>
+                <h2>Top 3 Cars I'd Like to Drive</h2>
+                <ol>
+                    <li>Ferrari 812 Superfast</li>
+                    <li>Aston Martin Valhalla</li>
+                    <li>Bugatti Veyron</li>
+                </ol>
+            </section>
+            <section>
+                <h2>Things I Like to Do</h2>
+                <ul>
+                    <li>Ride my e-bike</li>
+                    <li>Build LEGO sets</li>
+                    <li>Work on Roblox games</li>
+                </ul>
+            </section>
+        </div>
     </main>
 
     <!---------------------------------- Begin the footer ------------->
     <footer>
         <div>
-            Webpage made by <a href="#" target="_blank">[your name]</a>
+            Webpage made by Lucas Tippie
         </div>
     </footer>
     <!---------------------------------- End the footer ------------->
