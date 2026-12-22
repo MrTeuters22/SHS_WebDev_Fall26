@@ -1,39 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Yuosuf
+    Date Completed: December 2026
 -->
 
 <head>
-    <title>JavaScript</title>
+    <title>JavaScript - Yuosuf</title>
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta name="description" content="SHS WebDev JavaScript Practice">
 
     <!-- CSS -->
-    <!-- Bootstrap -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <!-- Animate -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css">
-    <!-- Custom -->
     <link rel="stylesheet" href="CSS/style.css">
 
     <!-- JavaScript -->
-    <!-- These are needed to get the responsive menu to work -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script src="JS/script.js"></script>
+    <!-- Your external JS file -->
+    <script src="JS/script.js" defer></script>
 
-    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Put your .js files here ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
-
-    <!-- Custom styles for this template -->
     <style type="text/css">
-
+        /* Custom styles if needed */
     </style>
 </head>
 
@@ -48,7 +41,6 @@
 
             <div class="collapse navbar-collapse" id="navbarCollapse">
                 <div class="navbar-nav">
-                    <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Edit These Items in your Menu ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
                     <a href="index.html" class="nav-item nav-link">Home</a>
                     <a href="#" class="nav-item nav-link">About Me</a>
                     <a href="#" class="nav-item nav-link disabled" tabindex="-1">Music</a>
@@ -57,7 +49,6 @@
                     <a href="bootstrap.html" class="nav-item nav-link" tabindex="-1">Bootstrap</a>
                     <a href="script.html" class="nav-item nav-link active" tabindex="-1">JavaScript</a>
                     <a href="mailto:sample@gmail.com?Subject=Hello" class="nav-item nav-link disabled" tabindex="-1">Contact</a>
-                    <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Edit These Items in your Menu ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
                 </div>
                 <div class="navbar-nav ms-auto">
                     <a href="#" class="nav-item nav-link disabled">Login</a>
@@ -69,13 +60,49 @@
 
     <main class="m-3" id="content">
         <h1 class="text-left my-3">My JavaScript Examples</h1>
-        <!-- Edit this line for the title of your page -->
+        
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <div class="container-fluid">
-            <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
+            <!-- Row 1 -->
+            <div class="row mb-3">
+                <div class="col-sm-4 p-3" style="background-color:yellow;">
+                    <p id="textChange">My name is Yuosuf</p>
+                    <button type="button" class="btn btn-primary" onclick="changeText()">1. Change Text</button>
+                </div>
+                <div class="col-sm-4 p-3" style="background-color:orange;">
+                    <p id="counter">0</p>
+                    <button type="button" class="btn btn-success" onclick="countUp()">2. Click Counter</button>
+                </div>
+                <div class="col-sm-4 p-3" style="background-color:yellow;">
+                    <button type="button" class="btn btn-warning" onclick="showAlert()">3. Show Alert</button>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="row mb-3">
+                <div class="col-sm-6 p-3" style="background-color:orange;">
+                    <button type="button" class="btn btn-dark text-white" onclick="toggleBox()">4. Show/Hide Box</button>
+                    <div id="myBox" class="p-2 mt-2 bg-white border" style="display:none;">Here is the hidden box!</div>
+                </div>
+                <div class="col-sm-6 p-3" style="background-color:yellow;">
+                    <p id="colorText">This text changes color</p>
+                    <button type="button" class="btn btn-secondary" onclick="makeRed()">5. Change Color</button>
+                </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="row mb-3">
+                <div class="col-sm-4 p-3" style="background-color:yellow;">
+                    <button type="button" class="btn btn-info text-white" onclick="changeButtonText(this)">6. Click Me</button>
+                </div>
+                <div class="col-sm-4 p-3" style="background-color:orange;">
+                    <input type="text" id="inputBox" placeholder="Type here" class="form-control mb-2">
+                    <button type="button" class="btn btn-primary" onclick="sayHello()">7. Submit Input</button>
+                    <p id="output" class="mt-2 fw-bold"></p>
+                </div>
+                <div class="col-sm-4 p-3" style="background-color:yellow;">
+                    <button type="button" class="btn btn-danger" onclick="changeBg()">8. Change Background</button>
+                </div>
             </div>
         </div>
     </main>
@@ -85,7 +112,7 @@
     <!---------------------------------- Begin the footer ------------->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by <a href="index.html" target="_blank">Yuosuf</a>
         </p>
     </footer>
     <!---------------------------------- End the footer ------------->
