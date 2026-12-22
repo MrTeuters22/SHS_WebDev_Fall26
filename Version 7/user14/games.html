@@ -37,6 +37,11 @@
 </head>
 
 <body>
+    <h1>JavaScript Alert Buttons</h1>
+
+<button onclick="one()">One</button>
+<button onclick="two()">Two</button>
+<button onclick="three()">Three</button>
     <!---------------------------------- Begin the nav-bar ----------------------------------->
     <div class="menu">
         <nav class="navbar navbar-expand-md p-2 navbar-dark bg-dark">
@@ -162,7 +167,23 @@ alert("Your response time is: " + responseTime + " seconds" +
                     timerID = setTimeout('startTest()', 6000 * randNumber());
                 }
             }
+            function one() {
+    alert("One alert!");
+}
+
+function two() {
+    alert("First alert!");
+    alert("Second alert!");
+}
+
+function three() {
+    alert("First alert!");
+    alert("Second alert!");
+    alert("Third alert!");
+}
         </script>
+        
+        
 
         <p>Test your Response time!</p>
         <p>Click on "Start" first, and wait until the background color changes. As soon as it changes, hit "stop!"</p>
