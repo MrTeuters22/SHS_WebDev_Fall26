@@ -28,6 +28,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
     <script src="JS/script.js"></script>
+    <script src="JS/SampleJS.js"></script>
 
     <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Put your .js files here ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
 
@@ -72,20 +73,35 @@
         <!-- Edit this line for the title of your page -->
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <div class="container-fluid">
-            <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-            </div>
+    <div class="row mb-4">
+    <div class="col-sm-6">
+        <p id="textChange">Welcome to my JavaScript page!</p>
+        <button class="btn btn-primary" onclick="changeText()">Change Text</button>
+        <button class="btn btn-dark" onclick="makeTextBigger()">Make Text Bigger</button>
+        <button class="btn btn-danger" onclick="toggleText()">Hide/Show Welcome Text</button>
+        <button class="btn btn-primary" onclick="randomColor()">Random Text Color</button>
+    </div>
+
+    <div class="col-sm-6">
+        <p id="dateResult"></p>
+        <button class="btn btn-success" onclick="showDate()">Show Today's Date</button>
+        <p id="randomResult"></p>
+        <button class="btn btn-info" onclick="randomNumber()">Random Number</button>
+        <p id="greetingResult"></p>
+        <button class="btn btn-secondary" onclick="greeting()">Show Greeting</button>
+        <button class="btn btn-warning" onclick="changeBackground()">Change Background</button>
         </div>
-    </main>
+</div>
+</div>
+
+</main>
     <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
 
 
     <!---------------------------------- Begin the footer ------------->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by <a href="index.html" target="_blank">[Ramadan Mohamed]</a>
         </p>
     </footer>
     <!---------------------------------- End the footer ------------->
