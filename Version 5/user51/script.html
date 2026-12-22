@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Apex Garage | Lucas Tippie</title>
+  <!-- Grid source: https://getbootstrap.com/docs/5.3/layout/grid/ -->
+  <link rel="stylesheet" href="CSS/bootstrap-grid.min.css">
+  <link rel="stylesheet" href="CSS/garage.css">
+  <script src="JS/SampleJS.js" defer></script>
+</head>
+<body>
+<main class="container">
+  <header><strong><i>///</i> APEX GARAGE</strong><span>Lucas Tippie &nbsp; / &nbsp; Activity 1.7b</span></header>
+  <section class="hero">
+    <div><small>TRACK DAY &nbsp; / &nbsp; 01</small><h1>My garage</h1>
+    <p id="textChange">My name is Lucas Tippie</p>
+    <button onclick="changeText()">♡ Like this page</button></div>
+    <svg viewBox="0 0 540 180" role="img" aria-label="Side view of a sports coupe">
+      <defs>
+        <linearGradient id="shine" x2="0" y2="1">
+          <stop stop-color="white" stop-opacity=".6"/><stop offset=".47" stop-color="white" stop-opacity="0"/>
+          <stop offset=".52" stop-opacity=".1"/><stop offset="1" stop-opacity=".6"/>
+        </linearGradient>
+        <path id="body" d="M28 125L40 86 30 75 111 70Q207 12 327 79Q419 88 476 114L493 139 473 145H48Z"/>
+        <g id="wheel">
+          <circle r="40" fill="#10151c"/><circle r="29" fill="#303947" stroke="#acb4c3" stroke-width="3"/>
+          <path d="M0 -27V27 M-27 0H27 M-19 -19L19 19 M-19 19L19 -19" stroke="#aeb8c6" stroke-width="5"/>
+          <circle r="8" fill="#181f28"/>
+        </g>
+      </defs>
+      <ellipse cx="260" cy="149" rx="248" ry="13" opacity=".4"/>
+      <use href="#body" id="paint" fill="#368bff"/><use href="#body" fill="url(#shine)"/>
+      <path fill="#131e2e" d="M115 77Q151 52 184 53L174 80ZM190 53Q246 50 309 82L182 80Z"/>
+      <path fill="#122138" d="M162 136L345 114 318 136ZM37 89L82 92 76 99H35ZM453 128L487 131 490 137H448Z"/>
+      <path fill="#ff554a" d="M37 88L82 91 76 96H35Z"/>
+      <path id="light" fill="#25374b" d="M421 103L474 114 481 123 444 119Z"/>
+      <use href="#wheel" x="110" y="124"/><use href="#wheel" x="398" y="124"/>
+    </svg>
+  </section>
+  <div class="row g-3">
+    <section class="col-12 col-md-4"><article>
+      <h2>01 &nbsp; Paint</h2><output id="color">Ocean blue</output>
+      <button onclick="changePaint()">Next color</button>
+    </article></section>
+    <section class="col-12 col-md-4"><article>
+      <h2>02 &nbsp; Headlights</h2><output id="statusLight">Off</output>
+      <button onclick="toggleLights()">Switch lights</button>
+    </article></section>
+    <section class="col-12 col-md-4"><article>
+      <h2>03 &nbsp; Driver</h2><output id="driver">Welcome, guest</output>
+      <input aria-label="Driver name" maxlength="14" placeholder="Type your name" oninput="greet(this.value)">
+    </article></section>
+  </div>
+  <div class="row g-3">
+    <section class="col-12 col-md-4"><article>
+      <h2>04 &nbsp; Lap counter</h2><output id="laps">0 laps</output>
+      <button onclick="addLap()">+ Add lap</button>
+    </article></section>
+    <section class="col-12 col-md-4"><article>
+      <h2>05 &nbsp; Speed converter</h2><output id="speed">60 mph = 97 km/h</output>
+      <input type="range" aria-label="Miles per hour" min="0" max="150" value="60" oninput="convertSpeed(this.value)">
+    </article></section>
+    <section class="col-12 col-md-4"><article>
+      <h2>06 &nbsp; Track picker</h2><output id="track">No track yet</output>
+      <button onclick="pickTrack()">Random track</button>
+    </article></section>
+  </div>
+  <div class="row g-3">
+    <section class="col-12 col-md-4"><article>
+      <h2>07 &nbsp; Stopwatch</h2><output id="time">0.0 s</output>
+      <div><button id="timer" onclick="toggleTimer()">Start</button> <button onclick="resetTimer()">Reset</button></div>
+    </article></section>
+    <section class="col-12 col-md-4"><article>
+      <h2>08 &nbsp; Display</h2><output id="mode">Day mode</output>
+      <button onclick="switchMode()">Change theme</button>
+    </article></section>
+    <section class="col-12 col-md-4"><article>
+      <h2>09 &nbsp; Tire pressure</h2><output id="pressure">Awaiting input</output>
+      <input type="number" aria-label="Pressure in PSI" min="0" placeholder="Enter PSI" oninput="convertPressure(this.value)">
+    </article></section>
+  </div>
+  <footer>Pressure unit &nbsp; / &nbsp; <span id="foo">loading</span></footer>
+</main>
+</body>
+</html>
