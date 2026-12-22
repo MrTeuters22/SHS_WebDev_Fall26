@@ -31,7 +31,52 @@
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
 
     <!-- Custom styles for this template -->
-    <style type="text/css">
+    <style>
+        .game-box {
+    background-color: #222;
+    color: white;
+    border: 3px solid red;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 600px;
+    text-align: center;
+}
+
+.game-box h2 {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.game-box button {
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 18px;
+    margin: 8px;
+    cursor: pointer;
+}
+
+.game-box button:hover {
+    background-color: darkred;
+}
+
+.game-box input {
+    padding: 10px;
+    border-radius: 8px;
+    width: 150px;
+}
+
+#basketball {
+    font-size: 45px;
+    background: transparent;
+}
+
+#basketballArea {
+    margin-top: 15px;
+}
+    </style>
 
     </style>
 </head>
@@ -64,6 +109,8 @@
             </div>
         </nav>
     </div>
+</body>
+        
     <!---------------------------------- End the nav-bar ------------------------------------->
 
     <main class="m-3" id="content">
@@ -73,7 +120,71 @@
 
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <p>
-            Come and checkout these awesome JavaScript Games!!!!
+            Come and checkout these awesome JavaScript Games!!!!->
+        </p>
+        <div class="game-box">
+    <h2>Reaction Time Challenge</h2>
+
+    <p>Test your reaction time!</p>
+
+    <p>
+        Click Start to begin. Wait until the background color changes.
+        As soon as it changes, click Stop!
+    </p>
+
+    <p>
+        Your reaction time will be measured in seconds.
+        Try to get the fastest time possible!
+    </p>
+
+    <form name="response">
+        Change background color in:
+
+        <select name="bgColorChange">
+            <option selected>deeppink</option>
+            <option>aliceblue</option>
+            <option>crimson</option>
+            <option>darkkhaki</option>
+            <option>cadetblue</option>
+            <option>darkorchid</option>
+            <option>coral</option>
+        </select>
+
+        <input type="button" value="Start" onClick="startit()">
+        <input type="button" value="Stop" onClick="stopTest()">
+    </form>
+</div>
+        <!-- GAME 2: NUMBER GUESSING GAME -->
+<div class="game-box">
+    <h2>Number Guessing Game</h2>
+    <p>Guess the number between 1 and 50!</p>
+
+    <input type="number" id="guessInput" placeholder="Enter your guess">
+
+    <button onclick="checkGuess()">Guess</button>
+    <button onclick="resetGuess()">New Game</button>
+
+    <p id="guessMessage">Good luck!</p>
+    <p id="guessAttempts">Attempts: 0</p>
+</div>
+<!-- GAME 3: BASKETBALL CLICK CHALLENGE -->
+<div class="game-box">
+    <h2>Basketball Click Challenge</h2>
+    <p>Click the basketball as many times as possible in 10 seconds!</p>
+
+    <h3 id="basketballScore">Score: 0</h3>
+
+    <button onclick="startBasketball()">Start Game</button>
+
+    <div id="basketballArea">
+        <button id="basketball" onclick="scoreBasketball()" disabled>
+            🏀
+        </button>
+    </div>
+
+    <p id="basketballMessage">Press Start Game to play!</p>
+</div>
+        
         </p>
         <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑↑↑-->
     </main>
@@ -84,6 +195,145 @@
             Webpage made by <a href="index.html" target="_blank">[your name]</a>
         </p>
     </footer>
+
+     <script>
+        // NUMBER GUESSING GAME
+
+var secretNumber = Math.floor(Math.random() * 50) + 1;
+var attempts = 0;
+
+function checkGuess() {
+    var guess = Number(document.getElementById("guessInput").value);
+    var message = document.getElementById("guessMessage");
+
+    if (guess < 1 || guess > 50 || !Number.isInteger(guess)) {
+        message.innerHTML = "Enter a number between 1 and 50!";
+        return;
+    }
+
+    attempts++;
+
+    document.getElementById("guessAttempts").innerHTML =
+        "Attempts: " + attempts;
+
+    if (guess === secretNumber) {
+        message.innerHTML = "Correct! You won in " + attempts + " attempts!";
+    } else if (guess < secretNumber) {
+        message.innerHTML = "Too low! Try a higher number.";
+    } else {
+        message.innerHTML = "Too high! Try a lower number.";
+    }
+}
+
+function resetGuess() {
+    secretNumber = Math.floor(Math.random() * 50) + 1;
+    attempts = 0;
+
+    document.getElementById("guessInput").value = "";
+    document.getElementById("guessMessage").innerHTML = "New number! Good luck!";
+    document.getElementById("guessAttempts").innerHTML = "Attempts: 0";
+}
+
+
+// BASKETBALL CLICK CHALLENGE
+
+var basketballPoints = 0;
+var basketballTime = 10;
+var basketballTimer;
+
+function startBasketball() {
+    clearInterval(basketballTimer);
+
+    basketballPoints = 0;
+    basketballTime = 10;
+
+    document.getElementById("basketballScore").innerHTML = "Score: 0";
+    document.getElementById("basketballMessage").innerHTML =
+        "Time left: 10 seconds!";
+
+    document.getElementById("basketball").disabled = false;
+
+    basketballTimer = setInterval(function() {
+        basketballTime--;
+
+        document.getElementById("basketballMessage").innerHTML =
+            "Time left: " + basketballTime + " seconds!";
+
+        if (basketballTime <= 0) {
+            clearInterval(basketballTimer);
+
+            document.getElementById("basketball").disabled = true;
+
+            document.getElementById("basketballMessage").innerHTML =
+                "Time's up! Final score: " + basketballPoints;
+        }
+    }, 1000);
+}
+
+function scoreBasketball() {
+    if (basketballTime <= 0) {
+        return;
+    }
+
+    basketballPoints++;
+
+    document.getElementById("basketballScore").innerHTML =
+        "Score: " + basketballPoints;
+
+    // Make the game harder as your score increases
+    if (basketballPoints >= 10) {
+        document.getElementById("basketballMessage").innerHTML =
+            "🔥 Double digits! Keep going!";
+    }
+}
+
+var startTime;
+var endTime;
+var timerID;
+var started = false;
+
+function startit() {
+    if (started) return;
+
+    started = true;
+    document.body.style.backgroundColor = "white";
+
+    var delay = Math.floor(Math.random() * 4000) + 2000;
+
+    timerID = setTimeout(function() {
+        document.body.style.backgroundColor =
+            document.response.bgColorChange.value;
+
+        startTime = new Date().getTime();
+    }, delay);
+}
+
+function stopTest() {
+    if (!started) {
+        alert("Click Start first!");
+        return;
+    }
+
+    if (startTime === undefined) {
+        clearTimeout(timerID);
+        started = false;
+        alert("Too early! Try again.");
+        return;
+    }
+
+    endTime = new Date().getTime();
+
+    var reactionTime = (endTime - startTime) / 1000;
+
+    alert("Your reaction time was " + reactionTime + " seconds!");
+
+    started = false;
+    startTime = undefined;
+    document.body.style.backgroundColor = "white";
+}
+    </script>
+
+
     <!---------------------------------- End the footer --------------------------------------->
 </body>
 
