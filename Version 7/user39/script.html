@@ -28,11 +28,17 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
     <script src="JS/script.js"></script>
-
+	
+<script src="JS/SampleJS.js"></script>
     <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Put your .js files here ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
 
     <!-- Custom styles for this template -->
     <style type="text/css">
+.likedStyle {
+  color: #198754;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
 
     </style>
 </head>
@@ -65,6 +71,8 @@
             </div>
         </nav>
     </div>
+    <center><p id="textChange"> My name is User 39</p></center>
+<center><button type="button" onclick="changeText()">Click if you like</button></center>
     <!---------------------------------- End the nav-bar ------------->
 
     <main class="m-3" id="content">
@@ -73,12 +81,77 @@
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <div class="container-fluid">
             <div class="row">
+                
                 <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
                 <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
                 <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
             </div>
         </div>
     </main>
+    <div class="container mt-4">
+ 
+  <div class="row text-center mb-4">
+    <!-- Feature 1: Show Current Date/Time -->
+    <div class="col-md-3 border p-3">
+      <h5>1. Current Time</h5>
+      <button class="btn btn-primary btn-sm" onclick="showDate()">Show Date</button>
+      <p id="dateDisplay" class="mt-2"></p>
+    </div>
+
+    <!-- Feature 2: Hover Image Swap (onmouseover / onmouseout) -->
+    <div class="col-md-3 border p-3">
+      <h5>2. Hover Box</h5>
+      <div id="hoverBox" class="p-3 bg-light text-dark" onmouseover="hoverIn()" onmouseout="hoverOut()">
+  Hover over me!
+</div>
+    </div>
+
+    <!-- Feature 3: Click Counter -->
+    <div class="col-md-3 border p-3">
+      <h5>3. Click Counter</h5>
+      <button class="btn btn-success btn-sm" onclick="addCount()">Click Me</button>
+      <p class="mt-2">Clicks: <span id="countDisplay">0</span></p>
+    </div>
+
+    <!-- Feature 4: Text Input Greeting (onkeyup) -->
+    <div class="col-md-3 border p-3">
+      <h5>4. Live Greeting</h5>
+      <input type="text" id="nameInput" class="form-control form-control-sm" onkeyup="liveGreet()" placeholder="Type your name">
+      <p id="greetOutput" class="mt-2"></p>
+    </div>
+  </div>
+
+  <!-- Row 2: Features 5–8 -->
+  <div class="row text-center">
+    <!-- Feature 5: Background Color Changer -->
+    <div class="col-md-3 border p-3">
+      <h5>5. Page Theme</h5>
+      <button class="btn btn-dark btn-sm" onclick="toggleDarkMode()">Toggle Dark Mode</button>
+    </div>
+
+    <!-- Feature 6: Show/Hide Secret Message -->
+    <div class="col-md-3 border p-3">
+      <h5>6. Secret Message</h5>
+      <button class="btn btn-warning btn-sm" onclick="toggleSecret()">Show / Hide</button>
+      <p id="secretMsg" class="mt-2" style="display:none;">You found the hidden text!</p>
+    </div>
+
+    <!-- Feature 7: Font Size Increase -->
+    <div class="col-md-3 border p-3">
+      <h5>7. Resize Text</h5>
+      <p id="resizeTarget">Watch me grow!</p>
+      <button class="btn btn-info btn-sm" onclick="growText()">Bigger</button>
+    </div>
+
+    <!-- Feature 8: Random Compliment / Quote -->
+    <div class="col-md-3 border p-3">
+      <h5>8. Random Quote</h5>
+      <button class="btn btn-secondary btn-sm" onclick="randomQuote()">Inspire Me</button>
+      <p id="quoteDisplay" class="mt-2"></p>
+    </div>
+  </div>
+</div>
+
     <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
 
 

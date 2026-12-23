@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <title>Challenge Project D — Battle Dispatch</title>
+  <!-- Full Bootstrap 5 CSS file path -->
+  
+  <!-- Your external stylesheet -->
+  <link rel="stylesheet" href="CSS/style.css">
+
+  <!-- CSS -->
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Animate -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <!-- Custom -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- JavaScript -->
+    <!-- These are needed to get the responsive menu to work -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Michroma&family=Orbitron:wght@400..900&family=Share+Tech+Mono&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+
+
+</head>
+   <style type="text/css">
+        .hidden {
+    display: none;
+}
+
+a.skip-main {
+    left: -999px;
+    position: absolute;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    z-index: -999;
+}
+
+a.skip-main:focus,a.skip-main:active {
+    color: #fff;
+    background-color: #000;
+    left: auto;
+    top: auto;
+    width: 30%;
+    height: auto;
+    overflow: auto;
+    margin: 10px 35%;
+    padding: 5px;
+    border-radius: 15px;
+    border: 4px solid red;
+    text-align: center;
+    font-size: 1.2em;
+    z-index: 999;
+}
+        footer {
+            font-size: 12px;
+            text-align: center;
+        }
+        
+        .demo-content {
+    padding: 15px;
+    font-size: 18px;
+    background: rgba(255, 85, 80, 0.3);
+    border: 1px solid #dee2e6;
+    margin-bottom: 15px;
+}
+
+.demo-content.bg-alt {
+    background: rgba(255, 85, 80, 0.45);
+}
+        .table-striped > tbody > tr:nth-of-type(odd) > * {
+  --bs-table-color-type: var(--bs-table-striped-color);
+  --bs-table-bg-type: rgba(255, 85, 80, 0.3);
+}
+
+.table thead th {
+    background-color: #212529;
+    color: #ffffff;
+    border-bottom: 3px solid #dc3545;
+}
+
+/* Clean Footer Styling */
+footer {
+    font-size: 13px;
+    text-align: center;
+    background-color:#343a40;
+    border-top: 3px solid #dc3545;
+    margin-top: 30px;
+    padding-top: 20px;
+}
+
+footer h5, footer h6 {
+    color: #dc3545;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+}
+
+.navbar .nav-link {
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: #dc3545 !important;
+}
+.navbar {
+  --bs-navbar-padding-x: 0;
+  --bs-navbar-padding-y: 0.5rem;
+  --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+  --bs-navbar-hover-color: rgba(var(--bs-emphasis-color-rgb), 0.8);
+  --bs-navbar-disabled-color: rgba(var(--bs-emphasis-color-rgb), 0.3);
+  --bs-navbar-active-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-brand-padding-y: 0.3125rem;
+  --bs-navbar-brand-margin-end: 1rem;
+  --bs-navbar-brand-font-size: 1.25rem;
+  --bs-navbar-brand-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-brand-hover-color: rgba(var(--bs-emphasis-color-rgb), 1);
+  --bs-navbar-nav-link-padding-x: 0.5rem;
+  --bs-navbar-toggler-padding-y: 0.25rem;
+  --bs-navbar-toggler-padding-x: 0.75rem;
+  --bs-navbar-toggler-font-size: 1.25rem;
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%2833, 37, 41, 0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+  --bs-navbar-toggler-border-color: rgba(var(--bs-emphasis-color-rgb), 0.15);
+  --bs-navbar-toggler-border-radius: var(--bs-border-radius);
+  --bs-navbar-toggler-focus-width: 0.25rem;
+  --bs-navbar-toggler-transition: box-shadow 0.15s ease-in-out;
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--bs-navbar-padding-y) var(--bs-navbar-padding-x);
+  flex-wrap: nowrap;
+justify-content: flex-start;
+.navbar-dark .navbar-nav .show > .nav-link, 
+.navbar-dark .navbar-nav .active > .nav-link, 
+.navbar-dark .navbar-nav .nav-link.show, 
+.navbar-dark .navbar-nav .nav-link.active { 
+    color: #fff; 
+}
+}
+.dropdown-menu-dark .dropdown-item:hover,
+.dropdown-menu-dark .dropdown-item:focus {
+    background-color: #dc3545 !important;
+    color: #ffffff !important;
+}
+body {
+  color: #e6e8ec;
+}
+
+.text-secondary {
+  color: #a8b2c1 !important;
+}
+
+/* Brighten navbar links when not hovering */
+.navbar .nav-link {
+  color: #cfd6e0 !important;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: #ff4d5e !important;
+}
+
+/* Brighten form labels and input text */
+.form-label {
+  color: #cfd6e0 !important;
+  font-weight: 500;
+}
+
+.pd-input,
+.form-control,
+.form-select {
+  color: #ffffff !important;
+}
+
+.pd-input::placeholder {
+  color: #7d8796 !important;
+}
+.michroma-regular {
+  font-family: "Michroma", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+    </style>
+</head>
+
+<nav class="navbar navbar-dark bg-black border-bottom border-danger border-3 sticky-top" aria-label="Main Navigation">
+        <div class="container flex-column align-items-stretch">
+            <!-- Top Row: Locked Left & Right -->
+            <div class="d-flex justify-content-between align-items-center w-100">
+                <a class="navbar-brand fw-bold text-uppercase mb-0" href="index.html">
+                    <span class="text-danger">PROJECT</span> <span class="text-white">D</span>
+                </a>
+
+                <button class="navbar-toggler border-danger" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <!-- Collapsible Drawer Below -->
+            <div class="collapse navbar-collapse mt-3 pt-2 border-top border-secondary" id="navbarCollapse">
+                <ul class="navbar-nav text-end">
+                    <li class="nav-item mb-2">
+    <a href="index.html" class="btn btn-outline-light btn-sm fw-bold text-uppercase">Home</a>
+</li>
+                    </li>
+
+                    <!-- Inner Drop-Down Menu -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="teamDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Team Roster
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark border-danger ms-auto text-end" aria-labelledby="teamDropdown" style="max-width: 240px;">
+                            <li><a class="dropdown-item" href="TakumiFujiwara.html">Takumi Fujiwara (AE86)</a></li>
+                            <li><a class="dropdown-item" href="RyosukeTakahashi.html">Ryosuke Takahashi (FC3S)</a></li>
+                            <li><a class="dropdown-item" href="KeisukeTakahashi.html">Keisuke Takahashi (FD3S)</a></li>
+                            <li><hr class="dropdown-divider border-danger"></li>
+                            <li><a class="dropdown-item text-danger fw-semibold" href="ChallengeUsForm.html">Challenge Project D</a></li>
+                        </ul>
+                    </li>
+
+                  
+                    </li>
+
+                    <li class="nav-item mt-2">
+                        <a href="ChallengeUsForm.html" class="btn btn-outline-danger btn-sm fw-bold text-uppercase">Challenge Us</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+</nav>
+
+
+<body>
+
+  <main class="container my-5" style="max-width: 760px;">
+    <!-- Back Link -->
+    <div class="mb-3">
+      <a href="index.html" class="text-secondary text-decoration-none small">&larr; Back to Expedition Portal</a>
+    </div>
+
+    <!-- Form Card -->
+    <div class="pd-card">
+      <span class="badge bg-danger mb-2">OFFICIAL EXPEDITION DISPATCH</span>
+      <h2 class="mb-1 fw-bold">CHALLENGE PROJECT D</h2>
+      <p class="text-secondary small mb-4">
+        Submit your team roster and home mountain pass details. All challenges are reviewed by Ryosuke Takahashi prior to expedition scheduling.
+      </p>
+
+      <form action="index.html" method="get">
+        <!-- Section 1: Team & Course -->
+        <h6 class="pd-section-title">1. Team &amp; Mountain Pass</h6>
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <label for="teamName" class="form-label small text-secondary">Racing Team Name *</label>
+            <input type="text" class="form-control pd-input" id="teamName" placeholder="e.g., Todo School" required>
+          </div>
+          <div class="col-md-6">
+            <label for="prefecture" class="form-label small text-secondary">Prefecture *</label>
+            <select class="form-select pd-input" id="prefecture" required>
+              <option value="" selected disabled>Select prefecture...</option>
+              <option value="Gunma">Gunma</option>
+              <option value="Tochigi">Tochigi</option>
+              <option value="Saitama">Saitama</option>
+              <option value="Ibaraki">Ibaraki</option>
+              <option value="Kanagawa">Kanagawa</option>
+            </select>
+          </div>
+          <div class="col-md-8">
+            <label for="courseName" class="form-label small text-secondary">Home Mountain Pass *</label>
+            <input type="text" class="form-control pd-input" id="courseName" placeholder="e.g., Happogahara" required>
+          </div>
+          <div class="col-md-4">
+            <label for="battleFormat" class="form-label small text-secondary">Battle Format *</label>
+            <select class="form-select pd-input" id="battleFormat" required>
+              <option value="Both">Downhill &amp; Uphill</option>
+              <option value="Downhill">Downhill Only</option>
+              <option value="Uphill">Uphill Only</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Section 2: Challenger Lineup -->
+        <h6 class="pd-section-title">2. Challenger Lineup</h6>
+        <div class="row g-3 mb-4">
+          <div class="col-md-6">
+            <label for="dhDriver" class="form-label small text-secondary">Downhill Driver &amp; Car</label>
+            <input type="text" class="form-control pd-input" id="dhDriver" placeholder="e.g., Tomoyuki Tachi — Honda Civic EK9">
+          </div>
+          <div class="col-md-6">
+            <label for="uhDriver" class="form-label small text-secondary">Uphill Driver &amp; Car</label>
+            <input type="text" class="form-control pd-input" id="uhDriver" placeholder="e.g., Daiki Ninomiya — Honda Civic EK9">
+          </div>
+        </div>
+
+        <!-- Section 3: Contact & Notes -->
+        <h6 class="pd-section-title">3. Dispatch Contact</h6>
+        <div class="mb-3">
+          <label for="contactEmail" class="form-label small text-secondary">Team Leader Email *</label>
+          <input type="email" class="form-control pd-input" id="contactEmail" placeholder="leader@touge-team.jp" required>
+        </div>
+        <div class="mb-4">
+          <label for="notes" class="form-label small text-secondary">Course Notes / Challenge Message</label>
+          <textarea class="form-control pd-input" id="notes" rows="3" placeholder="Preferred battle time, weather notes, or special rules..."></textarea>
+        </div>
+
+        <!-- Submit -->
+        <div class="d-flex justify-content-end gap-2">
+          <a href="index.html" class="btn btn-outline-secondary">Cancel</a>
+          <button type="submit" class="btn btn-danger fw-bold px-4">CONFIRM CHALLENGE</button>
+        </div>
+      </form>
+    </div>
+  </main>
+<footer class="pd-footer mt-5 py-4">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+    <div class="text-secondary small">
+      © 2026 <strong class="text-light">ProjectD.com</strong> — Gunma's Undefeated Touge Expedition Team
+    </div>
+    <div class="d-flex gap-3 fs-5">
+      <!-- Keep your existing social icons here -->
+    </div>
+  </div>
+</footer>
+</body>
+</html>

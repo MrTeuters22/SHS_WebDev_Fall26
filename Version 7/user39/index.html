@@ -65,9 +65,7 @@
     <main class="container-fluid mt-3">
         <div id="built-in-functions">
             <!-- ALERT-->
-            <script>
-                alert('Go Sabers!');
-            </script>
+            <h1 onMouseover="alert('GO Sabers!');" value="Click Me!">Shakopee High School</h1>
             <!--PRINT-->
             <script>
                 function printWindow() {
@@ -244,6 +242,863 @@
     <div id="container" style="height: 3000px; width: 1000px;">
         <a href="#"><button type="button" id="focusButton" style="margin-top: 3000px;">You focused on me!</button></a>
     </div>
+    <canvas id="canvas"></canvas>
+    <script language="JavaScript">
+
+var startTime=new Date();
+var endTime=new Date();
+var startPressed=false;
+var bgChangeStarted=false;
+var maxWait=20;
+var timerID;
+
+function startTest()
+{
+ document.body.style.background=document.response.bgColorChange.options[document.response.bgColorChange.selectedIndex].text;
+ bgChangeStarted=true;
+ startTime=new Date();
+}
+
+function remark(responseTime)
+{
+ var responseString="";
+ if (responseTime < 0.20)
+ responseString="Well done!";
+ if (responseTime >= 0.20 && responseTime < 0.30)
+ responseString="Nice!";
+ if (responseTime >=0.40 && responseTime < 0.50)
+ responseString="Could be better...";
+ if (responseTime >=0.50 && responseTime < 0.80)
+ responseString="Keep practicing!";
+ if (responseTime >=0.80 && responseTime < 1.1)
+ responseString="Have you been day dreaming again?";
+ if (responseTime >=1.1)
+ responseString="Did you fall asleep?";
+ return responseString;
+}
+
+function stopTest()
+{
+ if(bgChangeStarted)
+ {
+ endTime=new Date();
+ var responseTime=(endTime.getTime()-startTime.getTime())/1000;
+
+ document.body.style.background="white"; 
+ alert("Your response time is: " + responseTime + " seconds " + "\n" + remark(responseTime));
+ startPressed=false;
+ bgChangeStarted=false;
+ }
+ else
+ {
+ if (!startPressed)
+ {
+ alert("press start first to start test");
+ }
+ else
+ { 
+ clearTimeout(timerID);
+ startPressed=false; 
+ alert("cheater! you pressed too early!");
+ } 
+ }
+}
+
+var randMULTIPLIER=0x015a4e35;
+var randINCREMENT=1;
+var today=new Date();
+var randSeed=today.getSeconds();
+
+function randNumber()
+{
+ randSeed = (randMULTIPLIER * randSeed + randINCREMENT) % (1 << 31);
+ return((randSeed >> 15) & 0x7fff) / 32767;
+}
+
+function startit()
+{
+ if(startPressed)
+ {
+ alert("Already started. Press stop to stop");
+ return;
+ }
+ else
+ {
+ startPressed=true; 
+ timerID=setTimeout('startTest()', 6000*randNumber());
+ }
+}
+
+/**
+ * Namespace
+ */
+var Game      = Game      || {};
+var Keyboard  = Keyboard  || {}; 
+var Component = Component || {};
+
+/**
+ * CHANGE 1: Added WASD controls to the Keyboard Map & prevented arrow-key scrolling
+ */
+Keyboard.Keymap = {
+  37: 'left',
+  38: 'up',
+  39: 'right',
+  40: 'down',
+  65: 'left',  // A key
+  87: 'up',    // W key
+  68: 'right', // D key
+  83: 'down'   // S key
+};
+
+/**
+ * Keyboard Events
+ */
+Keyboard.ControllerEvents = function() {
+  var self      = this;
+  this.pressKey = null;
+  this.keymap   = Keyboard.Keymap;
+  
+  document.onkeydown = function(event) {
+    // Prevent the webpage from scrolling up/down when using arrow keys
+    if ([37, 38, 39, 40].indexOf(event.which) > -1) {
+      event.preventDefault();
+    }
+    self.pressKey = event.which;
+  };
+  
+  this.getKey = function() {
+    return this.keymap[this.pressKey];
+  };
+};
+
+/**
+ * Game Component Stage
+ */
+Component.Stage = function(canvas, conf) {  
+  this.keyEvent  = new Keyboard.ControllerEvents();
+  this.width     = canvas.width;
+  this.height    = canvas.height;
+  this.length    = [];
+  this.food      = {};
+  this.score     = 0;
+  this.highScore = 0; // CHANGE 3: Added High Score tracker
+  this.direction = 'right';
+  this.conf      = {
+    cw   : 10,
+    size : 5,
+    fps  : 1000
+  };
+  
+  if (typeof conf == 'object') {
+    for (var key in conf) {
+      if (conf.hasOwnProperty(key)) {
+        this.conf[key] = conf[key];
+      }
+    }
+  }
+};
+
+/**
+ * Game Component Snake
+ */
+Component.Snake = function(canvas, conf) {
+  this.stage = new Component.Stage(canvas, conf);
+  
+  this.initSnake = function() {
+    for (var i = 0; i < this.stage.conf.size; i++) {
+      this.stage.length.push({x: i, y: 0});
+    }
+  };
+  this.initSnake();
+  
+  this.initFood = function() {
+    this.stage.food = {
+      x: Math.round(Math.random() * (this.stage.width - this.stage.conf.cw) / this.stage.conf.cw), 
+      y: Math.round(Math.random() * (this.stage.height - this.stage.conf.cw) / this.stage.conf.cw), 
+    };
+  };
+  this.initFood();
+  
+  this.restart = function() {
+    this.stage.length            = [];
+    this.stage.food              = {};
+    this.stage.score             = 0;
+    this.stage.direction         = 'right';
+    this.stage.keyEvent.pressKey = null;
+    this.initSnake();
+    this.initFood();
+  };
+};
+
+/**
+ * Game Draw
+ */
+Game.Draw = function(context, snake) {
+  this.drawStage = function() {
+    var keyPress = snake.stage.keyEvent.getKey(); 
+    if (typeof(keyPress) != 'undefined') {
+      snake.stage.direction = keyPress;
+    }
+    
+    // Draw White Stage with a subtle border so you can see the walls
+    context.fillStyle = "white";
+    context.fillRect(0, 0, snake.stage.width, snake.stage.height);
+    context.strokeStyle = "black";
+    context.strokeRect(0, 0, snake.stage.width, snake.stage.height);
+    
+    var nx = snake.stage.length[0].x;
+    var ny = snake.stage.length[0].y;
+    
+    switch (snake.stage.direction) {
+      case 'right':
+        nx++;
+        break;
+      case 'left':
+        nx--;
+        break;
+      case 'up':
+        ny--;
+        break;
+      case 'down':
+        ny++;
+        break;
+    }
+    
+    // Check Collision
+    if (this.collision(nx, ny) == true) {
+      snake.restart();
+      return;
+    }
+    
+    // Logic of Snake food
+    if (nx == snake.stage.food.x && ny == snake.stage.food.y) {
+      var tail = {x: nx, y: ny};
+      snake.stage.score++;
+      
+      // CHANGE 3: Update High Score when beaten
+      if (snake.stage.score > snake.stage.highScore) {
+        snake.stage.highScore = snake.stage.score;
+      }
+      
+      snake.initFood();
+    } else {
+      var tail = snake.stage.length.pop();
+      tail.x   = nx;
+      tail.y   = ny;  
+    }
+    snake.stage.length.unshift(tail);
+    
+    // Draw Snake
+    for (var i = 0; i < snake.stage.length.length; i++) {
+      var cell = snake.stage.length[i];
+      this.drawCell(cell.x, cell.y);
+    }
+    
+    // Draw Food
+    this.drawCell(snake.stage.food.x, snake.stage.food.y);
+    
+    // CHANGE 3: Draw Score and High Score
+    context.fillStyle = "black";
+    context.fillText('Score: ' + snake.stage.score + ' | High Score: ' + snake.stage.highScore, 5, (snake.stage.height - 5));
+  };
+  
+  // Draw Cell
+  this.drawCell = function(x, y) {
+    context.fillStyle = 'rgb(170, 170, 170)';
+    context.beginPath();
+    context.arc((x * snake.stage.conf.cw + 6), (y * snake.stage.conf.cw + 6), 4, 0, 2 * Math.PI, false);    
+    context.fill();
+  };
+  
+  // CHANGE 2: Check Collision with walls AND snake's own body
+  this.collision = function(nx, ny) {  
+    // Wall collision
+    if (nx == -1 || nx == (snake.stage.width / snake.stage.conf.cw) || ny == -1 || ny == (snake.stage.height / snake.stage.conf.cw)) {
+      return true;
+    }
+    // Self-collision (loop through snake body segments)
+    for (var i = 0; i < snake.stage.length.length; i++) {
+      if (snake.stage.length[i].x == nx && snake.stage.length[i].y == ny) {
+        return true;
+      }
+    }
+    return false;    
+  };
+};
+
+/**
+ * Game Snake
+ */
+Game.Snake = function(elementId, conf) {
+  var canvas   = document.getElementById(elementId);
+  var context  = canvas.getContext("2d");
+  var snake    = new Component.Snake(canvas, conf);
+  var gameDraw = new Game.Draw(context, snake);
+  
+  setInterval(function() { gameDraw.drawStage(); }, snake.stage.conf.fps);
+};
+
+/**
+ * Window Load
+ */
+window.onload = function() {
+  var snake = new Game.Snake('stage', {fps: 100, size: 4});
+};
+
+/*
+Copyright (c) 2013 dissimulate at codepen
+*/
+
+/* Customisable map data */
+
+var map = {
+
+    tile_size: 16,
+
+    keys: [
+        {id: 0, colour: '#333', solid: 0},
+        {id: 1, colour: '#888', solid: 0},
+        {id: 2, colour: '#555', solid: 1, bounce: 0.35},
+        {id: 3, colour: 'rgba(121, 220, 242, 0.4)', friction: {x: 0.9, y: 0.9}, gravity: {x: 0, y: 0.1}, jump: 1, fore: 1},
+        {id: 4, colour: '#777', jump: 1},
+        {id: 5, colour: '#E373FA', solid: 1, bounce: 1.1},
+        {id: 6, colour: '#666', solid: 1, bounce: 0},
+        {id: 7, colour: '#73C6FA', solid: 0, script: 'change_colour'},
+        {id: 8, colour: '#FADF73', solid: 0, script: 'next_level'},
+        {id: 9, colour: '#C93232', solid: 0, script: 'death'},
+        {id: 10, colour: '#555', solid: 1},
+        {id: 11, colour: '#0FF', solid: 0, script: 'unlock'}
+    ],
+
+    data: [
+        [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 6, 6, 6, 6, 6, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 7, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 4, 2, 2, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2, 2, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 2, 4, 2, 1, 2],
+        [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4, 2, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+        [2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2],
+        [2, 1, 2, 2, 1, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2],
+        [2, 1, 2, 2, 2, 1, 1, 1, 1, 1, 2, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 4, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2],
+        [2, 1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 4, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 8, 1, 1, 1, 2],
+        [2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 6, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2],
+        [2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 9, 9, 9, 2, 10, 10, 10, 10, 10, 10, 1, 1, 1, 1, 1, 1, 1, 11, 2, 2, 2, 2, 4, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 10, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2, 2, 2, 2, 2, 2, 2, 2],
+        [2, 6, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 2, 1, 1, 1, 1, 1, 1, 2],
+        [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 4, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 1, 2],
+        [2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 6, 6, 6, 2, 2, 2, 2, 2, 2, 6, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2],
+        [2, 1, 1, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 1, 1, 1, 1, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 2, 1, 1, 1, 1, 2, 5, 5, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 2, 1, 1, 1, 1, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1, 1, 1, 1, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2],
+        [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 5, 5, 5, 1, 1, 1, 1, 1, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 2],
+        [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2]
+    ],
+
+    gravity: {
+        x: 0,
+        y: 0.3
+    },
+
+    vel_limit: {
+        x: 2,
+        y: 16
+    },
+
+    movement_speed: {
+        jump: 6,
+        left: 0.3,
+        right: 0.3
+    },
+
+    player: {
+        x: 2,
+        y: 2,
+        colour: '#FF9900'
+    },
+
+    scripts: {
+        change_colour: 'game.player.colour = "#"+(Math.random()*0xFFFFFF<<0).toString(16);',
+        next_level: 'alert("Yay! You won! Reloading map.");game.deaths = 0;game.load_map(map);',
+        // CHANGE 3: Increment death counter when hitting lava
+        death: 'game.deaths++;alert("You died! Total deaths: " + game.deaths);game.load_map(map);',
+        unlock: 'game.current_map.keys[10].solid = 0;game.current_map.keys[10].colour = "#888";'
+    }
+};
+
+/* Clarity engine */
+
+var Clarity = function () {
+
+    this.alert_errors   = false;
+    this.log_info       = true;
+    this.tile_size      = 16;
+    this.limit_viewport = false;
+    this.jump_switch    = 0;
+    this.deaths         = 0; // CHANGE 3: Added death counter property
+    
+    this.viewport = {
+        x: 200,
+        y: 200
+    };
+    
+    this.camera = {
+        x: 0,
+        y: 0
+    };
+    
+    this.key = {
+        left: false,
+        right: false,
+        up: false,
+        sprint: false // CHANGE 2: Added sprint state
+    };
+
+    this.player = {
+        loc: { x: 0, y: 0 },
+        vel: { x: 0, y: 0 },
+        can_jump: true
+    };
+
+    window.addEventListener('keydown', this.keydown.bind(this));
+    window.addEventListener('keyup', this.keyup.bind(this));
+};
+
+Clarity.prototype.error = function (message) {
+    if (this.alert_errors) alert(message);
+    if (this.log_info) console.log(message);
+};
+
+Clarity.prototype.log = function (message) {
+    if (this.log_info) console.log(message);
+};
+
+Clarity.prototype.set_viewport = function (x, y) {
+    this.viewport.x = x;
+    this.viewport.y = y;
+};
+
+/* CHANGE 1 & 2: Added WASD controls, Shift sprint key, and prevented page scrolling */
+Clarity.prototype.keydown = function (e) {
+    var _this = this;
+
+    if ([32, 37, 38, 39, 40].indexOf(e.keyCode) > -1) {
+        e.preventDefault();
+    }
+
+    switch (e.keyCode) {
+    case 37:
+    case 65: // A key
+        _this.key.left = true;
+        break;
+    case 38:
+    case 87: // W key
+    case 32: // Spacebar
+        _this.key.up = true;
+        break;
+    case 39:
+    case 68: // D key
+        _this.key.right = true;
+        break;
+    case 16: // Shift key (Sprint)
+        _this.key.sprint = true;
+        break;
+    }
+};
+
+Clarity.prototype.keyup = function (e) {
+    var _this = this;
+
+    switch (e.keyCode) {
+    case 37:
+    case 65: // A key
+        _this.key.left = false;
+        break;
+    case 38:
+    case 87: // W key
+    case 32: // Spacebar
+        _this.key.up = false;
+        break;
+    case 39:
+    case 68: // D key
+        _this.key.right = false;
+        break;
+    case 16: // Shift key (Sprint)
+        _this.key.sprint = false;
+        break;
+    }
+};
+
+Clarity.prototype.load_map = function (map) {
+    if (typeof map      === 'undefined'
+     || typeof map.data === 'undefined'
+     || typeof map.keys === 'undefined') {
+        this.error('Error: Invalid map data!');
+        return false;
+    }
+
+    this.current_map = map;
+    this.current_map.background = map.background || '#333';
+    this.current_map.gravity = map.gravity || {x: 0, y: 0.3};
+    this.tile_size = map.tile_size || 16;
+
+    var _this = this;
+    this.current_map.width = 0;
+    this.current_map.height = 0;
+
+    map.keys.forEach(function (key) {
+        map.data.forEach(function (row, y) {
+            _this.current_map.height = Math.max(_this.current_map.height, y);
+            row.forEach(function (tile, x) {
+                _this.current_map.width = Math.max(_this.current_map.width, x);
+                if (tile == key.id)
+                    _this.current_map.data[y][x] = key;
+            });
+        });
+    });
+    
+    this.current_map.width_p = this.current_map.width * this.tile_size;
+    this.current_map.height_p = this.current_map.height * this.tile_size;
+
+    this.player.loc.x = map.player.x * this.tile_size || 0;
+    this.player.loc.y = map.player.y * this.tile_size || 0;
+    this.player.colour = map.player.colour || '#000';
+  
+    this.key.left   = false;
+    this.key.up     = false;
+    this.key.right  = false;
+    this.key.sprint = false;
+    
+    this.camera = { x: 0, y: 0 };
+    this.player.vel = { x: 0, y: 0 };
+
+    this.log('Successfully loaded map data.');
+    return true;
+};
+
+Clarity.prototype.get_tile = function (x, y) {
+    return (this.current_map.data[y] && this.current_map.data[y][x]) ? this.current_map.data[y][x] : 0;
+};
+
+Clarity.prototype.draw_tile = function (x, y, tile, context) {
+    if (!tile || !tile.colour) return;
+    context.fillStyle = tile.colour;
+    context.fillRect(x, y, this.tile_size, this.tile_size);
+};
+
+Clarity.prototype.draw_map = function (context, fore) {
+    for (var y = 0; y < this.current_map.data.length; y++) {
+        for (var x = 0; x < this.current_map.data[y].length; x++) {
+            if ((!fore && !this.current_map.data[y][x].fore) || (fore && this.current_map.data[y][x].fore)) {
+                var t_x = (x * this.tile_size) - this.camera.x;
+                var t_y = (y * this.tile_size) - this.camera.y;
+                
+                if (t_x < -this.tile_size || t_y < -this.tile_size || t_x > this.viewport.x || t_y > this.viewport.y) continue;
+                
+                this.draw_tile(t_x, t_y, this.current_map.data[y][x], context);
+            }
+        }
+    }
+    if (!fore) this.draw_map(context, true);
+};
+
+Clarity.prototype.move_player = function () {
+    var tX = this.player.loc.x + this.player.vel.x;
+    var tY = this.player.loc.y + this.player.vel.y;
+    var offset = Math.round((this.tile_size / 2) - 1);
+
+    var tile = this.get_tile(
+        Math.round(this.player.loc.x / this.tile_size),
+        Math.round(this.player.loc.y / this.tile_size)
+    );
+     
+    if (tile.gravity) {
+        this.player.vel.x += tile.gravity.x;
+        this.player.vel.y += tile.gravity.y;
+    } else {
+        this.player.vel.x += this.current_map.gravity.x;
+        this.player.vel.y += this.current_map.gravity.y;
+    }
+    
+    if (tile.friction) {
+        this.player.vel.x *= tile.friction.x;
+        this.player.vel.y *= tile.friction.y;
+    }
+
+    var t_y_up   = Math.floor(tY / this.tile_size);
+    var t_y_down = Math.ceil(tY / this.tile_size);
+    var y_near1  = Math.round((this.player.loc.y - offset) / this.tile_size);
+    var y_near2  = Math.round((this.player.loc.y + offset) / this.tile_size);
+
+    var t_x_left  = Math.floor(tX / this.tile_size);
+    var t_x_right = Math.ceil(tX / this.tile_size);
+    var x_near1   = Math.round((this.player.loc.x - offset) / this.tile_size);
+    var x_near2   = Math.round((this.player.loc.x + offset) / this.tile_size);
+
+    var top1    = this.get_tile(x_near1, t_y_up);
+    var top2    = this.get_tile(x_near2, t_y_up);
+    var bottom1 = this.get_tile(x_near1, t_y_down);
+    var bottom2 = this.get_tile(x_near2, t_y_down);
+    var left1   = this.get_tile(t_x_left, y_near1);
+    var left2   = this.get_tile(t_x_left, y_near2);
+    var right1  = this.get_tile(t_x_right, y_near1);
+    var right2  = this.get_tile(t_x_right, y_near2);
+
+    if (tile.jump && this.jump_switch > 15) {
+        this.player.can_jump = true;
+        this.jump_switch = 0;
+    } else this.jump_switch++;
+    
+    // CHANGE 2: Allow higher max speed when holding Shift to sprint
+    var max_vel_x = this.key.sprint ? this.current_map.vel_limit.x * 1.75 : this.current_map.vel_limit.x;
+
+    this.player.vel.x = Math.min(Math.max(this.player.vel.x, -max_vel_x), max_vel_x);
+    this.player.vel.y = Math.min(Math.max(this.player.vel.y, -this.current_map.vel_limit.y), this.current_map.vel_limit.y);
+    
+    this.player.loc.x += this.player.vel.x;
+    this.player.loc.y += this.player.vel.y;
+    
+    this.player.vel.x *= .9;
+    
+    if (left1.solid || left2.solid || right1.solid || right2.solid) {
+        while (this.get_tile(Math.floor(this.player.loc.x / this.tile_size), y_near1).solid
+            || this.get_tile(Math.floor(this.player.loc.x / this.tile_size), y_near2).solid)
+            this.player.loc.x += 0.1;
+
+        while (this.get_tile(Math.ceil(this.player.loc.x / this.tile_size), y_near1).solid
+            || this.get_tile(Math.ceil(this.player.loc.x / this.tile_size), y_near2).solid)
+            this.player.loc.x -= 0.1;
+
+        var bounce = 0;
+        if (left1.solid && left1.bounce > bounce) bounce = left1.bounce;
+        if (left2.solid && left2.bounce > bounce) bounce = left2.bounce;
+        if (right1.solid && right1.bounce > bounce) bounce = right1.bounce;
+        if (right2.solid && right2.bounce > bounce) bounce = right2.bounce;
+
+        this.player.vel.x *= -bounce || 0;
+    }
+    
+    if (top1.solid || top2.solid || bottom1.solid || bottom2.solid) {
+        while (this.get_tile(x_near1, Math.floor(this.player.loc.y / this.tile_size)).solid
+            || this.get_tile(x_near2, Math.floor(this.player.loc.y / this.tile_size)).solid)
+            this.player.loc.y += 0.1;
+
+        while (this.get_tile(x_near1, Math.ceil(this.player.loc.y / this.tile_size)).solid
+            || this.get_tile(x_near2, Math.ceil(this.player.loc.y / this.tile_size)).solid)
+            this.player.loc.y -= 0.1;
+
+        var bounce = 0;
+        if (top1.solid && top1.bounce > bounce) bounce = top1.bounce;
+        if (top2.solid && top2.bounce > bounce) bounce = top2.bounce;
+        if (bottom1.solid && bottom1.bounce > bounce) bounce = bottom1.bounce;
+        if (bottom2.solid && bottom2.bounce > bounce) bounce = bottom2.bounce;
+        
+        this.player.vel.y *= -bounce || 0;
+
+        if ((bottom1.solid || bottom2.solid) && !tile.jump) {
+            this.player.on_floor = true;
+            this.player.can_jump = true;
+        }
+    }
+    
+    // adjust camera
+    var c_x = Math.round(this.player.loc.x - this.viewport.x/2);
+    var c_y = Math.round(this.player.loc.y - this.viewport.y/2);
+    var x_dif = Math.abs(c_x - this.camera.x);
+    var y_dif = Math.abs(c_y - this.camera.y);
+    
+    if (x_dif > 5) {
+        var mag = Math.round(Math.max(1, x_dif * 0.1));
+        if (c_x != this.camera.x) {
+            this.camera.x += c_x > this.camera.x ? mag : -mag;
+            if (this.limit_viewport) {
+                this.camera.x = Math.min(this.current_map.width_p - this.viewport.x + this.tile_size, this.camera.x);
+                this.camera.x = Math.max(0, this.camera.x);
+            }
+        }
+    }
+    
+    if (y_dif > 5) {
+        var mag = Math.round(Math.max(1, y_dif * 0.1));
+        if (c_y != this.camera.y) {
+            this.camera.y += c_y > this.camera.y ? mag : -mag;
+            if (this.limit_viewport) {
+                this.camera.y = Math.min(this.current_map.height_p - this.viewport.y + this.tile_size, this.camera.y);
+                this.camera.y = Math.max(0, this.camera.y);
+            }
+        }
+    }
+    
+    if (this.last_tile != tile.id && tile.script) {
+        eval(this.current_map.scripts[tile.script]);
+    }
+    
+    this.last_tile = tile.id;
+};
+
+/* CHANGE 2: Apply sprint speed boost when Shift is held */
+Clarity.prototype.update_player = function () {
+    var speed_mult = this.key.sprint ? 1.6 : 1;
+    var max_vel_x  = this.key.sprint ? this.current_map.vel_limit.x * 1.75 : this.current_map.vel_limit.x;
+
+    if (this.key.left) {
+        if (this.player.vel.x > -max_vel_x)
+            this.player.vel.x -= this.current_map.movement_speed.left * speed_mult;
+    }
+
+    if (this.key.up) {
+        if (this.player.can_jump && this.player.vel.y > -this.current_map.vel_limit.y) {
+            this.player.vel.y -= this.current_map.movement_speed.jump;
+            this.player.can_jump = false;
+        }
+    }
+
+    if (this.key.right) {
+        if (this.player.vel.x < max_vel_x)
+            this.player.vel.x += this.current_map.movement_speed.right * speed_mult;
+    }
+
+    this.move_player();
+};
+
+Clarity.prototype.draw_player = function (context) {
+    context.fillStyle = this.player.colour;
+    context.beginPath();
+    context.arc(
+        this.player.loc.x + this.tile_size / 2 - this.camera.x,
+        this.player.loc.y + this.tile_size / 2 - this.camera.y,
+        this.tile_size / 2 - 1,
+        0,
+        Math.PI * 2
+    );
+    context.fill();
+};
+
+/* CHANGE 3: New function to draw the Death Counter & Sprint status on screen */
+Clarity.prototype.draw_hud = function (context) {
+    context.fillStyle = "white";
+    context.font = "14px Arial";
+    context.fillText("Deaths: " + this.deaths + (this.key.sprint ? " [SPRINT]" : ""), 10, 20);
+};
+
+Clarity.prototype.update = function () {
+    this.update_player();
+};
+
+Clarity.prototype.draw = function (context) {
+    this.draw_map(context, false);
+    this.draw_player(context);
+    this.draw_hud(context); // CHANGE 3: Render HUD every frame
+};
+
+/* Setup of the engine */
+
+window.requestAnimFrame =
+  window.requestAnimationFrame ||
+  window.webkitRequestAnimationFrame ||
+  window.mozRequestAnimationFrame ||
+  window.oRequestAnimationFrame ||
+  window.msRequestAnimationFrame ||
+  function(callback) {
+    return window.setTimeout(callback, 1000 / 60);
+  };
+
+var canvas = document.getElementById('canvas'),
+    ctx = canvas.getContext('2d');
+
+canvas.width = 400;
+canvas.height = 400;
+
+var game = new Clarity();
+    game.set_viewport(canvas.width, canvas.height);
+    game.load_map(map);
+    game.limit_viewport = true;
+
+var Loop = function() {
+  ctx.fillStyle = '#333';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  
+  game.update();
+  game.draw(ctx);
+  
+  window.requestAnimFrame(Loop);
+};
+
+Loop();
+
+
+</script>
+SHIFT to SPRINT! (Hold Shift while moving left or right to move faster!)
+<p>Test your Response time!</p>
+Click on "Start" first, and wait until the background color changes. As soon as it changes, hit "stop!"
+
+<form name="response">
+Change background color in: 
+<select name="bgColorChange">
+<option selected>deeppink
+<option>aliceblue
+<option>crimson
+<option>darkkhaki
+<option>cadetblue
+<option>darkorchid
+<option>coral
+</select>
+<input type="button" value="start" onClick="startit()">
+<input type="button" value="stop" onClick="stopTest()">
+</form>
+
+<h3>Simple Snake Game</h3>
+<canvas id="stage" height="400" width="520"></canvas>
+
+
+
+<p>
+  WASD to move. D to start SNAKE.
+</p>
+<p class="info">
+  The map data is fully customisable and scriptable (all contained within the "map" variable). See the comments in the code for instructions.
+</p>
+<br>
+<a target="_blank" href="https://github.com/dissimulate/Clarity">View on GitHub</a>
 </body>
 
 </html>
