@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Zuhaib Abdi
+    Date Completed: 12/22/2026
 -->
 
 <head>
@@ -27,7 +27,7 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
-    <script src="JS/script.js"></script>
+    <script src="JS/SampleJS.js"></script>
 
     <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Put your .js files here ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
 
@@ -71,12 +71,54 @@
         <h1 class="text-left my-3">My JavaScript Examples</h1>
         <!-- Edit this line for the title of your page -->
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
         <div class="container-fluid">
+
             <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
+                <div class="col-sm-4" style="background-color:yellow;">
+                    <p id="textChange">My name is Zuhaib Abdi</p>
+                    <button onclick="changeText()">Like my webpage</button>
+                </div>
+
+                <div class="col-sm-4" style="background-color:orange;">
+                    <p id="colorText">Change my color</p>
+                    <button onclick="changeColor()">Change Color</button>
+                </div>
+
+                <div class="col-sm-4" style="background-color:yellow;">
+                    <p id="dateText">Today's date</p>
+                    <button onclick="showDate()">Show Date</button>
+                </div>
             </div>
+
+            <div class="row">
+                <div class="col-sm-4" style="background-color:orange;">
+                    <p id="hideText">Hide this text</p>
+                    <button onclick="hideShow()">Hide Text</button>
+                </div>
+
+                <div class="col-sm-4" style="background-color:yellow;">
+                    <p id="sizeText">Make me bigger</p>
+                    <button onclick="changeSize()">Change Size</button>
+                </div>
+
+                <div class="col-sm-4" style="background-color:orange;">
+                    <p id="randomText">0</p>
+                    <button onclick="randomNumber()">Random Number</button>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-sm-4" style="background-color:yellow;">
+                    <p id="counter">0</p>
+                    <button onclick="countClicks()">Click Me</button>
+                </div>
+
+                <div class="col-sm-4" style="background-color:orange;">
+                    <button onclick="changeBackground()">Change Background</button>
+                </div>
+            </div>
+
         </div>
     </main>
     <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
@@ -85,7 +127,7 @@
     <!---------------------------------- Begin the footer ------------->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by <a href="index.html" target="_blank">Zuhaib Abdi</a>
         </p>
     </footer>
     <!---------------------------------- End the footer ------------->

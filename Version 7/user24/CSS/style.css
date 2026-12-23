@@ -41,3 +41,9 @@ h1 {
     border-bottom: 1px solid black;
     margin-bottom: 1em;
 }
+
+.likedText {
+    color: green;
+    font-size: 25px;
+    font-weight: bold;
+}
