@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <!--Version 5.0
-    Name:
-    Date Completed:
+    Name: Tristan Yu
+    Date Completed: 12/22/26
 -->
 
 <head>
@@ -28,6 +28,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js"></script>
     <script src="JS/script.js"></script>
+    <script src="JS/SampleJS.js"></script>
 
     <!--↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑ Put your .js files here ↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑↑-->
 
@@ -73,19 +74,31 @@
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
         <div class="container-fluid">
             <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
+                <div class="col-sm-4" style="background-color:yellow;"><center><p id="textChange"> My name is User 22</p></center></div>
+                <div class="col-sm-4" style="background-color:orange;"><center><button type="button" onclick="changeText()">Click if you like</button></center></div>
+                <div class="col-sm-4" style="background-color:yellow;"><center><input type="text" id="up" onkeyup="toUpperCase()"></center></div>
             </div>
+            <div class="row">
+                <div class="col-md-4" style="background-color:orange"><center><form onsubmit="confirmInput()" action="https://www.google.com/"><input type="submit"></form></center></div>
+                <div class="col-md-4" style="background-color:yellow;"><center><input type="text" onkeypress="keypress()"</center></div>
+                <div class="col-md-4" style="background-color:orange"><center><p onmouseover="style.color='white'" onmouseout="style.color='black'">Mouse over this text</p></center></div>
+            </div>
+            <div class="row">
+                <div class="col-md-4" style="background-color:yellow;"><center><p onmousedown="buttonclicked(event)">click this</p></center></div>
+                <div class="col-md-4" style="background-color:orange"><center><input type="text" onfocus="selction(this)"></center></div>
+                <div class="col-md-4" style="background-color:yellow;"><center><form><select id="chooser" onchange="option()"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></form></center></div>
         </div>
     </main>
+
+    
+    
     <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
 
 
     <!---------------------------------- Begin the footer ------------->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by <a href="index.html" target="_blank">[Tristan]</a>
         </p>
     </footer>
     <!---------------------------------- End the footer ------------->
