@@ -10,7 +10,8 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="SHS WebDev JavaScript Practice">
+    <meta name="description" content="SHS WebDev JavaScript Practice">	
+    <script src="JS/SampleJS.js"></script>
 
     <!-- CSS -->
     <!-- Bootstrap -->
@@ -71,21 +72,71 @@
         <h1 class="text-left my-3">My JavaScript Examples</h1>
         <!-- Edit this line for the title of your page -->
         <!--↓↓↓↓↓↓↓↓↓↓↓↓↓↓ Put your content below this line ↓↓↓↓↓↓↓↓↓↓↓↓↓↓-->
+
+
+
+
+
         <div class="container-fluid">
             <div class="row">
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:orange;">PUT YOUR CODE HERE</div>
-                <div class="col-sm-4" style="background-color:yellow;">PUT YOUR CODE HERE</div>
+                <div class="col-sm-6" style="background-color:yellow;">
+                    <center><p id="textChange"> My name is User 48</p></center> 
+                </div>
+                <div class="col-sm-6" style="background-color:orange;">
+                <center><button type="button" onclick="changeText()">Click if you like</button></center>
+                </div>
+                <div class="col-sm-3" style="background-color:green;">
+                    <p onmousedown="Mouse(event)">Click this sentence for mouse coortdinates.</p>
+                    <p id="mouse"></p>
+                </div>
+
+                <div class="col-sm-3" style="background-color:grey;">
+                <p id="time"></p>
+                <button type="button" onclick="Time()">Click for time</button>
+                </div>
+                <div class="col-sm-3" style="background-color:green;">
+                <p ondblclick="Suprise()">double click for a suprise.</p>
+                <p id="double"></p>
+                </div>
+                <div class="col-sm-3" style="background-color:grey;">
+                <p onmousedown="Color(this,'green')">
+                 Click this sentnece to change color.
+                </p>
+                </div>
+
+                <div class="col-sm-4" style="background-color:lightblue;">
+                Listen to the text box: <input type="text" value="Dont select this text" onselect="Warning()">
+                <p id="select"></p>
+                </div>
+                <div class="col-sm-4" style="background-color:lightgreen;">
+                    <body onmousedown="Shift(event)">
+                    <p>Click this while pressing shift.</p>
+                    <p id="shift"></p>
+                </div>
+                <div class="col-sm-4" style="background-color:lightblue;">
+                <button type="button" onclick="Alert()">Press Button for an Alert</button>
+                </div>
+
+                <div class="col-sm-6" style="background-color:darkcyan;">
+                <div id="coordiv" style="width:199px;height:99px;border:1px solid" onmousemove="Hover(event)" onmouseout="clearCoor()"></div>
+                <p id="hover"></p>
+                <p>Hover over rectangle for coordinates.</p>
+                </div>
+                <div class="col-sm-6" style="background-color:darkorchid;">
+                    <button onclick="openWin()">Open a tab</button>
+                    <button onclick="closeWin()">Close a tab</button>
+                </div>
             </div>
         </div>
     </main>
+
     <!--↑↑↑↑↑↑↑↑↑↑ Make sure all your content is above this line ↑↑↑↑↑↑↑↑↑↑-->
 
 
     <!---------------------------------- Begin the footer ------------->
     <footer class="small text-center" id="footer">
         <p>
-            Webpage made by <a href="index.html" target="_blank">[your name]</a>
+            Webpage made by <a href="index.html" target="_blank">Kaan Puce</a>
         </p>
     </footer>
     <!---------------------------------- End the footer ------------->
